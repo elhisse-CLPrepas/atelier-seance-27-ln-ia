@@ -1,0 +1,17 @@
+{
+  "source": "test2-pitch-27-décemnbre-2026.mp4",
+  "taille_octets": 3085225,
+  "sha256": "f316c8648c810fc576d4b35380b21b3d6211ea86a699fa9b12c91876ec13cdbd",
+  "date_essai_declaree": "2026-12-27",
+  "duree_conteneur_secondes_arrondie": 189.03,
+  "piste_video_presente": false,
+  "piste_audio": "AAC LC, 48000 Hz, mono",
+  "audio_extrait": {
+    "frequence_hz": 16000,
+    "canaux": 1,
+    "echantillons": 3024555,
+    "duree_pcm_secondes": 189.0346875
+  },
+  "original_modifie": false,
+  "video_understanding": "Echec du decodage video ; inspection locale identifie une piste audio seule."
+}

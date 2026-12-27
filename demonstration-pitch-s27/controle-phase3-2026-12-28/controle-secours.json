@@ -1,0 +1,72 @@
+{
+  "statut": "À COMPLÉTER",
+  "copies_identiques": 148,
+  "reponses_http_200": 148,
+  "lecteur_h1": 1,
+  "lecteur_scripts": 0,
+  "ancres_lecteur_valides": true,
+  "source_dom_h1": 1,
+  "source_sections_dom": [
+    "accueil",
+    "livrables",
+    "prerequis",
+    "methode",
+    "demonstration",
+    "atelier",
+    "prompt-maitre",
+    "controle",
+    "exemple",
+    "preparation-s26",
+    "ressources"
+  ],
+  "ressources_dom": [
+    {
+      "ressource": "./assets/index-B2hYp6mG.js",
+      "http": 200
+    },
+    {
+      "ressource": "./assets/index-C4a8K9u2.css",
+      "http": 200
+    },
+    {
+      "ressource": "./demonstration-reelle/index.html",
+      "http": 200
+    },
+    {
+      "ressource": "./images/logo-ln-ia.webp",
+      "http": 200
+    },
+    {
+      "ressource": "./images/module-07/guide.webp",
+      "http": 200
+    },
+    {
+      "ressource": "./images/module-07/module.webp",
+      "http": 200
+    },
+    {
+      "ressource": "./images/module-07/portfolio.webp",
+      "http": 200
+    },
+    {
+      "ressource": "./images/module-07/s25.webp",
+      "http": 200
+    },
+    {
+      "ressource": "./images/module-07/s26.webp",
+      "http": 200
+    },
+    {
+      "ressource": "./images/module-07/s27.webp",
+      "http": 200
+    },
+    {
+      "ressource": "./images/module-07/s28.webp",
+      "http": 200
+    }
+  ],
+  "sources_historiques_comparees": 37,
+  "sources_differentes_depuis_diagnostic": [],
+  "test_humain_effectue": false,
+  "erreurs": []
+}

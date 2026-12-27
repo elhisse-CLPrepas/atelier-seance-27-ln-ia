@@ -1,0 +1,18 @@
+[
+  {
+    "chemin_depuis_racine": "test-lecture-pitch-27-décemnbre-2026.mp4",
+    "sha256": "8db7d10d9763a2b1dfdb3731a227e218f3890f123f7293c4b6c0bdc739a41f95"
+  },
+  {
+    "chemin_depuis_racine": "livrables-s27\\pitch-progression-automne-v3.md",
+    "sha256": "38997074f573b6b51ab6b58a2e0aeb8eeeb1f0673e1bcf9af9f0cffefb0a9132"
+  },
+  {
+    "chemin_depuis_racine": "docs\\02-analyse-lecture-pitch-2026-12-27.md",
+    "sha256": "f316316d3cff6b1debf498d495a97ed71e7d262a21f352410f9563b83497ed51"
+  },
+  {
+    "chemin_depuis_racine": "analyse-pitch-2026-12-27\\chronometrage.json",
+    "sha256": "865d9da6fd97d867563ba9aa5a78668dd7402272a2a2df4f7eee4bf595b884c2"
+  }
+]

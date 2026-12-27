@@ -1,0 +1,113 @@
+{
+  "statut": "À COMPLÉTER",
+  "controle_documentaire_reussi": true,
+  "validation_audio_humaine": false,
+  "six_blocs_reperes": true,
+  "pitch_test2_secondes_estimees": 185.04,
+  "gain_secondes_estime": 110.76,
+  "original_test2_inchange": true,
+  "references_preservees": 4,
+  "fichiers": [
+    {
+      "fichier": "docs\\02-analyse-test2-pitch-2026-12-27.md",
+      "sha256": "a7e80f7c7c9611d35bff8fc745addd3569ac3c9c2381f52cb6ccae6d9a265562",
+      "liens_locaux": [
+        {
+          "cible": "../test2-pitch-27-décemnbre-2026.mp4",
+          "accessible": true
+        },
+        {
+          "cible": "../analyse-pitch-test2-2026-12-27/comparaison.json",
+          "accessible": true
+        },
+        {
+          "cible": "../livrables-s27/fiche-repetition-apres-test2-2026-12-27.md",
+          "accessible": true
+        },
+        {
+          "cible": "../AGENTS.md",
+          "accessible": true
+        },
+        {
+          "cible": "../livrables-s27/pitch-progression-automne-v3.md",
+          "accessible": true
+        },
+        {
+          "cible": "02-analyse-lecture-pitch-2026-12-27.md",
+          "accessible": true
+        },
+        {
+          "cible": "../analyse-pitch-2026-12-27/chronometrage.json",
+          "accessible": true
+        },
+        {
+          "cible": "../analyse-pitch-test2-2026-12-27/source.json",
+          "accessible": true
+        },
+        {
+          "cible": "../livrables-s27/fiche-repetition-apres-test2-2026-12-27.md",
+          "accessible": true
+        },
+        {
+          "cible": "../livrables-s27/preuve-27-essai2-2026-12-27.md",
+          "accessible": true
+        },
+        {
+          "cible": "../analyse-pitch-test2-2026-12-27/README.md",
+          "accessible": true
+        },
+        {
+          "cible": "../AGENTS.md",
+          "accessible": true
+        }
+      ]
+    },
+    {
+      "fichier": "livrables-s27\\fiche-repetition-apres-test2-2026-12-27.md",
+      "sha256": "fbbae4e055e41da85c589e8acac14dba9628ad487b1c987cce083dbf46b5ae8e",
+      "liens_locaux": [
+        {
+          "cible": "../docs/02-analyse-test2-pitch-2026-12-27.md",
+          "accessible": true
+        },
+        {
+          "cible": "pitch-progression-automne-v3.md",
+          "accessible": true
+        }
+      ]
+    },
+    {
+      "fichier": "livrables-s27\\preuve-27-essai2-2026-12-27.md",
+      "sha256": "dcf00d4098a6332d48b2f178b6c587f5b8bd6df83aaf9684a1e4deefe955e511",
+      "liens_locaux": [
+        {
+          "cible": "../test2-pitch-27-décemnbre-2026.mp4",
+          "accessible": true
+        },
+        {
+          "cible": "../docs/02-analyse-test2-pitch-2026-12-27.md",
+          "accessible": true
+        },
+        {
+          "cible": "fiche-repetition-apres-test2-2026-12-27.md",
+          "accessible": true
+        }
+      ]
+    },
+    {
+      "fichier": "analyse-pitch-test2-2026-12-27\\README.md",
+      "sha256": "0fdb45571ba774ef9e3d218a939815bd9dd248fcfe6ce63ebe446dd399db250d",
+      "liens_locaux": [
+        {
+          "cible": "../docs/02-analyse-test2-pitch-2026-12-27.md",
+          "accessible": true
+        },
+        {
+          "cible": "../analyse-pitch-2026-12-27/transcrire-continu.ps1",
+          "accessible": true
+        }
+      ]
+    }
+  ],
+  "erreurs": []
+}

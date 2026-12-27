@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-28",
+  "fichiers_controles": 193,
+  "octets": 39607763,
+  "alertes_secrets": [],
+  "contacts_a_qualifier": [],
+  "documents": [
+    {
+      "fichier": "demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/guide-source/Guide-source-Module-07-LN-IA-Automne-2026.docx",
+      "xml_inspectes": 18,
+      "parties_commentaires": 0,
+      "objets_integres": 0,
+      "caracteres_texte": 150573
+    },
+    {
+      "fichier": "demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/guide-source/Guide-source-Module-07-LN-IA-Automne-2026.pdf",
+      "pages": 30,
+      "caracteres_texte": 49260,
+      "pieces_jointes": 0
+    }
+  ],
+  "methodes": [
+    "Motifs de secrets connus et affectations littérales",
+    "Textes UTF-8",
+    "XML, relations et métadonnées DOCX",
+    "Texte et métadonnées PDF",
+    "Chaînes en clair des images et polices"
+  ],
+  "limites": "Détection ciblée, sans prétendre prouver l'absence de tout secret possible. Les droits de diffusion restent distincts du contrôle local.",
+  "aucune_valeur_detectee_reproduite": true
+}

@@ -1,0 +1,539 @@
+{
+  "date": "2026-12-28",
+  "phase": 3,
+  "statut": "À COMPLÉTER",
+  "documents_controles": 6,
+  "liens_locaux_controles": 79,
+  "liens": [
+    {
+      "fichier": "livrables-s27/03-plan-demonstration-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/index.html",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/03-plan-demonstration-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/README.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/03-plan-demonstration-automne-v2.md",
+      "cible": "../docs/01-controle-sources-pitch-automne-v2.json",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/03-plan-demonstration-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/manifest-copies.json",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/03-plan-demonstration-automne-v2.md",
+      "cible": "../docs/03-rapport-phase3-automne-2026-12-28.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/03-plan-demonstration-automne-v2.md",
+      "cible": "../docs/01-matrice-sources-pitch-automne-v2.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/03-plan-demonstration-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/P07.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/03-plan-demonstration-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/palette-avant.css",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/03-plan-demonstration-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/palette-apres.css",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/03-plan-demonstration-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/correction-palette.diff",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/03-plan-demonstration-automne-v2.md",
+      "cible": "04-questions-reponses-automne-v2.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/04-questions-reponses-automne-v2.md",
+      "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/01-portfolio-professionnel-v1.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/04-questions-reponses-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/P07.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/04-questions-reponses-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/index.html#correction",
+      "existe": true,
+      "ancre_html_valide": true
+    },
+    {
+      "fichier": "livrables-s27/04-questions-reponses-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/correction-palette.diff",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/04-questions-reponses-automne-v2.md",
+      "cible": "../docs/01-controle-sources-pitch-automne-v2.json",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/04-questions-reponses-automne-v2.md",
+      "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/02-preuve-26.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/04-questions-reponses-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/validation-contenu-s26.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/04-questions-reponses-automne-v2.md",
+      "cible": "../docs/02-analyse-test2-pitch-2026-12-27.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/04-questions-reponses-automne-v2.md",
+      "cible": "../docs/03-rapport-phase3-automne-2026-12-28.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/04-questions-reponses-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/P07.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/04-questions-reponses-automne-v2.md",
+      "cible": "03-plan-demonstration-automne-v2.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "livrables-s27/04-questions-reponses-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/README.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-plan-demonstration-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/index.html",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-plan-demonstration-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/README.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-plan-demonstration-automne-v2.md",
+      "cible": "../docs/01-controle-sources-pitch-automne-v2.json",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-plan-demonstration-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/manifest-copies.json",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-plan-demonstration-automne-v2.md",
+      "cible": "../docs/03-rapport-phase3-automne-2026-12-28.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-plan-demonstration-automne-v2.md",
+      "cible": "../docs/01-matrice-sources-pitch-automne-v2.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-plan-demonstration-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/P07.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-plan-demonstration-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/palette-avant.css",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-plan-demonstration-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/palette-apres.css",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-plan-demonstration-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/correction-palette.diff",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-plan-demonstration-automne-v2.md",
+      "cible": "04-questions-reponses-automne-v2.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/04-questions-reponses-automne-v2.md",
+      "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/01-portfolio-professionnel-v1.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/04-questions-reponses-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/P07.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/04-questions-reponses-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/index.html#correction",
+      "existe": true,
+      "ancre_html_valide": true
+    },
+    {
+      "fichier": "docs/04-questions-reponses-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/correction-palette.diff",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/04-questions-reponses-automne-v2.md",
+      "cible": "../docs/01-controle-sources-pitch-automne-v2.json",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/04-questions-reponses-automne-v2.md",
+      "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/02-preuve-26.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/04-questions-reponses-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/validation-contenu-s26.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/04-questions-reponses-automne-v2.md",
+      "cible": "../docs/02-analyse-test2-pitch-2026-12-27.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/04-questions-reponses-automne-v2.md",
+      "cible": "../docs/03-rapport-phase3-automne-2026-12-28.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/04-questions-reponses-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/P07.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/04-questions-reponses-automne-v2.md",
+      "cible": "03-plan-demonstration-automne-v2.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/04-questions-reponses-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/README.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../AGENTS.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../README.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../../MODULE-07-Challenge-Automne/Atelier-presentation-seance-27/PROMPT-MAITRE-STANDARD-PITCH-PRESENTATION-PORTFOLIO-SEANCE-27-MODULE-07-CODEX-GITHUB-PAGES-LN-IA-V1.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../../MODULE-07-Challenge-Automne/01-SEANCES/pack-documentaire-seance-27-v1-a-valider/README.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../../MODULE-07-Challenge-Automne/01-SEANCES/pack-documentaire-seance-27-v1-a-valider/01-support-formateur-seance-27-v1-a-valider.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../../MODULE-07-Challenge-Automne/01-SEANCES/pack-documentaire-seance-27-v1-a-valider/02-fiche-candidat-seance-27-v1-a-valider.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../../MODULE-07-Challenge-Automne/01-SEANCES/pack-documentaire-seance-27-v1-a-valider/04-checklist-controle-seance-27-v1-a-valider.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../../MODULE-07-Challenge-Automne/01-SEANCES/pack-documentaire-seance-27-v1-a-valider/07-modele-preuve-27-pitch-progression-v1-a-valider.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "00-rapport-diagnostic-automne-v2.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "01-matrice-sources-pitch-automne-v2.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "01-controle-sources-pitch-automne-v2.json",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "02-rapport-redaction-pitch-automne-v2.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "02-analyse-lecture-pitch-2026-12-27.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "02-analyse-test2-pitch-2026-12-27.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../livrables-s27/pitch-progression-automne-v3.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/01-portfolio-professionnel-v1.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/02-preuve-26.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../livrables-s27/03-plan-demonstration-automne-v2.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "03-plan-demonstration-automne-v2.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../livrables-s27/04-questions-reponses-automne-v2.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "04-questions-reponses-automne-v2.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/index.html",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/README.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/manifest-copies.json",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../scripts/preparer-secours-p07-2026-12-28.py",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../scripts/controler-rendu-secours-p07-2026-12-28.mjs",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../demonstration-pitch-s27/controle-phase3-2026-12-28/",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../demonstration-pitch-s27/controle-phase3-2026-12-28/controle-secours.json",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../demonstration-pitch-s27/controle-phase3-2026-12-28/rendu-cdp.json",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../demonstration-pitch-s27/controle-phase3-2026-12-28/secours-correction-cdp.png",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../demonstration-pitch-s27/controle-phase3-2026-12-28/s25-livrables-cdp.png",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "cible": "../../MODULE-07-Challenge-Automne/Atelier-presentation-seance-27/PROMPT-MAITRE-STANDARD-PITCH-PRESENTATION-PORTFOLIO-SEANCE-27-MODULE-07-CODEX-GITHUB-PAGES-LN-IA-V1.md",
+      "existe": true,
+      "ancre_html_valide": null
+    },
+    {
+      "fichier": "demonstration-pitch-s27/secours-p07-2026-12-28/README.md",
+      "cible": "../../docs/03-rapport-phase3-automne-2026-12-28.md",
+      "existe": true,
+      "ancre_html_valide": null
+    }
+  ],
+  "copies_documentaires_identiques": {
+    "03-plan-demonstration-automne-v2.md": true,
+    "04-questions-reponses-automne-v2.md": true
+  },
+  "six_etapes_cibles_secondes": [
+    15,
+    25,
+    25,
+    40,
+    25,
+    20
+  ],
+  "total_cible_secondes": 150,
+  "nombre_questions": 4,
+  "duree_reelle_demo": null,
+  "durees_reelles_reponses": null,
+  "copies_sources_verifiees": 148,
+  "sources_historiques_inchangees": 37,
+  "captures_finales_inspectees": [
+    "secours-correction-cdp.png",
+    "s25-livrables-cdp.png"
+  ],
+  "lecteur_hors_ligne": true,
+  "exceptions_javascript": 0,
+  "origines_externes_demandees": [],
+  "serveur_temporaire_arrete": true,
+  "fichiers_documentaires": [
+    {
+      "chemin": "livrables-s27/03-plan-demonstration-automne-v2.md",
+      "sha256": "e7fa5cc78cbf1b3f0127d413985f0d35a7d2e69dc2ec7b7a3f28a95a61ca8d27"
+    },
+    {
+      "chemin": "livrables-s27/04-questions-reponses-automne-v2.md",
+      "sha256": "5f2c5bcb5ccebf80f202923665351debf1cf52e52e63e04daa04119505aa8584"
+    },
+    {
+      "chemin": "docs/03-plan-demonstration-automne-v2.md",
+      "sha256": "e7fa5cc78cbf1b3f0127d413985f0d35a7d2e69dc2ec7b7a3f28a95a61ca8d27"
+    },
+    {
+      "chemin": "docs/04-questions-reponses-automne-v2.md",
+      "sha256": "5f2c5bcb5ccebf80f202923665351debf1cf52e52e63e04daa04119505aa8584"
+    },
+    {
+      "chemin": "docs/03-rapport-phase3-automne-2026-12-28.md",
+      "sha256": "0df269d417e595aa815566676984e8b8011a77e354eef299ac367b217f257a71"
+    },
+    {
+      "chemin": "demonstration-pitch-s27/secours-p07-2026-12-28/README.md",
+      "sha256": "9e3f0cfb5e179888e986504c09113da157f695382398c2dfc2b6aff6b42ae283"
+    }
+  ],
+  "erreurs": [],
+  "point_arret": "DÉMONSTRATION ET QUESTIONS PRÊTES — RÉPÉTITION HUMAINE REQUISE",
+  "phase_4_engagee": false,
+  "publication_effectuee": false
+}

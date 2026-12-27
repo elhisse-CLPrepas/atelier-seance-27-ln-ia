@@ -1,0 +1,196 @@
+{
+    "schema":  1,
+    "date_reference":  "2026-12-26",
+    "fuseau":  "Africa/Casablanca",
+    "phase":  "0B",
+    "statut":  "À COMPLÉTER",
+    "racine":  "D:\\ATELIERS-Challenge-100-AUTOMNE\\ATELIERS-MODULE-07\\atelier-seance-27-ln-ia",
+    "portee":  "Relevé documentaire des références locales, incluant des sources historiques. Les empreintes ne constituent pas une validation ni une recette technique.",
+    "fichiers":  [
+                     {
+                         "chemin_depuis_racine_s27":  "AGENTS.md",
+                         "taille_octets":  8109,
+                         "sha256":  "33982bfe8494af69711bbf74ba149050c6cd381786817ec9c3bb48b651bc6ea0"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "README.md",
+                         "taille_octets":  1597,
+                         "sha256":  "6bae223f61cd499a2bf87a9e37f156ae917131dda7b806c20a077beb7502fb4e"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "package.json",
+                         "taille_octets":  291,
+                         "sha256":  "5f3165f12eea68ab0b9728adf8e33f2e5cbfc45a511ec5802ac9eb384ef3adac"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "package-lock.json",
+                         "taille_octets":  34850,
+                         "sha256":  "346d00fbee6922d9eba48a749bddd372ab72ee6a3b7114e226a9e8043c0c1cd5"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "vite.config.js",
+                         "taille_octets":  317,
+                         "sha256":  "378e0950c7d1f2274feb4dd0937565357bfe5996c6dc6c295f8d86485a8b1004"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "src/main.js",
+                         "taille_octets":  10028,
+                         "sha256":  "d1a56b163bc0095fcf4ff2bc5f552277e10d700a1b422bedfa75ce7943b7c3ad"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "src/data/calendrier.js",
+                         "taille_octets":  457,
+                         "sha256":  "9299307dac14f818770e3a0cb8d1a2e5383f5e6614ee9b9d2064299a83d48ffe"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "src/data/liens.js",
+                         "taille_octets":  459,
+                         "sha256":  "ee13870dcc33aa4cdfc739d04535bbfc5dc3e812c5b0cb9ef8e17f899d604c38"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "src/data/preuves.js",
+                         "taille_octets":  895,
+                         "sha256":  "bcdb51c700143d2238cf67dee71208da6e5e28f35373fb516dd80fa7ee625f48"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "src/styles/tokens.css",
+                         "taille_octets":  483,
+                         "sha256":  "5db56ade3b99b2cefdd7a58dcfccbbeabc52d3576e26942d597cf06bf760778a"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "docs/05-journal-repetitions.md",
+                         "taille_octets":  2050,
+                         "sha256":  "bf5fd9ffd03fe818b228d04136791bd58731eea41d906216b7bc125759744482"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "LICENSE-ASSETS.md",
+                         "taille_octets":  577,
+                         "sha256":  "94c2c1f4347b5b054a35d391e3f1e2b5cd9436c200838bd92cd92b0647bff77b"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "public/assets/preuves/index-preuves-v1.md",
+                         "taille_octets":  4556,
+                         "sha256":  "53dd568044e9961bd2e9af46b85339d1acbe9377a77e3455a4c277cc63daea49"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-25-ln-ia/README.md",
+                         "taille_octets":  9860,
+                         "sha256":  "20cdbcfc1e287a8d80e73cc1f9912e0b018d3e6d2ced2928f580a854aa8151aa"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-26-ln-ia/AGENTS.md",
+                         "taille_octets":  1742,
+                         "sha256":  "7a92e7a67a19f066426e6a9bfe36120aab7ea168d4a9cdab754d65b4e8897060"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-26-ln-ia/README.md",
+                         "taille_octets":  10973,
+                         "sha256":  "f4d99554531f9b26de32306775fd4c6c6b2929a49bc80ac68ca285c73d002ca8"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-26-ln-ia/src/data/rubriques.js",
+                         "taille_octets":  2227,
+                         "sha256":  "5ddbc026675ad66be90182019ec0260c1342a775ea430024c0db74e6257fe1c1"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-26-ln-ia/docs/07-norme-visuelle-ln-ia.md",
+                         "taille_octets":  2623,
+                         "sha256":  "8d3c54627ee8425a89c001e1a55794447de47024b3ed5aec196a87e28fd34a08"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-26-ln-ia/docs/preparation-S27-message-et-consigne-2026-12-26.md",
+                         "taille_octets":  12264,
+                         "sha256":  "95113be9d4e87fa2f06c33cf55e3c6504d946d71a4a7bc8a7494bc18d3fe187c"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/README.md",
+                         "taille_octets":  6819,
+                         "sha256":  "84afedfbf1daa982747638ab9a59114550b19218fe4ff516e0efefeaf1b3abd2"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/AGENTS.md",
+                         "taille_octets":  6928,
+                         "sha256":  "5102b69d5107761ad45bda90d8524bdfea28e9d28f63e1d16ac5027eed483215"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/01-portfolio-professionnel-v1.md",
+                         "taille_octets":  9680,
+                         "sha256":  "a56df0382f8203b69e610a2dbf05472618dcf419a12e36b137bc3f79a2f99555"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/04-matrice-competences-preuves.md",
+                         "taille_octets":  2094,
+                         "sha256":  "44ba483dd6f241497d1ca5d5e1c7cd6852a835da39714c866963042380afce0c"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/09-validation-contenu-s26.md",
+                         "taille_octets":  1856,
+                         "sha256":  "75f496fc6d93ec83fefd5d51b2909b279a274c30e4d408eb914ec95e24337415"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/pilotage/INSTRUCTIONS-PRODUCTION-S26.md",
+                         "taille_octets":  7406,
+                         "sha256":  "b8c3ef292b98ce83b4754bf4b00345612a5eed4dc9e61ae8ca74e7ac987bde74"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/pilotage/PROMPT-MAITRE-PRODUCTION-S26.md",
+                         "taille_octets":  6790,
+                         "sha256":  "b218dc4b4b892528dd70909db8fa8c8756cc632a52b08443733b4323005843e7"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/documents/04-progression-avant-apres.md",
+                         "taille_octets":  2486,
+                         "sha256":  "d32338eec814a4b1709f29502cd9717af1374c9ddab4fee4a2fcb05073873b8a"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/preuves/P07.md",
+                         "taille_octets":  2655,
+                         "sha256":  "1d334cb1ca302c4d92e32d08cbdcbf6bc1f756897094f0ba52b695eb48606499"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/preuves/palette-avant.css",
+                         "taille_octets":  597,
+                         "sha256":  "f5e01a99dcddc0673bf3cbdd5bc9f7cee76f772553e824482c6530eaaa269a58"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/preuves/palette-apres.css",
+                         "taille_octets":  598,
+                         "sha256":  "da466af067e29ea48fab7019bff73b76065661c5d22ce3feaca84e495c5a697c"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/preuves/correction-palette.diff",
+                         "taille_octets":  6005,
+                         "sha256":  "3ebbb28c5f707c4d0103db41f827ccaf1fc02e2834c35425439593cd37a3f514"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../MODULE-07-Challenge-Automne/Atelier-presentation-seance-27/PROMPT-MAITRE-STANDARD-PITCH-PRESENTATION-PORTFOLIO-SEANCE-27-MODULE-07-CODEX-GITHUB-PAGES-LN-IA-V1.md",
+                         "taille_octets":  27639,
+                         "sha256":  "aeefa4ea0e44a10391389a00259e67afe0669a2abc11e134d982147bfb16eec3"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../MODULE-07-Challenge-Automne/01-SEANCES/pack-documentaire-seance-27-v1-a-valider/01-support-formateur-seance-27-v1-a-valider.md",
+                         "taille_octets":  3660,
+                         "sha256":  "165c937c6ea6158eab11233ac6208cdf09618b6eb58f75fa0733dd376a80e997"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../MODULE-07-Challenge-Automne/01-SEANCES/pack-documentaire-seance-27-v1-a-valider/02-fiche-candidat-seance-27-v1-a-valider.md",
+                         "taille_octets":  1091,
+                         "sha256":  "8f706f962b3b25cbd758055e7610503be8e54deeeea58d679affe54aace7f537"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../MODULE-07-Challenge-Automne/01-SEANCES/pack-documentaire-seance-27-v1-a-valider/04-checklist-controle-seance-27-v1-a-valider.md",
+                         "taille_octets":  1070,
+                         "sha256":  "04b97a6709d151f236448db000ba90bd617c1e90c9f0ddf6caef0b69a46e6b34"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../MODULE-07-Challenge-Automne/01-SEANCES/pack-documentaire-seance-27-v1-a-valider/07-modele-preuve-27-pitch-progression-v1-a-valider.md",
+                         "taille_octets":  778,
+                         "sha256":  "f82ac261f5a8f556271b284aa2dc3bff0c73b70de933f4e5face0829d16fb69c"
+                     },
+                     {
+                         "chemin_depuis_racine_s27":  "../MODULE-07-Challenge-Automne/01-SEANCES/pack-documentaire-seance-27-v1-a-valider/README.md",
+                         "taille_octets":  560,
+                         "sha256":  "8c3c2605306ef523b95851aaa367d38abca73335d1e22ae2e310638c0c4b79cd"
+                     }
+                 ]
+}

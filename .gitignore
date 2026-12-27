@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+*.zip
+prive/
+*.csv
+*.xlsx
+tokens.json
+credentials.json
+lead-data/
+exports-prives/
+
+# Le verrou npm fait partie du livrable reproductible S27.
+!package-lock.json

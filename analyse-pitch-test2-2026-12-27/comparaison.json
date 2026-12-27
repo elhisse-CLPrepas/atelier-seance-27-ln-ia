@@ -1,0 +1,195 @@
+{
+  "statut": "À COMPLÉTER",
+  "date_essai_declaree": "2026-12-27",
+  "source_test2": "test2-pitch-27-décemnbre-2026.mp4",
+  "sha256_source_test2": "f316c8648c810fc576d4b35380b21b3d6211ea86a699fa9b12c91876ec13cdbd",
+  "media_test2": "Audio seul dans un conteneur MP4/3GP, sans piste vidéo.",
+  "methode": "Reconnaissance Windows fr-FR locale, libre et continue, sans texte de référence fourni au moteur. Rapprochement éditorial avec la V3 ensuite. Pas d’écoute directe par le modèle.",
+  "convention": "Premier mot du texte préparé, début de chaque bloc et fin complète du dernier segment reconnu. Les pauses intermédiaires sont conservées. Les décimales servent à reproduire le calcul et ne garantissent pas la précision des frontières.",
+  "limite_comparaison": "Deux versions du texte et deux enregistrements différents. Le chapitrage de l’essai 1 inclut des annonces de blocs. Une baisse de durée ne mesure pas à elle seule la fluidité, le débit exact ou la compréhension.",
+  "fichiers": {
+    "test1_secondes": 302.3623333333333,
+    "test2_secondes_arrondies_metadata": 189.03,
+    "test2_pcm_secondes": 189.0346875,
+    "reduction_secondes_approximative": 113.33
+  },
+  "pitch": {
+    "test1_secondes_estimees": 295.8,
+    "test2_secondes_estimees": 185.04,
+    "reduction_secondes_estimee": 110.76,
+    "reduction_pourcentage_estimee": 37.44,
+    "avant_texte_test2_secondes": 2.04,
+    "apres_segment_final_test2_secondes": 1.954687
+  },
+  "blocs": [
+    {
+      "bloc": 1,
+      "intitule": "Activité ou sujet",
+      "debut_test2_secondes_propose": 2.04,
+      "fin_test2_secondes_proposee": 26.58,
+      "debut_test2_arrondi": "00:02",
+      "fin_test2_arrondie": "00:27",
+      "duree_test2_secondes_estimee": 24.54,
+      "duree_test2_par_bornes_arrondies_secondes": 25,
+      "duree_test1_secondes_estimee": 34.62,
+      "duree_test1_par_bornes_arrondies_secondes": 35,
+      "reduction_secondes_estimee": 10.08,
+      "repere_technique": {
+        "segment_debut_secondes": 2.04,
+        "mot_position_relative_secondes": 0.0,
+        "mot_brut_non_valide": "bonjour",
+        "position_video_secondes_proposee": 2.04
+      },
+      "justification": "Salutation initiale correspondant au début du script.",
+      "fenetre_ecoute_humaine_secondes": [
+        0,
+        8
+      ],
+      "validation_humaine": false
+    },
+    {
+      "bloc": 2,
+      "intitule": "Besoin traité",
+      "debut_test2_secondes_propose": 26.58,
+      "fin_test2_secondes_proposee": 49.44,
+      "debut_test2_arrondi": "00:27",
+      "fin_test2_arrondie": "00:49",
+      "duree_test2_secondes_estimee": 22.86,
+      "duree_test2_par_bornes_arrondies_secondes": 22,
+      "duree_test1_secondes_estimee": 49.62,
+      "duree_test1_par_bornes_arrondies_secondes": 50,
+      "reduction_secondes_estimee": 26.76,
+      "repere_technique": {
+        "segment_debut_secondes": 22.48,
+        "mot_position_relative_secondes": 4.1,
+        "mot_brut_non_valide": "les",
+        "position_video_secondes_proposee": 26.58
+      },
+      "justification": "Début de la phrase sur les participants et le formateur.",
+      "fenetre_ecoute_humaine_secondes": [
+        24,
+        31
+      ],
+      "validation_humaine": false
+    },
+    {
+      "bloc": 3,
+      "intitule": "Production principale",
+      "debut_test2_secondes_propose": 49.44,
+      "fin_test2_secondes_proposee": 74.46,
+      "debut_test2_arrondi": "00:49",
+      "fin_test2_arrondie": "01:14",
+      "duree_test2_secondes_estimee": 25.02,
+      "duree_test2_par_bornes_arrondies_secondes": 25,
+      "duree_test1_secondes_estimee": 54.76,
+      "duree_test1_par_bornes_arrondies_secondes": 54,
+      "reduction_secondes_estimee": 29.74,
+      "repere_technique": {
+        "segment_debut_secondes": 33.49,
+        "mot_position_relative_secondes": 15.95,
+        "mot_brut_non_valide": "ce",
+        "position_video_secondes_proposee": 49.44
+      },
+      "justification": "Début de 'Ce support...' après la fin du besoin.",
+      "fenetre_ecoute_humaine_secondes": [
+        47,
+        54
+      ],
+      "validation_humaine": false
+    },
+    {
+      "bloc": 4,
+      "intitule": "Progression avant/après",
+      "debut_test2_secondes_propose": 74.46,
+      "fin_test2_secondes_proposee": 113.55,
+      "debut_test2_arrondi": "01:14",
+      "fin_test2_arrondie": "01:54",
+      "duree_test2_secondes_estimee": 39.09,
+      "duree_test2_par_bornes_arrondies_secondes": 40,
+      "duree_test1_secondes_estimee": 55.11,
+      "duree_test1_par_bornes_arrondies_secondes": 55,
+      "reduction_secondes_estimee": 16.02,
+      "repere_technique": {
+        "segment_debut_secondes": 54.88,
+        "mot_position_relative_secondes": 19.58,
+        "mot_brut_non_valide": "avant",
+        "position_video_secondes_proposee": 74.46
+      },
+      "justification": "Début de 'Avant...' après la transition vers le changement.",
+      "fenetre_ecoute_humaine_secondes": [
+        71,
+        80
+      ],
+      "validation_humaine": false
+    },
+    {
+      "bloc": 5,
+      "intitule": "Méthode avec l’IA",
+      "debut_test2_secondes_propose": 113.55,
+      "fin_test2_secondes_proposee": 150.78,
+      "debut_test2_arrondi": "01:54",
+      "fin_test2_arrondie": "02:31",
+      "duree_test2_secondes_estimee": 37.23,
+      "duree_test2_par_bornes_arrondies_secondes": 37,
+      "duree_test1_secondes_estimee": 52.94,
+      "duree_test1_par_bornes_arrondies_secondes": 53,
+      "reduction_secondes_estimee": 15.71,
+      "repere_technique": {
+        "segment_debut_secondes": 97.13,
+        "mot_position_relative_secondes": 16.42,
+        "mot_brut_non_valide": "est",
+        "position_video_secondes_proposee": 113.55
+      },
+      "justification": "Début de la définition du besoin et du cadre. Le premier mot est mal reconnu ('est'), le contexte est rapproché de la V3.",
+      "fenetre_ecoute_humaine_secondes": [
+        110,
+        119
+      ],
+      "validation_humaine": false
+    },
+    {
+      "bloc": 6,
+      "intitule": "Prochaine étape",
+      "debut_test2_secondes_propose": 150.78,
+      "fin_test2_secondes_proposee": 187.08,
+      "debut_test2_arrondi": "02:31",
+      "fin_test2_arrondie": "03:07",
+      "duree_test2_secondes_estimee": 36.3,
+      "duree_test2_par_bornes_arrondies_secondes": 36,
+      "duree_test1_secondes_estimee": 48.75,
+      "duree_test1_par_bornes_arrondies_secondes": 49,
+      "reduction_secondes_estimee": 12.45,
+      "repere_technique": {
+        "segment_debut_secondes": 148.21,
+        "mot_position_relative_secondes": 2.57,
+        "mot_brut_non_valide": "après",
+        "position_video_secondes_proposee": 150.78
+      },
+      "justification": "Début de 'Après cet essai...' après la transition contenue dans le bloc 5.",
+      "fenetre_ecoute_humaine_secondes": [
+        148,
+        160
+      ],
+      "validation_humaine": false
+    }
+  ],
+  "reduction_blocs_besoin_production_secondes_estimee": 56.5,
+  "formule_finale_fenetre_ecoute": [
+    180,
+    189.03
+  ],
+  "transcription_complete_techniquement": {
+    "kind": "completed",
+    "input_stream_ended": true,
+    "cancelled": false,
+    "error": null
+  },
+  "verbatim_valide": false,
+  "script_v3_mots": 399,
+  "script_v3_correspondance": "Passages distinctifs concordants dans les six blocs ; fidélité mot à mot non certifiée.",
+  "controles": {
+    "original_test2_inchange": true,
+    "references_inchangees": 4,
+    "nouvelle_version_du_pitch_creee": false
+  }
+}

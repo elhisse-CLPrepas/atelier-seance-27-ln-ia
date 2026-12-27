@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "statut": "À COMPLÉTER",
+  "date_essai_declaree_par_le_pilote": "2026-12-27",
+  "source": "test-lecture-pitch-27-décemnbre-2026.mp4",
+  "source_sha256": "8db7d10d9763a2b1dfdb3731a227e218f3890f123f7293c4b6c0bdc739a41f95",
+  "duree_fichier_secondes_mesuree": 302.3623333333333,
+  "methode": "Reconnaissance continue Windows fr-FR MS-1036-80-DESK ; rapprochement éditorial avec la V2 et les images échantillonnées. Aucune écoute directe par le modèle.",
+  "nature_des_durees_par_bloc": "Estimations de chapitrage à confirmer à l’écoute humaine, pauses et annonces intermédiaires comprises. Les décimales servent à reproduire le calcul, pas à garantir la précision sémantique.",
+  "convention": "Premier Bonjour du script ; annonce de chaque bloc suivant ; fin complète du dernier segment reconnu. Les pauses de transition restent dans le bloc qui précède.",
+  "avant_texte_secondes": 5.28,
+  "pitch_secondes_estimees": 295.8,
+  "apres_dernier_segment_secondes": 1.282333,
+  "blocs": [
+    {
+      "bloc": 1,
+      "intitule": "Activité ou sujet",
+      "debut_video_secondes_propose": 5.28,
+      "fin_video_secondes_proposee": 39.9,
+      "duree_secondes_estimee": 34.62,
+      "debut_video_arrondi": "00:05",
+      "fin_video_arrondie": "00:40",
+      "duree_par_bornes_arrondies_secondes": 35,
+      "cible_v2_secondes": 40,
+      "cible_v3_secondes": 40,
+      "ecart_cible_v2_secondes_estime": -5.38,
+      "fenetre_ecoute_humaine_secondes": [
+        0,
+        11
+      ],
+      "justification_du_repere": "Salutation du script repérée à 5,28 s. Les 5,28 premières secondes restent hors découpage du texte.",
+      "validation_humaine": false
+    },
+    {
+      "bloc": 2,
+      "intitule": "Besoin traité",
+      "debut_video_secondes_propose": 39.9,
+      "fin_video_secondes_proposee": 89.52,
+      "duree_secondes_estimee": 49.62,
+      "debut_video_arrondi": "00:40",
+      "fin_video_arrondie": "01:30",
+      "duree_par_bornes_arrondies_secondes": 50,
+      "cible_v2_secondes": 40,
+      "cible_v3_secondes": 35,
+      "ecart_cible_v2_secondes_estime": 9.62,
+      "fenetre_ecoute_humaine_secondes": [
+        38,
+        46
+      ],
+      "justification_du_repere": "Transition vers le besoin à 39,90 s, formulation mal reconnue. Le corps 'les participants' est repéré vers 42,40 s. Frontière particulièrement provisoire.",
+      "validation_humaine": false
+    },
+    {
+      "bloc": 3,
+      "intitule": "Production principale",
+      "debut_video_secondes_propose": 89.52,
+      "fin_video_secondes_proposee": 144.28,
+      "duree_secondes_estimee": 54.76,
+      "debut_video_arrondi": "01:30",
+      "fin_video_arrondie": "02:24",
+      "duree_par_bornes_arrondies_secondes": 54,
+      "cible_v2_secondes": 40,
+      "cible_v3_secondes": 35,
+      "ecart_cible_v2_secondes_estime": 14.76,
+      "fenetre_ecoute_humaine_secondes": [
+        87,
+        101
+      ],
+      "justification_du_repere": "Annonce 'production' repérée dans deux segments, à 89,52 puis 94,10 s. Le corps 'je vous présente' commence vers 98,55 s. La préparation du bloc est incluse.",
+      "validation_humaine": false
+    },
+    {
+      "bloc": 4,
+      "intitule": "Progression avant/après",
+      "debut_video_secondes_propose": 144.28,
+      "fin_video_secondes_proposee": 199.39,
+      "duree_secondes_estimee": 55.11,
+      "debut_video_arrondi": "02:24",
+      "fin_video_arrondie": "03:19",
+      "duree_par_bornes_arrondies_secondes": 55,
+      "cible_v2_secondes": 55,
+      "cible_v3_secondes": 50,
+      "ecart_cible_v2_secondes_estime": 0.11,
+      "fenetre_ecoute_humaine_secondes": [
+        141,
+        151
+      ],
+      "justification_du_repere": "Annonce avant/après, suivie de la description de la palette. Le titre est inclus dans le bloc.",
+      "validation_humaine": false
+    },
+    {
+      "bloc": 5,
+      "intitule": "Méthode avec l’IA",
+      "debut_video_secondes_propose": 199.39,
+      "fin_video_secondes_proposee": 252.33,
+      "duree_secondes_estimee": 52.94,
+      "debut_video_arrondi": "03:19",
+      "fin_video_arrondie": "04:12",
+      "duree_par_bornes_arrondies_secondes": 53,
+      "cible_v2_secondes": 50,
+      "cible_v3_secondes": 50,
+      "ecart_cible_v2_secondes_estime": 2.94,
+      "fenetre_ecoute_humaine_secondes": [
+        197,
+        205
+      ],
+      "justification_du_repere": "Annonce méthode avec l’IA, puis répartition des rôles. Le titre est inclus dans le bloc.",
+      "validation_humaine": false
+    },
+    {
+      "bloc": 6,
+      "intitule": "Prochaine étape",
+      "debut_video_secondes_propose": 252.33,
+      "fin_video_secondes_proposee": 301.08,
+      "duree_secondes_estimee": 48.75,
+      "debut_video_arrondi": "04:12",
+      "fin_video_arrondie": "05:01",
+      "duree_par_bornes_arrondies_secondes": 49,
+      "cible_v2_secondes": 45,
+      "cible_v3_secondes": 45,
+      "ecart_cible_v2_secondes_estime": 3.75,
+      "fenetre_ecoute_humaine_secondes": [
+        249,
+        258
+      ],
+      "justification_du_repere": "Annonce prochaine étape. Fin conservatrice à la fin du dernier segment ASR, et non au dernier phonème confirmé.",
+      "validation_humaine": false
+    }
+  ],
+  "fenetre_validation_fin_secondes": [
+    294,
+    302.3623333333333
+  ],
+  "transcription_complete_techniquement": {
+    "kind": "completed",
+    "input_stream_ended": true,
+    "cancelled": false,
+    "error": null
+  },
+  "transcription_verbatim_validee": false,
+  "comptage_script_non_comptage_parole": {
+    "v2": {
+      "mots_par_bloc": [
+        72,
+        69,
+        75,
+        99,
+        94,
+        85
+      ],
+      "mots_total": 494,
+      "sha256": "21d62664c1e6b66736d7c9f1da316d6df1b49075587e52a59f57111e40710a9b"
+    },
+    "v3": {
+      "mots_par_bloc": [
+        61,
+        47,
+        56,
+        84,
+        79,
+        72
+      ],
+      "mots_total": 399,
+      "sha256": "38997074f573b6b51ab6b58a2e0aeb8eeeb1f0673e1bcf9af9f0cffefb0a9132"
+    }
+  },
+  "reduction_mots_v3": 95,
+  "reduction_mots_pourcentage": 19.23,
+  "v3_duree_cible_secondes": 255,
+  "v3_duree_observee": null,
+  "controles": {
+    "video_originale_inchangee": true,
+    "sources_phase1_comparees": 21,
+    "sources_phase1_modifiees": [],
+    "exemplaires_v2_identiques": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "source": "test-lecture-pitch-27-décemnbre-2026.mp4",
+  "taille_octets": 61374335,
+  "sha256": "8db7d10d9763a2b1dfdb3731a227e218f3890f123f7293c4b6c0bdc739a41f95",
+  "date_essai_declaree": "2026-12-27",
+  "duration_seconds": 302.3623333333333,
+  "width": 848,
+  "height": 478,
+  "source_fps": 30,
+  "has_audio": true,
+  "audio_extrait": "lecture-mono.wav",
+  "frequence_hz": 16000,
+  "canaux": 1,
+  "original_modifie": false
+}

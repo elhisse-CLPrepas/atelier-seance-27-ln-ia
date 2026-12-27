@@ -1,0 +1,163 @@
+{
+  "statut": "À COMPLÉTER",
+  "controle_documentaire_reussi": true,
+  "verification_audio_humaine_effectuee": false,
+  "nouvel_essai_v3_effectue": false,
+  "six_blocs_ordonnes": true,
+  "comptage_mots_avec_apostrophes_reunies": [
+    61,
+    47,
+    56,
+    84,
+    79,
+    72
+  ],
+  "mots_v3": 399,
+  "somme_durees_arrondies_secondes": 296,
+  "somme_cibles_v3_secondes": 255,
+  "integrite_sources": {
+    "video_originale_inchangee": true,
+    "sources_phase1_comparees": 21,
+    "sources_phase1_modifiees": [],
+    "exemplaires_v2_identiques": true
+  },
+  "fichiers": [
+    {
+      "fichier": "livrables-s27\\pitch-progression-automne-v3.md",
+      "liens_locaux": [
+        {
+          "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/01-portfolio-professionnel-v1.md",
+          "accessible": true
+        },
+        {
+          "cible": "../docs/01-matrice-sources-pitch-automne-v2.md",
+          "accessible": true
+        },
+        {
+          "cible": "../../atelier-seance-25-ln-ia/README.md",
+          "accessible": true
+        },
+        {
+          "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/preuves/P07.md",
+          "accessible": true
+        },
+        {
+          "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/documents/04-progression-avant-apres.md",
+          "accessible": true
+        },
+        {
+          "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/preuves/correction-palette.diff",
+          "accessible": true
+        },
+        {
+          "cible": "../docs/01-controle-sources-pitch-automne-v2.json",
+          "accessible": true
+        },
+        {
+          "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/02-preuve-26.md",
+          "accessible": true
+        },
+        {
+          "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/09-validation-contenu-s26.md",
+          "accessible": true
+        },
+        {
+          "cible": "../../atelier-seance-26-ln-ia/docs/preparation-S27-message-et-consigne-2026-12-26.md",
+          "accessible": true
+        }
+      ],
+      "sha256": "38997074f573b6b51ab6b58a2e0aeb8eeeb1f0673e1bcf9af9f0cffefb0a9132"
+    },
+    {
+      "fichier": "livrables-s27\\preuve-27-essai-2026-12-27.md",
+      "liens_locaux": [
+        {
+          "cible": "../test-lecture-pitch-27-décemnbre-2026.mp4",
+          "accessible": true
+        },
+        {
+          "cible": "pitch-progression-automne-v2.md",
+          "accessible": true
+        },
+        {
+          "cible": "pitch-progression-automne-v3.md",
+          "accessible": true
+        },
+        {
+          "cible": "../docs/02-analyse-lecture-pitch-2026-12-27.md",
+          "accessible": true
+        }
+      ],
+      "sha256": "246dd724d47c77ff62864d71e2c8446167f7689afd357176eb09ea84b0619e4c"
+    },
+    {
+      "fichier": "docs\\02-analyse-lecture-pitch-2026-12-27.md",
+      "liens_locaux": [
+        {
+          "cible": "../analyse-pitch-2026-12-27/chronometrage.json",
+          "accessible": true
+        },
+        {
+          "cible": "../livrables-s27/pitch-progression-automne-v3.md",
+          "accessible": true
+        },
+        {
+          "cible": "../AGENTS.md",
+          "accessible": true
+        },
+        {
+          "cible": "../livrables-s27/pitch-progression-automne-v2.md",
+          "accessible": true
+        },
+        {
+          "cible": "01-matrice-sources-pitch-automne-v2.md",
+          "accessible": true
+        },
+        {
+          "cible": "02-rapport-redaction-pitch-automne-v2.md",
+          "accessible": true
+        },
+        {
+          "cible": "../test-lecture-pitch-27-décemnbre-2026.mp4",
+          "accessible": true
+        },
+        {
+          "cible": "../analyse-pitch-2026-12-27/source.json",
+          "accessible": true
+        },
+        {
+          "cible": "01-controle-sources-pitch-automne-v2.json",
+          "accessible": true
+        },
+        {
+          "cible": "C:/Users/Utilisateur/.codex/plugins/cache/openai-curated-remote/video-tool/0.3.6/skills/video-understanding/SKILL.md",
+          "accessible": true
+        },
+        {
+          "cible": "../livrables-s27/preuve-27-essai-2026-12-27.md",
+          "accessible": true
+        },
+        {
+          "cible": "../analyse-pitch-2026-12-27/README.md",
+          "accessible": true
+        },
+        {
+          "cible": "../AGENTS.md",
+          "accessible": true
+        }
+      ],
+      "sha256": "f316316d3cff6b1debf498d495a97ed71e7d262a21f352410f9563b83497ed51"
+    },
+    {
+      "fichier": "analyse-pitch-2026-12-27\\README.md",
+      "liens_locaux": [
+        {
+          "cible": "../docs/02-analyse-lecture-pitch-2026-12-27.md",
+          "accessible": true
+        }
+      ],
+      "sha256": "582b9049bbc4d5cf994908f0722ea6d8e7f4d770e7d4d1a3d89a1080545040d3"
+    }
+  ],
+  "erreurs": []
+}
