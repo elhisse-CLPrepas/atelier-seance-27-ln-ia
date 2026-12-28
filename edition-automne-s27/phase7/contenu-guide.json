@@ -1,0 +1,663 @@
+{
+  "title": "S27 - Du portfolio à l’oral",
+  "date": "2026-12-28",
+  "pages": [
+    {
+      "id": "accueil",
+      "title": "Du portfolio à l’oral",
+      "kicker": "01 · ACCUEIL",
+      "cover": true,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Guide pratique S27 · Challenge 100 Jours · Module 07"
+        },
+        {
+          "type": "p",
+          "text": "Relance Automne 2026 · Lundi 28 décembre 2026"
+        },
+        {
+          "type": "h",
+          "text": "Une production. Une progression visible."
+        },
+        {
+          "type": "p",
+          "text": "Transformer votre portfolio en une présentation courte, maîtrisée, répétable et vérifiable. Montrer ce que vous avez réellement réalisé, contrôlé et corrigé."
+        },
+        {
+          "type": "table",
+          "heads": [
+            "PITCH",
+            "DÉMONSTRATION",
+            "QUESTIONS"
+          ],
+          "rows": [
+            [
+              "3 à 5 minutes",
+              "2 à 3 minutes",
+              "4 réponses préparées"
+            ]
+          ],
+          "widths": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Une suite cohérente"
+        },
+        {
+          "type": "table",
+          "heads": [
+            "S25 · Sélectionner",
+            "S26 · Organiser",
+            "S27 · Présenter"
+          ],
+          "rows": [
+            [
+              "Retrouver les pièces utiles.",
+              "Relier besoin, production et preuves.",
+              "Expliquer, démontrer et répéter."
+            ]
+          ],
+          "widths": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Les onze rubriques"
+        },
+        {
+          "type": "table",
+          "heads": [
+            "Rubriques",
+            "Page"
+          ],
+          "rows": [
+            [
+              "01 Accueil",
+              "1"
+            ],
+            [
+              "02 Livrables · 03 Prérequis · 04 Méthode",
+              "2"
+            ],
+            [
+              "05 Démonstration",
+              "3"
+            ],
+            [
+              "06 Atelier pratique",
+              "4"
+            ],
+            [
+              "07 Prompt maître · 08 Contrôle qualité",
+              "5"
+            ],
+            [
+              "09 Exemple : pitch et quatre réponses",
+              "6–7"
+            ],
+            [
+              "10 Préparation de S28 · 11 Ressources",
+              "8"
+            ]
+          ],
+          "widths": [
+            5,
+            1
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Prof. Abderrahman EL HISSE\nLAB-NUMÉRIQUE-IA · LN-IA"
+        },
+        {
+          "type": "note",
+          "text": "L’IA assiste. L’humain pilote, contrôle et décide."
+        }
+      ]
+    },
+    {
+      "id": "preparer",
+      "title": "Préparer ce que l’on peut prouver",
+      "kicker": "02 À 04 · PRÉPARATION",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "02 · Livrables"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Un pitch en six blocs, une réalisation accessible et un avant/après vérifiable.",
+            "Une démonstration courte avec un secours local testé.",
+            "Quatre réponses factuelles et un journal de répétition avec durées réelles et corrections."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Préparez des copies de travail : pitch-progression-v1.md, preuve-27-pitch-progression.md et grille-preselection-seance-27.md. Les modèles vierges se trouvent dans le support, rubrique Livrables. Ne remplacez pas un livrable canonique existant."
+        },
+        {
+          "type": "h",
+          "text": "03 · Prérequis : rendre les acquis visibles"
+        },
+        {
+          "type": "table",
+          "heads": [
+            "Acquis de la préparation",
+            "À apporter / à vérifier"
+          ],
+          "rows": [
+            [
+              "S25 : sélection des preuves",
+              "Une production principale et ses pièces sources."
+            ],
+            [
+              "S26 : organisation du portfolio",
+              "Portfolio à jour, index des preuves, besoin et destinataire."
+            ],
+            [
+              "Avant S27 : première mise en voix",
+              "Pitch V1, avant/après et notes des essais déjà effectués."
+            ]
+          ],
+          "widths": [
+            1,
+            1.65
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Dans le cas du formateur : le portfolio S26 contient l’index P01 à P10. L’oral retient le support S25 et sa correction de palette P07. Ces pièces documentent le dispositif ; elles ne certifient pas les compétences individuelles."
+        },
+        {
+          "type": "h",
+          "text": "04 · Méthode : six blocs"
+        },
+        {
+          "type": "table",
+          "heads": [
+            "Bloc",
+            "Question à résoudre"
+          ],
+          "rows": [
+            [
+              "1 · Activité ou sujet",
+              "Qui parle ? Pour quel projet ?"
+            ],
+            [
+              "2 · Besoin traité",
+              "Quel besoin concret est traité ?"
+            ],
+            [
+              "3 · Production principale",
+              "Que peut-on ouvrir et montrer ?"
+            ],
+            [
+              "4 · Progression avant/après",
+              "Qu’est-ce qui a changé ? Où est la preuve ?"
+            ],
+            [
+              "5 · Méthode avec l’IA",
+              "Que propose l’IA ? Que contrôlez-vous ?"
+            ],
+            [
+              "6 · Prochaine étape",
+              "Quelle limite et quelle action suivante ?"
+            ]
+          ],
+          "widths": [
+            1,
+            1.6
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Pour chaque affirmation importante : une preuve, un contrôle et une limite. Une cible annonce ce que vous visez ; un résultat observé décrit ce que vous avez constaté. Ne racontez pas tout le Challenge."
+        },
+        {
+          "type": "refs",
+          "ids": [
+            "R1",
+            "R2",
+            "R3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "demonstration",
+      "title": "Une seule production, une correction",
+      "kicker": "05 · DÉMONSTRATION",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Production retenue : le support S25. P07 documente la correction de sa palette ; ce n’est pas une application distincte. La démonstration complète vise 2 à 3 minutes."
+        },
+        {
+          "type": "table",
+          "heads": [
+            "Étape",
+            "Cible",
+            "Action visible"
+          ],
+          "rows": [
+            [
+              "Besoin",
+              "15 s",
+              "Expliquer le besoin de cohérence visuelle."
+            ],
+            [
+              "Ouverture",
+              "25 s",
+              "Ouvrir S25, rubrique Livrables."
+            ],
+            [
+              "Élément essentiel",
+              "25 s",
+              "Montrer le fond, une carte et le texte."
+            ],
+            [
+              "Correction",
+              "40 s",
+              "Comparer les variables et les lignes du diff."
+            ],
+            [
+              "Résultat observé",
+              "25 s",
+              "Retrouver les deux états et leur provenance."
+            ],
+            [
+              "Limite",
+              "20 s",
+              "Dire ce que la preuve ne mesure pas."
+            ]
+          ],
+          "widths": [
+            1.25,
+            0.65,
+            3
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Total proposé : 2 min 30 s. Ce conducteur est une cible ; la durée réelle de cette démonstration reste à mesurer."
+        },
+        {
+          "type": "h",
+          "text": "Avant / après : les variables conservées"
+        },
+        {
+          "type": "table",
+          "heads": [
+            "Variable",
+            "Avant · 0bf2b15",
+            "Après · 04fe206"
+          ],
+          "rows": [
+            [
+              "Fond",
+              "#06111f",
+              "#f7f5ef"
+            ],
+            [
+              "Surface",
+              "#0e2034",
+              "#ffffff"
+            ],
+            [
+              "Texte",
+              "#f5f6f8",
+              "#14243c"
+            ]
+          ],
+          "widths": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Résultat observé : un changement de code documenté, d’une palette sombre vers la palette claire LN-IA. La correspondance entre les versions Git et les pièces a été contrôlée pendant la préparation S27."
+        },
+        {
+          "type": "p",
+          "text": "Limite : aucun effet sur les apprentissages, résultat client ou gain de temps n’est mesuré. Le build actuel de S25 ne reconstitue pas les deux rendus historiques ; le tableau décrit les variables du code."
+        },
+        {
+          "type": "h",
+          "text": "Secours local : répéter la bascule"
+        },
+        {
+          "type": "p",
+          "text": "Préparez le lecteur documentaire P07 sur le poste de projection. Si la production interactive échoue, ouvrez le secours et annoncez cette bascule. Montrez les pièces conservées sans prétendre avoir exécuté une interaction indisponible."
+        },
+        {
+          "type": "p",
+          "text": "Dans la distribution de phase 6 : cas-formateur/secours/index.html s’ouvre directement sans réseau. La production interactive S25 utilise le serveur HTTP local."
+        },
+        {
+          "type": "refs",
+          "ids": [
+            "R3",
+            "R4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atelier",
+      "title": "Répéter, mesurer, corriger",
+      "kicker": "06 · ATELIER PRATIQUE",
+      "blocks": [
+        {
+          "type": "table",
+          "heads": [
+            "1 · Préparer",
+            "2 · Répéter",
+            "3 · Corriger"
+          ],
+          "rows": [
+            [
+              "Écrire les six blocs. Ouvrir la production et préparer le retour au support.",
+              "Effectuer un passage chronométré. Demander ce qu’un auditeur a compris.",
+              "Noter le temps réel et une correction précise. Refaire un essai."
+            ]
+          ],
+          "widths": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Séparer les trois mesures"
+        },
+        {
+          "type": "p",
+          "text": "Utilisez les compteurs du support : pitch, démonstration, puis une réponse. Démarrez et arrêtez chaque mesure au bon moment. Les repères d’étape servent à retrouver un passage trop long."
+        },
+        {
+          "type": "p",
+          "text": "Repères du compteur : pitch à 4 min 30 puis 5 min ; démonstration à 2 min 30 puis 3 min ; réponse à 30 puis 40 secondes. Ce sont des alertes, pas une coupure automatique."
+        },
+        {
+          "type": "h",
+          "text": "Préparer quatre réponses"
+        },
+        {
+          "type": "questions-only"
+        },
+        {
+          "type": "p",
+          "text": "Cible : 20 à 40 secondes par réponse. Donnez un fait, sa preuve et une limite. Les réponses du formateur, page 7, sont un exemple à adapter à vos propres pièces."
+        },
+        {
+          "type": "h",
+          "text": "Journal de trois essais"
+        },
+        {
+          "type": "table",
+          "heads": [
+            "Essai / date",
+            "Pitch réel",
+            "Démo réelle",
+            "Correction utile"
+          ],
+          "rows": [
+            [
+              "1 / ______",
+              "________",
+              "________",
+              "________________"
+            ],
+            [
+              "2 / ______",
+              "________",
+              "________",
+              "________________"
+            ],
+            [
+              "3 / ______",
+              "________",
+              "________",
+              "________________"
+            ]
+          ],
+          "widths": [
+            1,
+            1,
+            1,
+            1.5
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Mesures séparées des réponses : Q1 ______  Q2 ______  Q3 ______  Q4 ______\nRetour de l’auditeur : ______________________________________________\nProchaine action : _________________________________________________"
+        },
+        {
+          "type": "note",
+          "text": "Laissez les cases vides avant l’essai. Dans le support, téléchargez le journal Markdown avant de recharger la page : les données restent seulement en mémoire. Ne saisissez aucun nom ni renseignement privé."
+        },
+        {
+          "type": "refs",
+          "ids": [
+            "R2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "controle",
+      "title": "Piloter l’IA, garder la décision",
+      "kicker": "07 ET 08 · PILOTAGE ET CONTRÔLE",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "07 · Prompt maître : consigne de travail"
+        },
+        {
+          "type": "prompt"
+        },
+        {
+          "type": "p",
+          "text": "Joignez vos sources. Demandez des références vérifiables et des formulations proportionnées aux preuves. Une source marquée « À VALIDER » garde ce statut tant que le pilote ne l’a pas examinée."
+        },
+        {
+          "type": "h",
+          "text": "08 · Contrôle qualité avant passage"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Les six blocs sont présents et le pitch a été chronométré.",
+            "Une seule production fonctionne sur le poste prévu.",
+            "L’avant/après peut être relié à ses pièces sources.",
+            "La démonstration et les quatre réponses ont été répétées.",
+            "La bascule vers le secours local a été essayée.",
+            "Les données privées sont écartées ; droits et consentements sont vérifiés.",
+            "Les résultats observés et les limites sont distingués."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Trois responsabilités à nommer"
+        },
+        {
+          "type": "table",
+          "heads": [
+            "Humain",
+            "IA",
+            "Contrôle"
+          ],
+          "rows": [
+            [
+              "Cadre le besoin, choisit les preuves et décide.",
+              "Aide à analyser, structurer, rédiger et préparer le code.",
+              "Vérifie les sources et le fonctionnement ; consigne les écarts."
+            ]
+          ],
+          "widths": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Une checklist remplie et des tests techniques ne valent pas validation pédagogique. Le pilote humain prononce le statut de préparation et les décisions concernant chaque participant."
+        },
+        {
+          "type": "p",
+          "text": "Le présent guide accompagne le contenu de phase 6 validé par le pilote. Son contrôle technique ne remplace ni la revue humaine du guide ni les répétitions sur le poste de projection."
+        }
+      ]
+    },
+    {
+      "id": "exemple-pitch",
+      "title": "Le pitch du formateur",
+      "kicker": "09 · EXEMPLE / SIX BLOCS",
+      "compact": true,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Texte V3 validé : exemple fondé sur le portfolio S26 et P07. Cible de l’oral : 3 à 5 minutes. Les verbes de préparation sont conservés tels qu’ils figurent dans la V3 ; ils ne constituent pas de nouvelles mesures."
+        },
+        {
+          "type": "pitch"
+        },
+        {
+          "type": "refs",
+          "ids": [
+            "R1",
+            "R3",
+            "R5",
+            "R6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exemple-questions",
+      "title": "Quatre réponses reliées aux preuves",
+      "kicker": "09 · EXEMPLE / QUESTIONS",
+      "compact": true,
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Cible de préparation : 20 à 40 secondes par réponse. La durée de ces réponses reste à mesurer pendant un essai réel."
+        },
+        {
+          "type": "questions-full"
+        },
+        {
+          "type": "note",
+          "text": "Les deux essais du 27 décembre ont été analysés avec des repères automatiques : environ 4 min 56 s puis 3 min 05 s. Ce sont des estimations à confirmer à l’écoute, pas des chronométrages de la démonstration."
+        },
+        {
+          "type": "refs",
+          "ids": [
+            "R3",
+            "R5",
+            "R7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suite",
+      "title": "Préparer la suite et retrouver les pièces",
+      "kicker": "10 ET 11 · DÉCISION ET RESSOURCES",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "10 · Préparation de S28"
+        },
+        {
+          "type": "p",
+          "text": "La date de S28 reste à confirmer par le pilote : les sources historiques comportent des dates contradictoires. Vérifiez la disponibilité de chaque candidat pour la date effectivement confirmée avant toute proposition."
+        },
+        {
+          "type": "p",
+          "text": "Appliquez des critères communs : preuves consultables, durées maîtrisées, répartition humain/IA expliquée et secours testé. Chaque candidat non retenu reçoit également un retour documenté et une prochaine action."
+        },
+        {
+          "type": "note",
+          "text": "FINALISTE PROPOSÉ ≠ FINALISTE CONFIRMÉ.\nLa confirmation appartient au Prof. Abderrahman EL HISSE."
+        },
+        {
+          "type": "h",
+          "text": "11 · Ressources locales"
+        },
+        {
+          "type": "p",
+          "text": "Les renvois R1 à R8 relient ce guide aux documents du support. Dans le PDF, ils conduisent à cette page ; dans le HTML compagnon, ouvrez les liens vers les pièces locales. Conservez le guide avec le dossier S27 pour garder ces accès."
+        },
+        {
+          "type": "resources"
+        },
+        {
+          "type": "p",
+          "text": "Les pièces restent dans le dossier S27 ; aucune URL publique n’est certifiée par ce guide. Pour présenter : ouvrir le support local, rubrique Ressources, ou utiliser le secours P07 décrit page 3."
+        },
+        {
+          "type": "note",
+          "text": "L’IA assiste. L’humain pilote, contrôle et décide."
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "R1",
+      "label": "Portfolio S26 et index P01 à P10",
+      "path": "edition-automne-s27/phase6/public/cas-formateur/documents/references/portfolio-s26.md"
+    },
+    {
+      "id": "R2",
+      "label": "Modèles de travail : pitch, Preuve 27, grille",
+      "path": "livrables-s27/phase6-automne",
+      "kind": "models"
+    },
+    {
+      "id": "R3",
+      "label": "P07 : correction, palettes avant/après et diff",
+      "path": "edition-automne-s27/phase6/public/cas-formateur/secours/preuves/P07.md",
+      "kind": "proof"
+    },
+    {
+      "id": "R4",
+      "label": "Secours documentaire P07",
+      "path": "edition-automne-s27/phase6/public/cas-formateur/secours/index.html"
+    },
+    {
+      "id": "R5",
+      "label": "Preuve 26 : rôles humain / IA",
+      "path": "edition-automne-s27/phase6/public/cas-formateur/documents/references/preuve26.md"
+    },
+    {
+      "id": "R6",
+      "label": "Pitch de progression Automne V3",
+      "path": "livrables-s27/pitch-progression-automne-v3.md"
+    },
+    {
+      "id": "R7",
+      "label": "Analyse des essais du 27 décembre",
+      "path": "docs/02-analyse-test2-pitch-2026-12-27.md"
+    },
+    {
+      "id": "R8",
+      "label": "Démarrer le support local de phase 6",
+      "path": "LIRE-S27-PHASE6-AUTOMNE.md"
+    }
+  ]
+}

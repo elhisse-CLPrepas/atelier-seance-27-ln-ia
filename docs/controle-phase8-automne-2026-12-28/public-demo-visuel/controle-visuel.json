@@ -1,0 +1,156 @@
+{
+  "checked_at_utc": "2026-12-28T18:01:09.559Z",
+  "pass": false,
+  "results": [
+    {
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/",
+      "width": 1440,
+      "height": 900,
+      "pass": true,
+      "capture": "accueil-1440.png",
+      "title": "Démonstration réelle P07 · Pitch S27 · LN-IA",
+      "h1": 1,
+      "overflow": false,
+      "brokenEagerImages": [],
+      "h2": [
+        "Le parcours",
+        "La preuve",
+        "La répétition",
+        "Une démonstration séparée de l’atelier"
+      ]
+    },
+    {
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/index.html#correction",
+      "width": 1440,
+      "height": 900,
+      "pass": true,
+      "capture": "secours-p07-1440.png",
+      "title": "Secours P07 · S27 Automne",
+      "h1": 1,
+      "overflow": false,
+      "brokenEagerImages": [],
+      "h2": [
+        "Besoin et ouverture",
+        "Avant / après : les valeurs conservées",
+        "Résultat observable et limite",
+        "Pièces exactes à consulter"
+      ]
+    },
+    {
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/index.html#livrables",
+      "width": 1440,
+      "height": 900,
+      "pass": false,
+      "capture": "production-s25-1440.png",
+      "title": "Atelier S25 · Sélectionner les preuves de sa progression | LN-IA",
+      "h1": 1,
+      "overflow": false,
+      "brokenEagerImages": [
+        null
+      ],
+      "h2": [
+        "Calendrier du Module 07",
+        "Trois fichiers à remettre",
+        "Préparer votre dossier",
+        "De la production à la preuve",
+        "Les preuves réelles du Challenge Automne",
+        "Construire votre sélection",
+        "Utiliser l’IA pour classer et comparer",
+        "Vérifier le dossier avant S26",
+        "Montrer une correction testable",
+        "Passer de la sélection au portfolio",
+        "Télécharger les supports de la séance",
+        "Affiche du Module 07"
+      ]
+    },
+    {
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/",
+      "width": 360,
+      "height": 900,
+      "pass": true,
+      "capture": "accueil-360.png",
+      "title": "Démonstration réelle P07 · Pitch S27 · LN-IA",
+      "h1": 1,
+      "overflow": false,
+      "brokenEagerImages": [],
+      "h2": [
+        "Le parcours",
+        "La preuve",
+        "La répétition",
+        "Une démonstration séparée de l’atelier"
+      ]
+    },
+    {
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/index.html#correction",
+      "width": 360,
+      "height": 900,
+      "pass": true,
+      "capture": "secours-p07-360.png",
+      "title": "Secours P07 · S27 Automne",
+      "h1": 1,
+      "overflow": false,
+      "brokenEagerImages": [],
+      "h2": [
+        "Besoin et ouverture",
+        "Avant / après : les valeurs conservées",
+        "Résultat observable et limite",
+        "Pièces exactes à consulter"
+      ]
+    },
+    {
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/index.html#livrables",
+      "width": 360,
+      "height": 900,
+      "pass": false,
+      "capture": "production-s25-360.png",
+      "title": "Atelier S25 · Sélectionner les preuves de sa progression | LN-IA",
+      "h1": 1,
+      "overflow": false,
+      "brokenEagerImages": [
+        null
+      ],
+      "h2": [
+        "Calendrier du Module 07",
+        "Trois fichiers à remettre",
+        "Préparer votre dossier",
+        "De la production à la preuve",
+        "Les preuves réelles du Challenge Automne",
+        "Construire votre sélection",
+        "Utiliser l’IA pour classer et comparer",
+        "Vérifier le dossier avant S26",
+        "Montrer une correction testable",
+        "Passer de la sélection au portfolio",
+        "Télécharger les supports de la séance",
+        "Affiche du Module 07"
+      ]
+    }
+  ],
+  "errors": [],
+  "httpErrors": [
+    {
+      "url": "https://elhisse-clprepas.github.io/favicon.ico",
+      "status": 404
+    }
+  ],
+  "failedRequests": [],
+  "consoleErrors": [],
+  "requests": [
+    "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/",
+    "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/style.css",
+    "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/assets/logo-ln-ia.png",
+    "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/index.html",
+    "https://elhisse-clprepas.github.io/favicon.ico",
+    "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/index.html",
+    "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/assets/index-B2hYp6mG.js",
+    "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/assets/index-C4a8K9u2.css",
+    "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/assets/inter-regular-CaS1pYGr.woff2",
+    "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/logo-ln-ia.webp",
+    "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/module-07/s25.webp",
+    "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/assets/barlow-condensed-bold-P7caT00I.woff2",
+    "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/assets/inter-bold-Bum26yvJ.woff2"
+  ],
+  "limits": [
+    "Browser checks and screenshots do not certify human rehearsal or individual learning outcomes.",
+    "Historical P03/P08 missing references documented separately."
+  ]
+}

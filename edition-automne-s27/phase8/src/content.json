@@ -1,0 +1,50 @@
+{
+  "pitch": [
+    {
+      "title": "Activité ou sujet",
+      "text": "Bonjour à toutes et à tous. Je suis le Professeur Abderrahman EL HISSE. Je pilote le Challenge 100 Jours LN-IA, relance d’automne 2026.\n\nJe conçois et fais évoluer des ateliers dont les productions peuvent être retrouvées, expliquées et contrôlées. Mon portfolio s’appuie sur les preuves sélectionnées en séance 25 et organisées en séance 26.\n\nCette préparation répond à un besoin concret."
+    },
+    {
+      "title": "Besoin traité",
+      "text": "Les participants et le formateur ont besoin de supports cohérents et de preuves consultables. Je veux pouvoir expliquer ce qui a été produit, ce qui a changé et comment le vérifier.\n\nPour rendre cette méthode concrète, j’ai choisi une correction documentée du support de la séance 25."
+    },
+    {
+      "title": "Production principale",
+      "text": "Ce support suit les onze rubriques communes à nos ateliers. La preuve P07 montre une correction de son identité visuelle.\n\nElle figure dans l’index des dix preuves du portfolio. Je l’ai retenue parce que nous disposons des deux états du travail et du document qui les compare. La progression peut donc être examinée.\n\nVoici le changement."
+    },
+    {
+      "title": "Progression avant/après",
+      "text": "Avant, la palette prévoyait un fond sombre et un texte clair. Après, elle prévoit un fond ivoire, des surfaces blanches et un texte bleu nuit. Le motif documenté était de retrouver la palette claire LN-IA.\n\nLes deux versions sont conservées dans l’historique Git. Lors de la préparation S27, leur correspondance avec les pièces du dossier a été vérifiée.\n\nJe peux montrer cette correction. Elle établit un changement de code ; elle ne mesure pas les apprentissages des participants.\n\nCette limite fait partie de ma méthode."
+    },
+    {
+      "title": "Méthode avec l’IA",
+      "text": "Je définis le besoin et le cadre. L’assistant IA examine les sources et aide à préparer les documents, la synthèse et le code. Les contrôles techniques rendent le travail inspectable. La décision pédagogique reste la mienne.\n\nLa Preuve 26 consigne cette répartition. J’ai validé le contenu du portfolio S26 le 25 décembre 2026. Cette validation concerne le dispositif ; elle ne certifie pas les compétences de chaque participant.\n\nMa prochaine étape est d’utiliser ces preuves dans une présentation orale maîtrisée."
+    },
+    {
+      "title": "Prochaine étape",
+      "text": "Après cet essai, je vais simplifier les passages les plus longs et répéter. Je préparerai aussi une démonstration courte de P07 et un secours local testé.\n\nÀ chaque essai, je relèverai la durée réelle et une correction utile. Le critère reste simple : expliquer le besoin, montrer la correction et sa preuve, puis annoncer la limite.\n\nJe vous propose d’appliquer cette démarche à vos propres productions.\n\nL’IA assiste. L’humain pilote, contrôle et décide."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Quel besoin professionnel votre projet traite-t-il ?",
+      "answer": "Les participants et le formateur ont besoin de supports cohérents et de preuves consultables. Dans ce projet, je veux pouvoir expliquer ce qui a été produit, ce qui a changé et comment le vérifier. La correction de la palette S25 me permet d’illustrer cette méthode avec une réalisation existante et des pièces conservées.",
+      "limit": "aucun résultat client, gain de temps ou effet d’apprentissage n’est mesuré par cette correction."
+    },
+    {
+      "question": "Quelle preuve montre le mieux votre progression et pourquoi ?",
+      "answer": "Je retiens P07 parce qu’elle permet de comparer deux états du même travail. Avant, la palette déclarait un fond sombre ; après, elle déclare un fond ivoire et un texte bleu nuit. Les deux extraits et le diff sont conservés. Je peux donc montrer la correction et sa provenance, avec une limite claire sur ce qu’elle prouve.",
+      "limit": "le diff établit un changement de code ; le build actuel ne recrée pas automatiquement les deux rendus historiques."
+    },
+    {
+      "question": "Quel rôle l’IA a-t-elle joué et qu’avez-vous contrôlé vous-même ?",
+      "answer": "Je définis le besoin et le cadre pédagogique. J’ai validé le contenu du portfolio S26 et confirmé le cadre de cet atelier ; j’ai aussi réalisé deux essais de pitch. L’assistant a préparé les synthèses, les fichiers et les contrôles techniques consignés. Je garde la décision sur le contenu présenté. Je distingue ces rôles sans m’attribuer les vérifications Git réalisées par l’assistant.",
+      "limit": "la validation porte sur le contenu et le cadre. L’attribution historique de chaque ligne du correctif P07 n’est pas établie par ces sources. Les repères audio automatiques ne deviennent pas des mesures humaines par cette validation."
+    },
+    {
+      "question": "Quelle limite reconnaissez-vous et quelle est votre prochaine étape ?",
+      "answer": "La preuve P07 montre une correction du code ; elle ne mesure pas les apprentissages des participants. Ma prochaine étape est de répéter ce parcours de démonstration, de mesurer mes réponses et de maîtriser le secours local sur le poste de projection. Je conserverai les durées réellement observées et une correction utile après chaque essai, puis je déciderai de la version à présenter.",
+      "limit": "les répétitions de cette démonstration et des réponses ne sont pas encore mesurées. La disponibilité technique des fichiers ne prouve pas la maîtrise orale."
+    }
+  ]
+}

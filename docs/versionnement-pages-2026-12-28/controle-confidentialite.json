@@ -1,0 +1,26 @@
+{
+  "files_checked": 560,
+  "unique_blobs_checked": 317,
+  "bytes": 94017867,
+  "secret_findings": [],
+  "contacts_to_review": [],
+  "documents": [
+    {
+      "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/guide-source/Guide-source-Module-07-LN-IA-Automne-2026.docx",
+      "xml_parts": 18,
+      "embedded_objects": 0
+    },
+    {
+      "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/guide-source/Guide-source-Module-07-LN-IA-Automne-2026.pdf",
+      "pages": 30,
+      "attachments": 0
+    },
+    {
+      "path": "edition-automne-s27/phase8/public/guides/guide-s27-automne-2026-12-28.pdf",
+      "pages": 8,
+      "attachments": 0
+    }
+  ],
+  "scope": "Texte, motifs connus, chaines binaires en clair, XML DOCX, texte/metadonnees PDF. Aucune valeur detectee reproduite.",
+  "limits": "Audit cible, sans garantie exhaustive ; captures revues dans les recettes correspondantes."
+}

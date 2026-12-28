@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-28",
+  "pass": true,
+  "checks": {
+    "eight_pages": true,
+    "a4": true,
+    "no_blank_pages": true,
+    "no_outside_text": true,
+    "logo_each_page": true,
+    "page_numbers": true,
+    "six_pitch_blocks_exact": true,
+    "four_answers_exact": true,
+    "four_questions_exact": true,
+    "expected_page_content": true,
+    "eleven_rubrics": true,
+    "internal_links": true,
+    "no_replacement_character": true,
+    "no_legacy_measure": true,
+    "no_private_path": true,
+    "no_secret_pattern": true,
+    "no_embedded_javascript": true,
+    "unencrypted": true
+  },
+  "pages": [
+    {
+      "page": 1,
+      "characters": 1002,
+      "size": [
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "outside_margins": 0,
+      "images": 1,
+      "footer": true
+    },
+    {
+      "page": 2,
+      "characters": 1824,
+      "size": [
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "outside_margins": 0,
+      "images": 1,
+      "footer": true
+    },
+    {
+      "page": 3,
+      "characters": 1774,
+      "size": [
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "outside_margins": 0,
+      "images": 1,
+      "footer": true
+    },
+    {
+      "page": 4,
+      "characters": 1838,
+      "size": [
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "outside_margins": 0,
+      "images": 1,
+      "footer": true
+    },
+    {
+      "page": 5,
+      "characters": 1956,
+      "size": [
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "outside_margins": 0,
+      "images": 1,
+      "footer": true
+    },
+    {
+      "page": 6,
+      "characters": 2982,
+      "size": [
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "outside_margins": 0,
+      "images": 1,
+      "footer": true
+    },
+    {
+      "page": 7,
+      "characters": 2856,
+      "size": [
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "outside_margins": 0,
+      "images": 1,
+      "footer": true
+    },
+    {
+      "page": 8,
+      "characters": 1520,
+      "size": [
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "outside_margins": 0,
+      "images": 1,
+      "footer": true
+    }
+  ],
+  "links": 19,
+  "sha256": "f580ed418f850e009f2c51a71eab2acfe8f1b134e45455cb9198718f8ffc2ba7",
+  "bytes": 1170041,
+  "tools": {
+    "reportlab": "5.0.1",
+    "pypdf": "6.14.2",
+    "PyMuPDF": "1.28.0"
+  },
+  "limitation": "Technical checks and page renders; human pedagogical validation remains required."
+}

@@ -1,0 +1,31 @@
+{
+  "checked_at_utc": "2026-12-28T18:03:57.792555+00:00",
+  "screenshots_inspected": [
+    "accueil-1440.png",
+    "accueil-360.png",
+    "secours-p07-1440.png",
+    "secours-p07-360.png",
+    "production-s25-1440.png",
+    "production-s25-360.png"
+  ],
+  "visual_result": "Six captures inspected; readable content, responsive layout, no overlap or horizontal overflow observed.",
+  "javascript_exceptions": 0,
+  "console_errors": 0,
+  "failed_requests": 0,
+  "http_warning": {
+    "url": "https://elhisse-clprepas.github.io/favicon.ico",
+    "status": 404,
+    "assessment": "Automatic origin favicon request outside this repository path; does not prevent content from loading."
+  },
+  "image_test_false_positive": {
+    "source": "secours/production-s25/assets/index-B2hYp6mG.js",
+    "markup": "<img alt=\"\" />",
+    "found_in_source": true,
+    "dialog_nearby": true,
+    "assessment": "Source-less gallery placeholder counted by initial predicate. No requested image resource failed; committed images already checked by HTTP and Git blob hash."
+  },
+  "raw_report_preserved": "controle-visuel.json",
+  "raw_result_note": "Original automatic pass=false preserved. Two S25 failures concern a source-less placeholder. The separate favicon warning is real and non-blocking.",
+  "site_changed": false,
+  "human_rehearsal_validated": false
+}

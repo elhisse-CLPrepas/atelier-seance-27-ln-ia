@@ -1,0 +1,1650 @@
+{
+  "checked_at_utc": "2026-12-28T17:57:12.650280+00:00",
+  "base_url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/",
+  "expected_commit": "1138bac3620b38324948091961f40ea2ed45d512",
+  "before": {
+    "pages": {
+      "status": "built",
+      "html_url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/",
+      "source": {
+        "branch": "feat/pitch-presentation-seance-27",
+        "path": "/"
+      },
+      "build_type": "legacy"
+    },
+    "latest_build": {
+      "status": "built",
+      "commit": "1138bac3620b38324948091961f40ea2ed45d512",
+      "error": {
+        "message": null
+      },
+      "created_at": "2026-12-28T18:55:02Z",
+      "updated_at": "2026-12-28T18:55:49Z"
+    }
+  },
+  "after": {
+    "pages": {
+      "status": "built",
+      "html_url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/",
+      "source": {
+        "branch": "feat/pitch-presentation-seance-27",
+        "path": "/"
+      },
+      "build_type": "legacy"
+    },
+    "latest_build": {
+      "status": "built",
+      "commit": "1138bac3620b38324948091961f40ea2ed45d512",
+      "error": {
+        "message": null
+      },
+      "created_at": "2026-12-28T18:55:02Z",
+      "updated_at": "2026-12-28T18:55:49Z"
+    }
+  },
+  "summary": {
+    "requests": 176,
+    "passed": 176,
+    "failures": 0,
+    "deployed_commit_matches": true,
+    "pages_built": true,
+    "latest_build_built": true
+  },
+  "results": [
+    {
+      "path": ".gitignore",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/.gitignore",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "bytes": 52,
+      "git_blob_matches": true,
+      "sha256": "54425d196b389d1364dcfd2ff2d954a494dc1386a85240866ab8dbeec15b9444"
+    },
+    {
+      "path": ".nojekyll",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/.nojekyll",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "bytes": 0,
+      "git_blob_matches": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "AGENTS.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/AGENTS.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2893,
+      "git_blob_matches": true,
+      "sha256": "c08e565fdf0f56cdd4313e46412936023f162ebc6bcc14d6735dd39fd5f5bf18"
+    },
+    {
+      "path": "CONTROLES-LOCAUX.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/CONTROLES-LOCAUX.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3871,
+      "git_blob_matches": true,
+      "sha256": "6ff13863bf2ba45d590f2d3dbd6fa05f09f4940cd3ccc7572cb2af07b1056d99"
+    },
+    {
+      "path": "INSTRUCTIONS-PRODUCTION-S27.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/INSTRUCTIONS-PRODUCTION-S27.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2129,
+      "git_blob_matches": true,
+      "sha256": "b7f3a7fc63055c90844db78c961eb9d4becf7c077aa10315084759ab1fe691f5"
+    },
+    {
+      "path": "LICENSE-ASSETS.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/LICENSE-ASSETS.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 844,
+      "git_blob_matches": true,
+      "sha256": "5040cf989f660a2e73f46180165190743c5e5f58950c5b69fd8161d8e6b089bd"
+    },
+    {
+      "path": "PROMPT-MAITRE-PRODUCTION-S27.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/PROMPT-MAITRE-PRODUCTION-S27.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2361,
+      "git_blob_matches": true,
+      "sha256": "ffee2d157f3e3f57234b8d7db7554c8d5bd103a9c2e4d275ba98cf1f91665470"
+    },
+    {
+      "path": "README.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/README.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3264,
+      "git_blob_matches": true,
+      "sha256": "b7013c3cb7d8ae9549265c8ef74091e858f0444137460081adaa3719ddef5281"
+    },
+    {
+      "path": "assets/logo-ln-ia.png",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/assets/logo-ln-ia.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 856856,
+      "git_blob_matches": true,
+      "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963"
+    },
+    {
+      "path": "documents/03-plan-demonstration-automne-v2.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/documents/03-plan-demonstration-automne-v2.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 6439,
+      "git_blob_matches": true,
+      "sha256": "13b1b284acfba9cd5d33bad483fe5268250410b1e0afa29c6bdb7bea5f5845ab"
+    },
+    {
+      "path": "documents/04-questions-reponses-automne-v2.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/documents/04-questions-reponses-automne-v2.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 5133,
+      "git_blob_matches": true,
+      "sha256": "182419b27457c48c8d5b26e258ee4c82e7b4878ee1c6adaacebc760e7ceac513"
+    },
+    {
+      "path": "documents/pitch-progression-automne-v3.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/documents/pitch-progression-automne-v3.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 6262,
+      "git_blob_matches": true,
+      "sha256": "192ccd754c07cd8e02989e31739d7f905f078e8f0b573a904b0d06b7cabbf0ba"
+    },
+    {
+      "path": "documents/references/analyse-test2.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/documents/references/analyse-test2.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 12058,
+      "git_blob_matches": true,
+      "sha256": "6168344c6d243bf0449a1fc27c29128b7910c3682971d36f3eb748c679ad8217"
+    },
+    {
+      "path": "documents/references/consigne-preparation-s27.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/documents/references/consigne-preparation-s27.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 12218,
+      "git_blob_matches": true,
+      "sha256": "1df977297894cd993a032c0c336f6c08aa3116e65c0230fe540e0afc9c76f6a2"
+    },
+    {
+      "path": "documents/references/controle-sources-phase1.json",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/documents/references/controle-sources-phase1.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 7409,
+      "git_blob_matches": true,
+      "sha256": "b0e78f3ec8881a488e658b56685e842ecafed8b6e2b675a87948abe35c1bfa06"
+    },
+    {
+      "path": "documents/references/fiche-apres-test2.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/documents/references/fiche-apres-test2.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2505,
+      "git_blob_matches": true,
+      "sha256": "1790327254e7aba3099498684f9fcd91d4683b92fab43e611aa3feb1e7441a24"
+    },
+    {
+      "path": "documents/references/matrice-sources-pitch.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/documents/references/matrice-sources-pitch.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 17924,
+      "git_blob_matches": true,
+      "sha256": "01760b0e8937ec6e358a35c88876e5c4222d4eb770c20c10d7f7971176252203"
+    },
+    {
+      "path": "documents/references/portfolio-s26.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/documents/references/portfolio-s26.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 9875,
+      "git_blob_matches": true,
+      "sha256": "dfacee433aae6678e2061e95c4992bbfd3e8c4f5451d2f426f8e3cf19285aa11"
+    },
+    {
+      "path": "documents/references/preuve26.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/documents/references/preuve26.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2072,
+      "git_blob_matches": true,
+      "sha256": "961fe5c464732417f35f6a4e0f6f0a6f61f2613765b8ba87a46216ed248fc1fa"
+    },
+    {
+      "path": "documents/references/progression-avant-apres.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/documents/references/progression-avant-apres.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2495,
+      "git_blob_matches": true,
+      "sha256": "ed79b270e72d680188e5b34bb5077dbf28b7b439a037174aa9b6a768b1494f9b"
+    },
+    {
+      "path": "documents/references/rapport-phase3.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/documents/references/rapport-phase3.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 13641,
+      "git_blob_matches": true,
+      "sha256": "a30f19e8e015f12ed09a44fd881a852565ff32d1160bb5468a71f255a63f2e0f"
+    },
+    {
+      "path": "index.html",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 3617,
+      "git_blob_matches": true,
+      "sha256": "f8ac41c3025c75ae019db0e0e8fbec962cfd102fcc64659450ada1b90b9326b7"
+    },
+    {
+      "path": "liste-blanche-git.txt",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/liste-blanche-git.txt",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 10972,
+      "git_blob_matches": true,
+      "sha256": "8a017e2839756736e047f6b1ee88a7a4a295d591400344d55a38b9f30afd6578"
+    },
+    {
+      "path": "manifest-provenance.json",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/manifest-provenance.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 96140,
+      "git_blob_matches": true,
+      "sha256": "63ff43a6fbbd79e9e25019ca35c0d22d1e119722231e8ed0798912cadd0e8a5f"
+    },
+    {
+      "path": "secours/index.html",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 17854,
+      "git_blob_matches": true,
+      "sha256": "9a5034b5ea62b487448a1e58867ee8681d7732deaeae666cd973218a3e0c8dc4"
+    },
+    {
+      "path": "secours/manifest-copies.json",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/manifest-copies.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 50495,
+      "git_blob_matches": true,
+      "sha256": "52173b6f9621854efa776484005e809da274a01dafc7daf8e29cc860dfa6b145"
+    },
+    {
+      "path": "secours/preuves/P07.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/preuves/P07.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2655,
+      "git_blob_matches": true,
+      "sha256": "1d334cb1ca302c4d92e32d08cbdcbf6bc1f756897094f0ba52b695eb48606499"
+    },
+    {
+      "path": "secours/preuves/correction-palette.diff",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/preuves/correction-palette.diff",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "bytes": 6005,
+      "git_blob_matches": true,
+      "sha256": "3ebbb28c5f707c4d0103db41f827ccaf1fc02e2834c35425439593cd37a3f514"
+    },
+    {
+      "path": "secours/preuves/palette-apres.css",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/preuves/palette-apres.css",
+      "status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 598,
+      "git_blob_matches": true,
+      "sha256": "da466af067e29ea48fab7019bff73b76065661c5d22ce3feaca84e495c5a697c"
+    },
+    {
+      "path": "secours/preuves/palette-avant.css",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/preuves/palette-avant.css",
+      "status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 597,
+      "git_blob_matches": true,
+      "sha256": "f5e01a99dcddc0673bf3cbdd5bc9f7cee76f772553e824482c6530eaaa269a58"
+    },
+    {
+      "path": "secours/preuves/validation-contenu-s26.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/preuves/validation-contenu-s26.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1856,
+      "git_blob_matches": true,
+      "sha256": "75f496fc6d93ec83fefd5d51b2909b279a274c30e4d408eb914ec95e24337415"
+    },
+    {
+      "path": "secours/production-s25/Affiches-M07/Affiche-finale-28-decembre-2026-quatre-finalistes.png",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/Affiches-M07/Affiche-finale-28-decembre-2026-quatre-finalistes.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 1777928,
+      "git_blob_matches": true,
+      "sha256": "c5324292a3430716ba5060ef12ea309df64b92a72cc35316d4faa4caba07a756"
+    },
+    {
+      "path": "secours/production-s25/Affiches-M07/Affiche-portfolio-module07.png",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/Affiches-M07/Affiche-portfolio-module07.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 1970748,
+      "git_blob_matches": true,
+      "sha256": "af0f732b26c5f9ac43c6b84a7220471f1adeeab0fdade4cc7beab9117dcffddc"
+    },
+    {
+      "path": "secours/production-s25/Affiches-M07/Affiche-presentation-seance-25-MODULE07.png",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/Affiches-M07/Affiche-presentation-seance-25-MODULE07.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 2059051,
+      "git_blob_matches": true,
+      "sha256": "26392a6cbf69c78f69e70b1c129b8ed2f7ef6309b44485b33b4afd8ed7c56c17"
+    },
+    {
+      "path": "secours/production-s25/Affiches-M07/Affiche-presentation-seance-26-Module07.png",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/Affiches-M07/Affiche-presentation-seance-26-Module07.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 2062837,
+      "git_blob_matches": true,
+      "sha256": "9ed63dc4ad6adf26191980f1e04abcebe3c1cf1155b6c41162b761282c9e25f4"
+    },
+    {
+      "path": "secours/production-s25/Affiches-M07/Affiche-presentation-seance-28-finale-offichielle.png",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/Affiches-M07/Affiche-presentation-seance-28-finale-offichielle.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 1756080,
+      "git_blob_matches": true,
+      "sha256": "1f8ba233325f581575be1469e95e6c29f750c51fb7227853edbabee2b6ce2b19"
+    },
+    {
+      "path": "secours/production-s25/Affiches-M07/Affiche-presentation-séance26.png",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/Affiches-M07/Affiche-presentation-s%C3%A9ance26.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 2062837,
+      "git_blob_matches": true,
+      "sha256": "9ed63dc4ad6adf26191980f1e04abcebe3c1cf1155b6c41162b761282c9e25f4"
+    },
+    {
+      "path": "secours/production-s25/Affiches-M07/Affiche-présentation-module-O7.png",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/Affiches-M07/Affiche-pr%C3%A9sentation-module-O7.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 1967496,
+      "git_blob_matches": true,
+      "sha256": "3326e3352e9b96a55c9f45233bd46444e456364a6112cc0542704b69bc2dd8a1"
+    },
+    {
+      "path": "secours/production-s25/Affiches-M07/affiche-presentation-seance-27-pitch-portfolio-ln-ia.png",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/Affiches-M07/affiche-presentation-seance-27-pitch-portfolio-ln-ia.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 1986725,
+      "git_blob_matches": true,
+      "sha256": "dfcb4b22f88bf9f841d50fde326441c900c3b323d55a957a7942155f98f08584"
+    },
+    {
+      "path": "secours/production-s25/Affiches-M07/couverture-guide-source-module-07.png",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/Affiches-M07/couverture-guide-source-module-07.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 1897766,
+      "git_blob_matches": true,
+      "sha256": "fc00f47ffc745cfda5c47cf2fb8eb00ec4ff05f8d7a2e1169318a9f262f1ce42"
+    },
+    {
+      "path": "secours/production-s25/assets/OFL-Barlow-Condensed-Bz6qbqoO.txt",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/assets/OFL-Barlow-Condensed-Bz6qbqoO.txt",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 4377,
+      "git_blob_matches": true,
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+    },
+    {
+      "path": "secours/production-s25/assets/OFL-Inter-RF0OG9Le.txt",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/assets/OFL-Inter-RF0OG9Le.txt",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 4377,
+      "git_blob_matches": true,
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "path": "secours/production-s25/assets/barlow-condensed-bold-P7caT00I.woff2",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/assets/barlow-condensed-bold-P7caT00I.woff2",
+      "status": 200,
+      "content_type": "font/woff2",
+      "bytes": 24524,
+      "git_blob_matches": true,
+      "sha256": "5257f136ca41a38589428fa0aae76d573160643f19e4a0392a7b8c188be3e502"
+    },
+    {
+      "path": "secours/production-s25/assets/index-B2hYp6mG.js",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/assets/index-B2hYp6mG.js",
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "bytes": 45945,
+      "git_blob_matches": true,
+      "sha256": "45a152e88fcbed2a0a29e1e4452081fc9c8c045f0298c6c5e7a0999313b30acf"
+    },
+    {
+      "path": "secours/production-s25/assets/index-C4a8K9u2.css",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/assets/index-C4a8K9u2.css",
+      "status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 21775,
+      "git_blob_matches": true,
+      "sha256": "eb292383c24907ddfad541b509c36f2ac0d6225a6aa48be02e92dd44f6f27903"
+    },
+    {
+      "path": "secours/production-s25/assets/inter-bold-Bum26yvJ.woff2",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/assets/inter-bold-Bum26yvJ.woff2",
+      "status": 200,
+      "content_type": "font/woff2",
+      "bytes": 31844,
+      "git_blob_matches": true,
+      "sha256": "d5f34ad3f32b6a0b8a8e48c7de9de5404d568f37458e3bde0f3731f4b4556e08"
+    },
+    {
+      "path": "secours/production-s25/assets/inter-regular-CaS1pYGr.woff2",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/assets/inter-regular-CaS1pYGr.woff2",
+      "status": 200,
+      "content_type": "font/woff2",
+      "bytes": 30824,
+      "git_blob_matches": true,
+      "sha256": "daad0b3c70b427402f0dfce82a997ec659e70b3e90b3c048624458547efd38de"
+    },
+    {
+      "path": "secours/production-s25/demo/01-capture-etat-initial.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demo/01-capture-etat-initial.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 52924,
+      "git_blob_matches": true,
+      "sha256": "9556b37a8099461f9af684c74ca4b92ef0c5088ace8db6cfeefdd5933d4e3f2d"
+    },
+    {
+      "path": "secours/production-s25/demo/02-mini-site-corrige/index.html",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demo/02-mini-site-corrige/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 3772,
+      "git_blob_matches": true,
+      "sha256": "4be5a92190c550cb58fb33d17638c8c0cc46b791ae73c55e0ecc046a65a89f2d"
+    },
+    {
+      "path": "secours/production-s25/demo/03-fiche-preuve-correction-bouton.html",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demo/03-fiche-preuve-correction-bouton.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 5352,
+      "git_blob_matches": true,
+      "sha256": "cb8b9504859cae0db7079c3dfd7a91feed8180692be6dc576b7fcb55b9fd1827"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/assets/index-B9awolN0.css",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/assets/index-B9awolN0.css",
+      "status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 18217,
+      "git_blob_matches": true,
+      "sha256": "f9403a9324fba49a90a39e479a5bd89e1f2fac888c53f184981a1a91f7dd1a13"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/assets/index-BiRyToZn.js",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/assets/index-BiRyToZn.js",
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "bytes": 52269,
+      "git_blob_matches": true,
+      "sha256": "bbbde9d78a192eebdfcd64cf69258038ba73a1cc6dc235bd3b666f6696de270f"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/documents/00-diagnostic-perimetre.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/documents/00-diagnostic-perimetre.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2083,
+      "git_blob_matches": true,
+      "sha256": "a6b6f69270a0db89063eeb937e39842deb9fb19627bde8c2ada6b4b7a8900276"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/documents/01-inventaire-productions.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/documents/01-inventaire-productions.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3565,
+      "git_blob_matches": true,
+      "sha256": "9e2bfb0a3289021f3e384eb15741129716b355d5c236239d2e6240e7e4a586ab"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/documents/02-selection-preuves-portfolio.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/documents/02-selection-preuves-portfolio.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 12227,
+      "git_blob_matches": true,
+      "sha256": "2230133ca33e8acff28222622969c5c99f0801d14377e049ecfa2793bf07639f"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/documents/03-matrice-competences-preuves.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/documents/03-matrice-competences-preuves.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2810,
+      "git_blob_matches": true,
+      "sha256": "7249ac4baf98b140f1aa10631be65b648f020560a2da4d9a8ce5d00b4ed69040"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/documents/04-progression-avant-apres.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/documents/04-progression-avant-apres.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2486,
+      "git_blob_matches": true,
+      "sha256": "d32338eec814a4b1709f29502cd9717af1374c9ddab4fee4a2fcb05073873b8a"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/documents/05-preuve-25.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/documents/05-preuve-25.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1477,
+      "git_blob_matches": true,
+      "sha256": "f717415defed0156fd0fa357886ca80c85d772d7a912c7f026efea3f1f01c291"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/documents/06-portfolio-preuves-v1.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/documents/06-portfolio-preuves-v1.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 7403,
+      "git_blob_matches": true,
+      "sha256": "bf7880b625ec946777f4b0009bbb160330f9cef2d63aab85817f17cace063ef2"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/documents/07-rapport-controle-qualite.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/documents/07-rapport-controle-qualite.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3366,
+      "git_blob_matches": true,
+      "sha256": "e8288d9de794f20a07f5736c3e599b32832a3c5837e1ff244fa2a5afe879cf2b"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/documents/08-journal-suivi.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/documents/08-journal-suivi.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1258,
+      "git_blob_matches": true,
+      "sha256": "84cab60078adfa8c769ed888fef1e9f14fed0f6e77718239ecc93152f3e561fa"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/documents/09-conducteur-seance-et-reponses.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/documents/09-conducteur-seance-et-reponses.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3217,
+      "git_blob_matches": true,
+      "sha256": "52ecc24f4ed10151cdbc6759f8076d23cc152977be9f894fd6ea923abe3c863a"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/index.html",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 668,
+      "git_blob_matches": true,
+      "sha256": "2f1f1998c7613e1e6b1a6c92b279c1bbc111cb0c1cebcf842a29835db28ac154"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/logo-ln-ia.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/logo-ln-ia.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 7496,
+      "git_blob_matches": true,
+      "sha256": "fad1794fe83e035e0085ad40a1ec4ef9769a3188797e5da952f34aa36068a0c4"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/P01.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/P01.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2135,
+      "git_blob_matches": true,
+      "sha256": "dc6fa53eac3ce6b235cc744a1866c49cb7af8ae49d4bd565e0f7850e2ba36285"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/P02.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/P02.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3067,
+      "git_blob_matches": true,
+      "sha256": "53f286c073174b6f64f2c502ff96076f2dfbe0b7416e636c23b3b877b66e0d23"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/P03.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/P03.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3372,
+      "git_blob_matches": true,
+      "sha256": "84683fedcabf0008344bde9f0c7e9a7a0585fbbd5b4c44fc661e0890f15b6052"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/P04.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/P04.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3047,
+      "git_blob_matches": true,
+      "sha256": "c17b71999f4b52da3ff28e024a13b8ce2c28fb26bae032104db416b1b495f6e0"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/P05.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/P05.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2395,
+      "git_blob_matches": true,
+      "sha256": "9c52806c409176358a4426a78d833f37c556a64e8c2e4d6bcb08bec0c1508247"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/P06.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/P06.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1825,
+      "git_blob_matches": true,
+      "sha256": "44646e9735d42b03644f52341fafac76f1489d649fc1683a65635f2e57d20ca8"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/P07.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/P07.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2655,
+      "git_blob_matches": true,
+      "sha256": "1d334cb1ca302c4d92e32d08cbdcbf6bc1f756897094f0ba52b695eb48606499"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/P08-manifest.webmanifest",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/P08-manifest.webmanifest",
+      "status": 200,
+      "content_type": "application/manifest+json; charset=utf-8",
+      "bytes": 880,
+      "git_blob_matches": true,
+      "sha256": "cfb86780af68ab5811ed0834d9ac6ca3aab31ef08192adb9d10e15c0c804694c"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/P08-recette-actuelle.json",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/P08-recette-actuelle.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 2614,
+      "git_blob_matches": true,
+      "sha256": "2f63cfebabf5629e661fa9204ce8957c147cdca503c9bffd8ddb4a8a61dec48d"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/P08-service-worker.js",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/P08-service-worker.js",
+      "status": 200,
+      "content_type": "application/javascript; charset=utf-8",
+      "bytes": 1991,
+      "git_blob_matches": true,
+      "sha256": "11f1370d532bed6f46adceed950fe6a1f3e7cdd0fdfb9a065a4504fc76b3e78a"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/P08.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/P08.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 4199,
+      "git_blob_matches": true,
+      "sha256": "39c1541ea7b045801cce0453ec794ede0d0c321e808dbe7f0208e138dcaa4716"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/P09-correctif.diff",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/P09-correctif.diff",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "bytes": 1748,
+      "git_blob_matches": true,
+      "sha256": "9dc035eb704f5afc5990246d00353408667cd6d0b615b83a47daa6a937c743fe"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/P09-recette-historique.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/P09-recette-historique.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2403,
+      "git_blob_matches": true,
+      "sha256": "5476dcf6c1f9880b1640566558b432732b7a1ee654aad34ff87a81091ef9cab9"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/P09.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/P09.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2097,
+      "git_blob_matches": true,
+      "sha256": "f491fafacc9c7128d42cfe20604d254febfe95e6f53b290e61185e61de3cdcef"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/P10-diff-synchronisation.diff",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/P10-diff-synchronisation.diff",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "bytes": 3237,
+      "git_blob_matches": true,
+      "sha256": "012d055f84f9aefd21a9dff1bb064138eba92067068faa330136debf56a59ed3"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/P10.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/P10.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2773,
+      "git_blob_matches": true,
+      "sha256": "3d3318d48cf2675356caa4eae827c50187bf576efe27ed0c3444f13adec05db3"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/avant-apres.json",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/avant-apres.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 483,
+      "git_blob_matches": true,
+      "sha256": "73cf98e4d01009ba37a65bdd4cf83592c7c8e6f15816f782b5c7d60063147bac"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/correction-palette.diff",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/correction-palette.diff",
+      "status": 200,
+      "content_type": "application/octet-stream",
+      "bytes": 6005,
+      "git_blob_matches": true,
+      "sha256": "3ebbb28c5f707c4d0103db41f827ccaf1fc02e2834c35425439593cd37a3f514"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/manifeste.json",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/manifeste.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 15154,
+      "git_blob_matches": true,
+      "sha256": "036fd71ba48628f8721ed360a4f4d9ab93962b495e39242aaaaad011324cb1a5"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/palette-apres.css",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/palette-apres.css",
+      "status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 598,
+      "git_blob_matches": true,
+      "sha256": "da466af067e29ea48fab7019bff73b76065661c5d22ce3feaca84e495c5a697c"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/preuves/palette-avant.css",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/preuves/palette-avant.css",
+      "status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 597,
+      "git_blob_matches": true,
+      "sha256": "f5e01a99dcddc0673bf3cbdd5bc9f7cee76f772553e824482c6530eaaa269a58"
+    },
+    {
+      "path": "secours/production-s25/demonstration-reelle/synchronisation.json",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/demonstration-reelle/synchronisation.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 5124,
+      "git_blob_matches": true,
+      "sha256": "c05f6fba5cede1af0414aa60f69ee01aefd568820212648679b11903a4bf105f"
+    },
+    {
+      "path": "secours/production-s25/guide-source/Guide-source-Module-07-LN-IA-Automne-2026.docx",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/guide-source/Guide-source-Module-07-LN-IA-Automne-2026.docx",
+      "status": 200,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "bytes": 2802470,
+      "git_blob_matches": true,
+      "sha256": "6e5da5a77b61850868610c442df7c4b20a14bae3d4663f05cbaf428cc0868344"
+    },
+    {
+      "path": "secours/production-s25/guide-source/Guide-source-Module-07-LN-IA-Automne-2026.pdf",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/guide-source/Guide-source-Module-07-LN-IA-Automne-2026.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 1911912,
+      "git_blob_matches": true,
+      "sha256": "4e1a3319765ce7a2093a348e6b9aa1398eceb621526d3b3a9f5759f87f7edb5b"
+    },
+    {
+      "path": "secours/production-s25/images/fiche-01.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/fiche-01.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 103950,
+      "git_blob_matches": true,
+      "sha256": "f8cba90095416319c0291cdece3b1edb698d7742bbe3524390e9625c3bb407b5"
+    },
+    {
+      "path": "secours/production-s25/images/fiche-02.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/fiche-02.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 114668,
+      "git_blob_matches": true,
+      "sha256": "40e146b5ec99cf2496f92857df58129c1c341273b12dd72fd8f6bf5c8ef60b36"
+    },
+    {
+      "path": "secours/production-s25/images/fiche-03.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/fiche-03.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 134980,
+      "git_blob_matches": true,
+      "sha256": "f3177a03bdf96d5439e76b603954c5036771ad5d3ad8415a1d9304cb071f9978"
+    },
+    {
+      "path": "secours/production-s25/images/fiche-04.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/fiche-04.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 165222,
+      "git_blob_matches": true,
+      "sha256": "a40f1be41aaa38c42713b70bd10e0d7de297fd2580276aabd0b18d3066f3cb9c"
+    },
+    {
+      "path": "secours/production-s25/images/fiche-05.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/fiche-05.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 151996,
+      "git_blob_matches": true,
+      "sha256": "50eed2697abdb80834a5176d5dcd86ac382ea9bbe1d0cec83209242cb7133eb1"
+    },
+    {
+      "path": "secours/production-s25/images/fiche-06.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/fiche-06.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 140738,
+      "git_blob_matches": true,
+      "sha256": "8c95e1a7e8bd88164f3eafd625841f5b9e1671a3f59ac9543102d9f16ecc2520"
+    },
+    {
+      "path": "secours/production-s25/images/fiche-07.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/fiche-07.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 178490,
+      "git_blob_matches": true,
+      "sha256": "c4e79fd03d98d8f6341cc52da3a65a0e623a08e79c2060c818a9329826c8425a"
+    },
+    {
+      "path": "secours/production-s25/images/logo-ln-ia.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/logo-ln-ia.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 7496,
+      "git_blob_matches": true,
+      "sha256": "fad1794fe83e035e0085ad40a1ec4ef9769a3188797e5da952f34aa36068a0c4"
+    },
+    {
+      "path": "secours/production-s25/images/module-07/guide.png",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/module-07/guide.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 1897766,
+      "git_blob_matches": true,
+      "sha256": "fc00f47ffc745cfda5c47cf2fb8eb00ec4ff05f8d7a2e1169318a9f262f1ce42"
+    },
+    {
+      "path": "secours/production-s25/images/module-07/guide.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/module-07/guide.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 125938,
+      "git_blob_matches": true,
+      "sha256": "533bc692df228a0947ae60d8d14feeaae7e70032dbd120806241793cd31fdc47"
+    },
+    {
+      "path": "secours/production-s25/images/module-07/module.png",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/module-07/module.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 1989681,
+      "git_blob_matches": true,
+      "sha256": "c56a14b3160fcd146d5d79607a5b332bf3e05084440592b7c0f519dd28ce7b46"
+    },
+    {
+      "path": "secours/production-s25/images/module-07/module.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/module-07/module.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 124520,
+      "git_blob_matches": true,
+      "sha256": "9511519ea47a63bf9b264fe76bee99579135615e60149abb04b0a6c91c208e7e"
+    },
+    {
+      "path": "secours/production-s25/images/module-07/portfolio.png",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/module-07/portfolio.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 1970748,
+      "git_blob_matches": true,
+      "sha256": "af0f732b26c5f9ac43c6b84a7220471f1adeeab0fdade4cc7beab9117dcffddc"
+    },
+    {
+      "path": "secours/production-s25/images/module-07/portfolio.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/module-07/portfolio.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 135370,
+      "git_blob_matches": true,
+      "sha256": "728ec93fdb25ce655a0dd5f4ca3779b332d5bc2cd0b7fe9221e9d0eb1b55d9ce"
+    },
+    {
+      "path": "secours/production-s25/images/module-07/s25.png",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/module-07/s25.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 2059051,
+      "git_blob_matches": true,
+      "sha256": "26392a6cbf69c78f69e70b1c129b8ed2f7ef6309b44485b33b4afd8ed7c56c17"
+    },
+    {
+      "path": "secours/production-s25/images/module-07/s25.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/module-07/s25.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 152666,
+      "git_blob_matches": true,
+      "sha256": "0579d94a5fb2a9c145ffc485124b0b032543f4a8ee7f46bd01908b9dabafac71"
+    },
+    {
+      "path": "secours/production-s25/images/module-07/s26.png",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/module-07/s26.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 2062837,
+      "git_blob_matches": true,
+      "sha256": "9ed63dc4ad6adf26191980f1e04abcebe3c1cf1155b6c41162b761282c9e25f4"
+    },
+    {
+      "path": "secours/production-s25/images/module-07/s26.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/module-07/s26.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 138752,
+      "git_blob_matches": true,
+      "sha256": "4c60213e51b38d8b928da9f09cfa4700704d709e00d1be4277547ee8b8ac4529"
+    },
+    {
+      "path": "secours/production-s25/images/module-07/s27.png",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/module-07/s27.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 1986725,
+      "git_blob_matches": true,
+      "sha256": "dfcb4b22f88bf9f841d50fde326441c900c3b323d55a957a7942155f98f08584"
+    },
+    {
+      "path": "secours/production-s25/images/module-07/s27.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/module-07/s27.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 133826,
+      "git_blob_matches": true,
+      "sha256": "8b2d65ebd9adb480def56bd2b18fd3c94f0a872cd1db6b88dfa8752639245c54"
+    },
+    {
+      "path": "secours/production-s25/images/module-07/s28.png",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/module-07/s28.png",
+      "status": 200,
+      "content_type": "image/png",
+      "bytes": 1777928,
+      "git_blob_matches": true,
+      "sha256": "c5324292a3430716ba5060ef12ea309df64b92a72cc35316d4faa4caba07a756"
+    },
+    {
+      "path": "secours/production-s25/images/module-07/s28.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/module-07/s28.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 233130,
+      "git_blob_matches": true,
+      "sha256": "f1fe653cfdb1903538c1be459b6db29493a434c01f7ded60d1a9b211277f8aac"
+    },
+    {
+      "path": "secours/production-s25/images/module-07/sources.json",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/module-07/sources.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 2650,
+      "git_blob_matches": true,
+      "sha256": "9b027784cf1ba2e41bfe184e0787b96e79124689c72f8c2956a6c6cbe5d9c8df"
+    },
+    {
+      "path": "secours/production-s25/images/s25-affiche.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/s25-affiche.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 253240,
+      "git_blob_matches": true,
+      "sha256": "85050ea3f37165dad9ad5f2b1930d66f8bd1be236d7329fdb91a8e8bea529eeb"
+    },
+    {
+      "path": "secours/production-s25/images/s25-hero.webp",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/images/s25-hero.webp",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 126644,
+      "git_blob_matches": true,
+      "sha256": "3c953d98e59f070cd4cd3ada3c5a7e85a9eb80befbe74ce8671119a20eb5a7d9"
+    },
+    {
+      "path": "secours/production-s25/index.html",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/index.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 1523,
+      "git_blob_matches": true,
+      "sha256": "b65f3b95dd33db0b14b558e3fc6d6e8f39e86a6db8626cd05c1d89c7817a776a"
+    },
+    {
+      "path": "secours/production-s25/lecture-module-07.html",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/lecture-module-07.html",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 4314,
+      "git_blob_matches": true,
+      "sha256": "4c0dd28f4f95da85629bf1d8a4f89d2695ca8536c00ee21dc655df89e5efc903"
+    },
+    {
+      "path": "secours/production-s25/module-07/00-LIRE-EN-PREMIER.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/00-LIRE-EN-PREMIER.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 728,
+      "git_blob_matches": true,
+      "sha256": "f25217b9fa920062fa80a35ced997e4cdb387026c24edbda7b4dee185a72ba55"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S25/README.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S25/README.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1729,
+      "git_blob_matches": true,
+      "sha256": "9bdfb5cfed886666121d80cf46ca8a39df83a4fd59b86f52ee00f52432a7c009"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S25/checklist-controle.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S25/checklist-controle.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1448,
+      "git_blob_matches": true,
+      "sha256": "32e0f645876cc301ce4dc75a46316402b99530cbf67b72f9de017db389ffd5ac"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S25/fiche-candidat.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S25/fiche-candidat.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2040,
+      "git_blob_matches": true,
+      "sha256": "efc0ef7fcfa4e83e9e476579fad845241c2c4cfde99f09baec0307db553ea26a"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S25/preuve-25.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S25/preuve-25.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1358,
+      "git_blob_matches": true,
+      "sha256": "4a4d338ecf594d21fc3334b41cdec487c0029bb7083ea3f4575eb31299adeca7"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S25/prompts-candidats.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S25/prompts-candidats.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 4054,
+      "git_blob_matches": true,
+      "sha256": "e4ea938c7ec9cd1b5b87d112df4e9ae93f3ce1c49984fa2b4e6cc11900f81a00"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S25/support-formateur.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S25/support-formateur.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 4441,
+      "git_blob_matches": true,
+      "sha256": "58380b2c9d05eb368aeaaadc39a2aea9bb9996f1f17e0c0f28f96a61a77a6859"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S26/README.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S26/README.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1182,
+      "git_blob_matches": true,
+      "sha256": "11f2b01c4bd7ebb37b1e14b9e54f83fb3707499145d58a5368383f185ae660de"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S26/checklist-controle.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S26/checklist-controle.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1057,
+      "git_blob_matches": true,
+      "sha256": "b6cdb0f30e271381369d155d75ab048de90cd3d32c95efa0539e9a8a8cd1f5e6"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S26/fiche-candidat.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S26/fiche-candidat.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1408,
+      "git_blob_matches": true,
+      "sha256": "00341bd9e835dd51ac17ff83f60cac25e9baec5f176718fa2342c68b7df7480b"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S26/preuve-26.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S26/preuve-26.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 963,
+      "git_blob_matches": true,
+      "sha256": "fdb901c2da814ab7e6b89e83532148b886217e0c29f6ecaeeefd258101f9349c"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S26/scenario-demonstration.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S26/scenario-demonstration.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 5527,
+      "git_blob_matches": true,
+      "sha256": "d772c91bf60a7c58208f95ab74528d97c43ab137cdbf4f54228f0d6106ef0d0d"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S26/support-formateur.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S26/support-formateur.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3798,
+      "git_blob_matches": true,
+      "sha256": "420ddfefb01a14bb7eeddf373eed2543756f7fa597d639c2d26bd6733b658754"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S27/README.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S27/README.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1184,
+      "git_blob_matches": true,
+      "sha256": "b46e37d53a34ee61293f9aca56e3d16628b72f26a997b72683c872f3e598870e"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S27/checklist-controle.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S27/checklist-controle.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1132,
+      "git_blob_matches": true,
+      "sha256": "3db75b8e38b02d79f2219a3284a36e818ef5c904753940945c84b2b495a597d6"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S27/fiche-candidat.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S27/fiche-candidat.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1153,
+      "git_blob_matches": true,
+      "sha256": "8b63404f2357472c47fdc567bc5a28ac34544d559e65df79e027d88ae7d2f2c1"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S27/preuve-27.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S27/preuve-27.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 840,
+      "git_blob_matches": true,
+      "sha256": "28e0cf48a34534c997331e127cd870a9cad8514aa5cd38e0d0f16098ca18e420"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S27/support-formateur.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S27/support-formateur.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3729,
+      "git_blob_matches": true,
+      "sha256": "fd2fa1d8e0ccaf93bb27456df64b63fd59b743f063a745541ab2b2c0f452fc94"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S28/README.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S28/README.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1580,
+      "git_blob_matches": true,
+      "sha256": "a5042196353763ce2afec3a4398788056aa5b6cde7fd1e2a757062d75e5176d8"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S28/checklist-logistique-securite.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S28/checklist-logistique-securite.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3773,
+      "git_blob_matches": true,
+      "sha256": "d1fcbe9d50c8baccf58de3d11ca6b45b04afede464a80d33ec9f03e90044086b"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S28/dossier-jury.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S28/dossier-jury.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1351,
+      "git_blob_matches": true,
+      "sha256": "dd9d917341fa57ce03cece7e3494e127c3cd4e156cf22966d98665b592b6d9c3"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S28/fiche-finaliste.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S28/fiche-finaliste.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3526,
+      "git_blob_matches": true,
+      "sha256": "acc8710f03cdc456253c447c9eff9d4b099df47bc6a6ed963a77ee1a6c126e3d"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S28/preuve-28.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S28/preuve-28.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3440,
+      "git_blob_matches": true,
+      "sha256": "c14a9a9f73c3eee2213f46fb750cce04eb1f51ea1738b6ce0315533712ae5885"
+    },
+    {
+      "path": "secours/production-s25/module-07/01-SEANCES/S28/support-formateur.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/01-SEANCES/S28/support-formateur.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 8838,
+      "git_blob_matches": true,
+      "sha256": "935f9b0bdf4329dfbe6546b42938b6a57fec25f7b103440003cc5d0b5f85397e"
+    },
+    {
+      "path": "secours/production-s25/module-07/02-GUIDES/guide-construire-portfolio-professionnel-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/02-GUIDES/guide-construire-portfolio-professionnel-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1784,
+      "git_blob_matches": true,
+      "sha256": "11a135421d5250ebf3408341f1d5962f9acca6ba1a0fd25b29602ce17d0461ac"
+    },
+    {
+      "path": "secours/production-s25/module-07/02-GUIDES/guide-jury-equite-deliberation-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/02-GUIDES/guide-jury-equite-deliberation-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1464,
+      "git_blob_matches": true,
+      "sha256": "d074b5ae0bc4ffbd65549ef02c26a170052bf2c82ea5f8a5a65d370dfbb1377d"
+    },
+    {
+      "path": "secours/production-s25/module-07/02-GUIDES/guide-pitch-demonstration-soutenance-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/02-GUIDES/guide-pitch-demonstration-soutenance-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1566,
+      "git_blob_matches": true,
+      "sha256": "72086d51333a63e4b24c7dea5a36799095d04b5e7811eacf0a2fd42c26a3ddb0"
+    },
+    {
+      "path": "secours/production-s25/module-07/02-GUIDES/guide-securite-confidentialite-publication-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/02-GUIDES/guide-securite-confidentialite-publication-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1411,
+      "git_blob_matches": true,
+      "sha256": "9d18a1d531d0cb904a2c7aaf9ade492797d4d729c716102243b2f0560d644318"
+    },
+    {
+      "path": "secours/production-s25/module-07/02-GUIDES/guide-selection-preuves-et-progression-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/02-GUIDES/guide-selection-preuves-et-progression-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1907,
+      "git_blob_matches": true,
+      "sha256": "35a6168806a320180ea3f5f2a159537ccf7ed461636df6da0e9a32f01c9997ca"
+    },
+    {
+      "path": "secours/production-s25/module-07/03-MODELES/modele-fiche-evaluation-finale-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/03-MODELES/modele-fiche-evaluation-finale-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1048,
+      "git_blob_matches": true,
+      "sha256": "821bafbd3c41b80c4d94d9f9bf6f7dc2953ece5ea659c730b99f65f6aa556abf"
+    },
+    {
+      "path": "secours/production-s25/module-07/03-MODELES/modele-matrice-competences-preuves-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/03-MODELES/modele-matrice-competences-preuves-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3248,
+      "git_blob_matches": true,
+      "sha256": "7c89a9181eaa15ab2af62bfa932d6f7274e47563a5126e66b63ff6ac0be34e9e"
+    },
+    {
+      "path": "secours/production-s25/module-07/03-MODELES/modele-pitch-progression-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/03-MODELES/modele-pitch-progression-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1011,
+      "git_blob_matches": true,
+      "sha256": "7bfe3dbfeefbebedaed91c748055110e8eb306b132afff9fdae8bb4d60c1d10e"
+    },
+    {
+      "path": "secours/production-s25/module-07/03-MODELES/modele-portfolio-professionnel-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/03-MODELES/modele-portfolio-professionnel-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1675,
+      "git_blob_matches": true,
+      "sha256": "aa140d8f1f863001c2e9a0830d11c675059e713736edc4b45d5a02344550ba9e"
+    },
+    {
+      "path": "secours/production-s25/module-07/03-MODELES/modele-selection-preuves-portfolio-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/03-MODELES/modele-selection-preuves-portfolio-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3625,
+      "git_blob_matches": true,
+      "sha256": "bf23edff72b210988439701753306ffbc2960940a0a5370428b9f06a16faef2c"
+    },
+    {
+      "path": "secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/fiche-evaluation-finale-v1.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/fiche-evaluation-finale-v1.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 553,
+      "git_blob_matches": true,
+      "sha256": "a2aea7061d91d6e514d5297a126972d202cb0ce88d49f37daae5f2b57bafb41c"
+    },
+    {
+      "path": "secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/matrice-competences-preuves-v1.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/matrice-competences-preuves-v1.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 697,
+      "git_blob_matches": true,
+      "sha256": "48494b4d52680470537a2ffdd36b757ad72e4ebf1ef58fd8bdd27e9d4b374421"
+    },
+    {
+      "path": "secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/pitch-progression-v1.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/pitch-progression-v1.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 444,
+      "git_blob_matches": true,
+      "sha256": "bf8b999ea99d9cb818fc050615028c383046eeb2420255b8354cbb1bf5188337"
+    },
+    {
+      "path": "secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/portfolio-professionnel-v1.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/portfolio-professionnel-v1.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1073,
+      "git_blob_matches": true,
+      "sha256": "b007b51f53b5832b916a07ed6580be2a6296f139e4f0525a2953e4f482866325"
+    },
+    {
+      "path": "secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/selection-preuves-portfolio-v1.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/selection-preuves-portfolio-v1.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 873,
+      "git_blob_matches": true,
+      "sha256": "d253715e171d56d8ce4f1e84ee280fb0cce5b7a4deffb69960059da2abcc638e"
+    },
+    {
+      "path": "secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/README.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/README.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1084,
+      "git_blob_matches": true,
+      "sha256": "e008866596c684eb436bd60cbe616afc73c2d7bce34b11ee5966a958114ea1d2"
+    },
+    {
+      "path": "secours/production-s25/module-07/05-COMMUNICATION/message-WhatsApp-S26.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/05-COMMUNICATION/message-WhatsApp-S26.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 771,
+      "git_blob_matches": true,
+      "sha256": "1d236f979fe4720e8a78d4c43b89439f307e6da7f1cceb626e8b9ea860525631"
+    },
+    {
+      "path": "secours/production-s25/module-07/05-COMMUNICATION/messages-annonce-et-suivi-module-07-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/05-COMMUNICATION/messages-annonce-et-suivi-module-07-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2374,
+      "git_blob_matches": true,
+      "sha256": "3f97a0aea74c6eb276fe4ec79b885de1b13a6bd6a244dd488a399f26aa08b9c2"
+    },
+    {
+      "path": "secours/production-s25/module-07/05-COMMUNICATION/trame-ceremonie-finale-et-annonce-resultats-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/05-COMMUNICATION/trame-ceremonie-finale-et-annonce-resultats-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1065,
+      "git_blob_matches": true,
+      "sha256": "c7c852b26a27ac576c35e31461a31ce3778fa883d1658a48bbc78c6be178ff2a"
+    },
+    {
+      "path": "secours/production-s25/module-07/06-EVALUATION/fiche-jury-finaliste-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/06-EVALUATION/fiche-jury-finaliste-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 768,
+      "git_blob_matches": true,
+      "sha256": "d9585e47366c663618d2e43e81e302c5b8e0681d09d415af8969025ca8d51082"
+    },
+    {
+      "path": "secours/production-s25/module-07/06-EVALUATION/grille-admissibilite-et-preselection-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/06-EVALUATION/grille-admissibilite-et-preselection-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 736,
+      "git_blob_matches": true,
+      "sha256": "4b01ff3370cbe1edc4ae7a9c383503ceb85d840de5e107bc102595da1df34883"
+    },
+    {
+      "path": "secours/production-s25/module-07/06-EVALUATION/grille-evaluation-module-07-sur-100-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/06-EVALUATION/grille-evaluation-module-07-sur-100-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 1127,
+      "git_blob_matches": true,
+      "sha256": "28165f740afb3880bd0d5854710c87c4b13fec89e542a51f64c1a186f416e460"
+    },
+    {
+      "path": "secours/production-s25/module-07/06-EVALUATION/proces-verbal-deliberation-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/06-EVALUATION/proces-verbal-deliberation-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 898,
+      "git_blob_matches": true,
+      "sha256": "8f9cb0485ed7de5c66e600cdb9c8fb251837b623a5e4f87ea04761e4348cf854"
+    },
+    {
+      "path": "secours/production-s25/module-07/06-EVALUATION/synthese-scores-finalistes-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/06-EVALUATION/synthese-scores-finalistes-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 787,
+      "git_blob_matches": true,
+      "sha256": "39e8daa972eec6e3a1333307604d273d08bba087cc3d4fcb37a98370d27b8ded"
+    },
+    {
+      "path": "secours/production-s25/module-07/09-DEMONSTRATION-PORTFOLIO/FEUILLE-DE-ROUTE-PORTFOLIO-MODULE-07-S25-S26-GITHUB-PAGES-LN-IA-V1.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/09-DEMONSTRATION-PORTFOLIO/FEUILLE-DE-ROUTE-PORTFOLIO-MODULE-07-S25-S26-GITHUB-PAGES-LN-IA-V1.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3889,
+      "git_blob_matches": true,
+      "sha256": "3a8de727099d65031091a768a9a46e1961faf997aeb7dfb13ccb524881c939bc"
+    },
+    {
+      "path": "secours/production-s25/module-07/09-DEMONSTRATION-PORTFOLIO/PROMPT-MAITRE-STANDARD-AGENT-WORK-MODULE-07-PORTFOLIO-S25-S26-GITHUB-PAGES-LN-IA-V1.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/09-DEMONSTRATION-PORTFOLIO/PROMPT-MAITRE-STANDARD-AGENT-WORK-MODULE-07-PORTFOLIO-S25-S26-GITHUB-PAGES-LN-IA-V1.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 17388,
+      "git_blob_matches": true,
+      "sha256": "21447b840d51b38dcc67498b8aee50b8770ccef2c7519dfba2a7c6b4fcc4193f"
+    },
+    {
+      "path": "secours/production-s25/module-07/MANIFESTE-PACK.json",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/MANIFESTE-PACK.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 2162,
+      "git_blob_matches": true,
+      "sha256": "a71ff3525e168488ce7a3c99a745022253ae210f39c564fbd83aefa0e9ba11f8"
+    },
+    {
+      "path": "secours/production-s25/module-07/README.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/README.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3788,
+      "git_blob_matches": true,
+      "sha256": "7d9652ef2f9ddc1a3d7bb58f7e93260d5bc3cb70419f74e87f20c0ad70c93b6f"
+    },
+    {
+      "path": "secours/production-s25/module-07/decisions-humaines-a-confirmer.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/decisions-humaines-a-confirmer.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2268,
+      "git_blob_matches": true,
+      "sha256": "457f2a5d69d56e7c46cc17929c8d7fb231dbbd13e6fb2a196001c4494c7dc663"
+    },
+    {
+      "path": "secours/production-s25/module-07/plan-documents-et-prompts-module-07-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/plan-documents-et-prompts-module-07-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2391,
+      "git_blob_matches": true,
+      "sha256": "bad8869bdd3f3b01e2c1974beed9d9ca56a642181c967d23b3dc87551c20360a"
+    },
+    {
+      "path": "secours/production-s25/module-07/programme-cadre.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/programme-cadre.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 9752,
+      "git_blob_matches": true,
+      "sha256": "f0f38427446ecd3b64ea9c7eea9733c69b2ff97187fa8d6f69e6efcd951a23b4"
+    },
+    {
+      "path": "secours/production-s25/module-07/prompt-maitre-module-07-v1-a-valider.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/module-07/prompt-maitre-module-07-v1-a-valider.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 5587,
+      "git_blob_matches": true,
+      "sha256": "edf73414536fefad618c07d2b650932373d4c37fdfb86596f88f9d4ee23d5369"
+    },
+    {
+      "path": "secours/production-s25/pilotage-demonstration/AGENTS.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/pilotage-demonstration/AGENTS.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2782,
+      "git_blob_matches": true,
+      "sha256": "baa9f743e301e07678550631a4ca4d3fac2065819c9a796475cad766249c5c95"
+    },
+    {
+      "path": "secours/production-s25/pilotage-demonstration/INSTRUCTIONS-PRODUCTION-S25.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/pilotage-demonstration/INSTRUCTIONS-PRODUCTION-S25.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 3389,
+      "git_blob_matches": true,
+      "sha256": "a9099e41398f377df995222c79cb4477b6ef7c5f070b8e0f840a87a4a3513432"
+    },
+    {
+      "path": "secours/production-s25/pilotage-demonstration/PROMPT-MAITRE-PRODUCTION-S25.md",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/secours/production-s25/pilotage-demonstration/PROMPT-MAITRE-PRODUCTION-S25.md",
+      "status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "bytes": 2602,
+      "git_blob_matches": true,
+      "sha256": "a825add58e638c55ca09317e52611ce98f4b7d962597d38b2780cc9527815808"
+    },
+    {
+      "path": "style.css",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/style.css",
+      "status": 200,
+      "content_type": "text/css; charset=utf-8",
+      "bytes": 2850,
+      "git_blob_matches": true,
+      "sha256": "746377a1c4905ce9695671241648d54d57702bac3367513b5cb274ecf95a70de"
+    },
+    {
+      "path": "/",
+      "url": "https://elhisse-clprepas.github.io/demonstration-pitch-s27-ln-ia/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 3617,
+      "git_blob_matches": true,
+      "sha256": "f8ac41c3025c75ae019db0e0e8fbec962cfd102fcc64659450ada1b90b9326b7"
+    }
+  ],
+  "known_historical_missing_links": [
+    "secours/production-s25/demonstration-reelle/preuves/P03.md -> AUDIT-2026-10-23.md",
+    "secours/production-s25/demonstration-reelle/preuves/P08.md -> recette-replay/controle-public.json",
+    "secours/production-s25/demonstration-reelle/preuves/P08.md -> recette-replay/public/resultats.json",
+    "secours/production-s25/demonstration-reelle/preuves/P08.md -> recette-replay/public/desktop.png",
+    "secours/production-s25/demonstration-reelle/preuves/P08.md -> recette-replay/public/mobile.png"
+  ],
+  "limits": [
+    "HTTP and committed content verified; this report does not certify human rehearsal or learning outcomes.",
+    "Historical missing references documented; P07 and all versioned resources independently tested."
+  ]
+}

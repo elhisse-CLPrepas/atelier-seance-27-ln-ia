@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-28",
+  "pass": true,
+  "state": {
+    "rubriques": 11,
+    "logo": true,
+    "overflow": false,
+    "lecteur": true,
+    "detailsImpression": true,
+    "rubriquesImpression": 11,
+    "retourDetails": true,
+    "console": [],
+    "http": []
+  },
+  "limite": "Test local sous /dist/, pas une publication GitHub Pages ni une validation du guide PDF."
+}

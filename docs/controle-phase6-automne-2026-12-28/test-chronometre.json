@@ -1,0 +1,6 @@
+{
+  "code_retour": 0,
+  "pass": true,
+  "resultat": "Chronometre : depart, double clic, pause/reprise, etapes, seuils et reset verifies. Aucune repetition humaine simulee.",
+  "repetition_humaine": false
+}

@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "date_reference": "2026-12-26",
+  "fuseau": "Africa/Casablanca",
+  "phase": "1",
+  "statut": "? COMPL?TER",
+  "decision_recente": "Le pilote autorise la phase 1 par le message ? oui je valide ? apr?s le cadrage 0B.",
+  "controle_documentaire": {
+    "six_blocs": [
+      "Activité ou sujet",
+      "Besoin traité",
+      "Production principale",
+      "Progression avant/après",
+      "Méthode avec l’IA",
+      "Prochaine étape"
+    ],
+    "quatre_questions": 4,
+    "parties_portfolio_source": 9,
+    "index_automne": [
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09",
+      "P10"
+    ],
+    "liens_locaux_dans_matrice": 22,
+    "sources_referencees": 21,
+    "sources_phase_0b_comparees": 37,
+    "sources_phase_0b_differentes": [],
+    "erreurs": []
+  },
+  "controle_git_effectue_avant_redaction": {
+    "depot": "../atelier-seance-25-ln-ia",
+    "fichier": "src/styles.css",
+    "methode": "git show ; git rev-parse --verify ; git diff --no-color --no-ext-diff. Comparaison UTF-8 apr?s normalisation CRLF/LF et espaces de bord. Lecture seule.",
+    "avant": {
+      "commit": "0bf2b15de25158d191873c586f518e68516dbbe5bbfe3e945277b20c5374ae1f",
+      "lecture_git_reussie": true,
+      "bloc_root_identique_extrait_inclus": true
+    },
+    "apres": {
+      "commit": "04fe2068bb28fa224509f9828aad1552901e32455219d5a1be6663532ca71b96",
+      "lecture_git_reussie": true,
+      "bloc_root_identique_extrait_inclus": true
+    },
+    "diff_inclus_identique_au_diff_git": true,
+    "portee": "Concordance documentaire du code. Aucun build historique ni test navigateur effectu?."
+  },
+  "matrice_sha256": "a45c6bb5fa488f262bcca23c0dd426b4e72484beddc1983e8851b5a7735fcccd",
+  "sources": [
+    {
+      "chemin_depuis_racine_s27": "../MODULE-07-Challenge-Automne/Atelier-presentation-seance-27/PROMPT-MAITRE-STANDARD-PITCH-PRESENTATION-PORTFOLIO-SEANCE-27-MODULE-07-CODEX-GITHUB-PAGES-LN-IA-V1.md",
+      "sha256": "aeefa4ea0e44a10391389a00259e67afe0669a2abc11e134d982147bfb16eec3",
+      "taille_octets": 27639
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-25-ln-ia/README.md",
+      "sha256": "20cdbcfc1e287a8d80e73cc1f9912e0b018d3e6d2ced2928f580a854aa8151aa",
+      "taille_octets": 9860
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-25-ln-ia/src/styles.css",
+      "sha256": "ea134c1d1a70574407276bada1c0c7509af1c55e9e059c720f53fe5e1c71c395",
+      "taille_octets": 27055
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/01-portfolio-professionnel-v1.md",
+      "sha256": "a56df0382f8203b69e610a2dbf05472618dcf419a12e36b137bc3f79a2f99555",
+      "taille_octets": 9680
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/02-preuve-26.md",
+      "sha256": "8a58a576775f540c6b88c70102342f5cf5e811faf211c192973117d9ab007f40",
+      "taille_octets": 2077
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/04-matrice-competences-preuves.md",
+      "sha256": "44ba483dd6f241497d1ca5d5e1c7cd6852a835da39714c866963042380afce0c",
+      "taille_octets": 2094
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/09-validation-contenu-s26.md",
+      "sha256": "75f496fc6d93ec83fefd5d51b2909b279a274c30e4d408eb914ec95e24337415",
+      "taille_octets": 1856
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/documents/04-progression-avant-apres.md",
+      "sha256": "d32338eec814a4b1709f29502cd9717af1374c9ddab4fee4a2fcb05073873b8a",
+      "taille_octets": 2486
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/preuves/P01.md",
+      "sha256": "dc6fa53eac3ce6b235cc744a1866c49cb7af8ae49d4bd565e0f7850e2ba36285",
+      "taille_octets": 2135
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/preuves/P02.md",
+      "sha256": "53f286c073174b6f64f2c502ff96076f2dfbe0b7416e636c23b3b877b66e0d23",
+      "taille_octets": 3067
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/preuves/P03.md",
+      "sha256": "84683fedcabf0008344bde9f0c7e9a7a0585fbbd5b4c44fc661e0890f15b6052",
+      "taille_octets": 3372
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/preuves/P06.md",
+      "sha256": "44646e9735d42b03644f52341fafac76f1489d649fc1683a65635f2e57d20ca8",
+      "taille_octets": 1825
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/preuves/P07.md",
+      "sha256": "1d334cb1ca302c4d92e32d08cbdcbf6bc1f756897094f0ba52b695eb48606499",
+      "taille_octets": 2655
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/preuves/P10.md",
+      "sha256": "3d3318d48cf2675356caa4eae827c50187bf576efe27ed0c3444f13adec05db3",
+      "taille_octets": 2773
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/preuves/avant-apres.json",
+      "sha256": "73cf98e4d01009ba37a65bdd4cf83592c7c8e6f15816f782b5c7d60063147bac",
+      "taille_octets": 483
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/preuves/correction-palette.diff",
+      "sha256": "3ebbb28c5f707c4d0103db41f827ccaf1fc02e2834c35425439593cd37a3f514",
+      "taille_octets": 6005
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/preuves/palette-apres.css",
+      "sha256": "da466af067e29ea48fab7019bff73b76065661c5d22ce3feaca84e495c5a697c",
+      "taille_octets": 598
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/preuves/palette-avant.css",
+      "sha256": "f5e01a99dcddc0673bf3cbdd5bc9f7cee76f772553e824482c6530eaaa269a58",
+      "taille_octets": 597
+    },
+    {
+      "chemin_depuis_racine_s27": "../atelier-seance-26-ln-ia/docs/preparation-S27-message-et-consigne-2026-12-26.md",
+      "sha256": "95113be9d4e87fa2f06c33cf55e3c6504d946d71a4a7bc8a7494bc18d3fe187c",
+      "taille_octets": 12264
+    },
+    {
+      "chemin_depuis_racine_s27": "AGENTS.md",
+      "sha256": "33982bfe8494af69711bbf74ba149050c6cd381786817ec9c3bb48b651bc6ea0",
+      "taille_octets": 8109
+    },
+    {
+      "chemin_depuis_racine_s27": "docs/00-rapport-diagnostic-automne-v2.md",
+      "sha256": "905b677291afa7e93a7da3165e117a2da090d42580a01efbc1d9a98908aa7fe4",
+      "taille_octets": 17821
+    }
+  ],
+  "non_effectue": [
+    "r?daction du script final",
+    "r?p?tition humaine",
+    "chronom?trage",
+    "build",
+    "preview",
+    "recette navigateur",
+    "secours autonome S27",
+    "contr?le des URL publiques",
+    "op?ration Git d??criture",
+    "publication"
+  ],
+  "validation_pedagogique_matrice": "EN ATTENTE",
+  "phase_suivante": "2 ? script du pitch, apr?s validation humaine"
+}

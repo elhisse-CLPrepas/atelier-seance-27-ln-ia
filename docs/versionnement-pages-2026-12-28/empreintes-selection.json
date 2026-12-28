@@ -1,0 +1,2802 @@
+[
+  {
+    "path": ".github/workflows/pages-s27.yml",
+    "bytes": 1012,
+    "sha256": "c18b69df289c9115bc0ddbeb626b10a9b0df105fc833eb26cc7d0efacabe4bdc"
+  },
+  {
+    "path": ".nojekyll",
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+    "path": "LICENSE-ASSETS.md",
+    "bytes": 577,
+    "sha256": "94c2c1f4347b5b054a35d391e3f1e2b5cd9436c200838bd92cd92b0647bff77b"
+  },
+  {
+    "path": "LIRE-S27-PHASE6-AUTOMNE.md",
+    "bytes": 1298,
+    "sha256": "41bfed3fad3d0d9729d6eb68deff9c41d397057085a1ba9ed3d28c5a1863e1ba"
+  },
+  {
+    "path": "LIRE-S27-PHASE7-AUTOMNE.md",
+    "bytes": 919,
+    "sha256": "180f586bed229b496ea2a32184e8bf4e3d3d87c3cf09ccfadc30794ceb658c21"
+  },
+  {
+    "path": "README-PUBLICATION-S27-AUTOMNE.md",
+    "bytes": 1111,
+    "sha256": "76a2d3a3f05540c3e701f8d7ed92b3cde937ba988d170b910fa5ba531a8a80d4"
+  },
+  {
+    "path": "docs/04-rapport-phase4-automne-2026-12-28.md",
+    "bytes": 12762,
+    "sha256": "4f1849bb33ac26edeb21573cfaa9a6c77ec77e6d634c1083dd85dc23547e4add"
+  },
+  {
+    "path": "docs/05-rapport-phase5-automne-2026-12-28.md",
+    "bytes": 11523,
+    "sha256": "74cccd7d1e3732c145f82dc6302581834729f59490749dae38bc1df486502b3b"
+  },
+  {
+    "path": "docs/06-rapport-phase6-automne-2026-12-28.md",
+    "bytes": 13181,
+    "sha256": "e51021e79015b515d47d9391069482a14bb3094090908d9adc8e244a7ae49fc3"
+  },
+  {
+    "path": "docs/07-rapport-phase7-automne-2026-12-28.md",
+    "bytes": 9495,
+    "sha256": "035bc386dd043e0e8b9cc6114fa8b277b99135384615d564f52e4a05d75ffea7"
+  },
+  {
+    "path": "docs/08-rapport-phase8-automne-2026-12-28.md",
+    "bytes": 5528,
+    "sha256": "bc03671e3f58119d9b7e2d27f16b263ef5371977026f6eb12c4c55aa392b3413"
+  },
+  {
+    "path": "docs/controle-phase4-automne-2026-12-28/controle-documentaire.json",
+    "bytes": 11297,
+    "sha256": "e0ecb78e3e7dcd1b477421019fda1b138b144af5765808edea424eca40d56f3c"
+  },
+  {
+    "path": "docs/controle-phase4-automne-2026-12-28/controle-final.json",
+    "bytes": 1729,
+    "sha256": "fb5ea6916fed339daa863c42868982fbda189c2f1f093a60173291a74276b878"
+  },
+  {
+    "path": "docs/controle-phase5-automne-2026-12-28/adaptations-chemins-copies.json",
+    "bytes": 1356,
+    "sha256": "3a8718518aa16df7be758ff5cee95323871575b886637e595e3116885f806db5"
+  },
+  {
+    "path": "docs/controle-phase5-automne-2026-12-28/apres-expurgation/atelier-1440.png",
+    "bytes": 294772,
+    "sha256": "309ca47cf3821de7f998e0b4a9556a04b3704cf74836d05ee1b300eb8c841e83"
+  },
+  {
+    "path": "docs/controle-phase5-automne-2026-12-28/apres-expurgation/atelier-360.png",
+    "bytes": 82633,
+    "sha256": "e7dc911fdd489411e87b149d5d3537c1f0f17c9ce66c1a969322bffaec848b12"
+  },
+  {
+    "path": "docs/controle-phase5-automne-2026-12-28/apres-expurgation/demonstration-1440.png",
+    "bytes": 156166,
+    "sha256": "2690c5709d076f0b96e1043362b3c6a8f99da661c472fc458d929b8ecc8dea82"
+  },
+  {
+    "path": "docs/controle-phase5-automne-2026-12-28/apres-expurgation/demonstration-360.png",
+    "bytes": 94729,
+    "sha256": "beb2be50cc6ad174d7c938ae0160a032a770291cc933cc2e76493aecc1c7c376"
+  },
+  {
+    "path": "docs/controle-phase5-automne-2026-12-28/apres-expurgation/recette-socle-et-autonomie.json",
+    "bytes": 12120,
+    "sha256": "26ad9fd1e30296b5f21485febb9cedd41db6dec50a0ec1907ae0e5eeaa217d43"
+  },
+  {
+    "path": "docs/controle-phase5-automne-2026-12-28/apres-expurgation/s25-autonome.png",
+    "bytes": 130909,
+    "sha256": "ab3e6a9ed3f7ec5b2da2096bfedb0ae2dbef3dde0d3d768762f5e471555b1375"
+  },
+  {
+    "path": "docs/controle-phase5-automne-2026-12-28/apres-expurgation/secours-autonome-hors-ligne.png",
+    "bytes": 52312,
+    "sha256": "73e6299865b0e1bda93f29e359478d4c463ed55ec4cae444c368de56ee3ec8c5"
+  },
+  {
+    "path": "docs/controle-phase5-automne-2026-12-28/bilan-final-phase5.json",
+    "bytes": 22754,
+    "sha256": "bd87a55693bbf2e4ccd75d8688ea7682428a6bb24e80db29e9eff78d58b5885e"
+  },
+  {
+    "path": "docs/controle-phase5-automne-2026-12-28/controle-apres-commit-demo.json",
+    "bytes": 433,
+    "sha256": "b6fb7cf4ce2b70eb5008bcb05feba4b484cbb6763974be4237ca4f9b80438eb0"
+  },
+  {
+    "path": "docs/controle-phase5-automne-2026-12-28/controle-fichiers-avant-commit.json",
+    "bytes": 663,
+    "sha256": "4d45ea1644d0d0f2aff38b31fda50f951af7cf36476129847079478dc8b64947"
+  },
+  {
+    "path": "docs/controle-phase5-automne-2026-12-28/manifest-copies-phase5.json",
+    "bytes": 103988,
+    "sha256": "b795a6c7df343a6b54301adc3f0916678bdea96c287f5a68531687e16ee71b13"
+  },
+  {
+    "path": "docs/controle-phase6-automne-2026-12-28/bilan-final-phase6.json",
+    "bytes": 47339,
+    "sha256": "9fa9360ea795cafe91235ecf86d8921af7291a1ad23db7f64390ef115e51569d"
+  },
+  {
+    "path": "docs/controle-phase6-automne-2026-12-28/controle-prefixe-et-impression.json",
+    "bytes": 370,
+    "sha256": "8dd732b5c5072c2eb97f0a270ae452ff563d77e6c26f1c0de7311c9ddac132de"
+  },
+  {
+    "path": "docs/controle-phase6-automne-2026-12-28/controle-sources-et-confidentialite.json",
+    "bytes": 1595,
+    "sha256": "0f230b7137741d694f851d6cb70019ddae4e85675cd54947347d1190794c5ce4"
+  },
+  {
+    "path": "docs/controle-phase6-automne-2026-12-28/manifest-copies.json",
+    "bytes": 55789,
+    "sha256": "af0ee040c70875c27817645ffb0e2ab3d3a4e68a0bbb7b3a636b9cb7c610bf70"
+  },
+  {
+    "path": "docs/controle-phase6-automne-2026-12-28/recette-v3/atelier-1440.png",
+    "bytes": 319607,
+    "sha256": "26754ac1ada6c11d14022cd4c72d2883f05eab0929fe62b350abbf81b0464346"
+  },
+  {
+    "path": "docs/controle-phase6-automne-2026-12-28/recette-v3/atelier-360.png",
+    "bytes": 69961,
+    "sha256": "3ec3613ff37400f13856805747095fb9c2c0312d22b1afb1db6d8a799ff78617"
+  },
+  {
+    "path": "docs/controle-phase6-automne-2026-12-28/recette-v3/atelier-presentation.png",
+    "bytes": 55752,
+    "sha256": "cb86192ec36cb62eff6daf3d905e52798883fdd9fd91d5138fab49b9328d5f34"
+  },
+  {
+    "path": "docs/controle-phase6-automne-2026-12-28/recette-v3/lecteur-diff.png",
+    "bytes": 119663,
+    "sha256": "f43b5d01196ddd50e545695c83d02c39f91135906e073e9424cede2a2894dcbd"
+  },
+  {
+    "path": "docs/controle-phase6-automne-2026-12-28/recette-v3/pitch-360.png",
+    "bytes": 45105,
+    "sha256": "fa7dc6c35097d3a2163e530135aec009793120c14c27cbb36ca06975f7415771"
+  },
+  {
+    "path": "docs/controle-phase6-automne-2026-12-28/recette-v3/pitch-ecran-1.png",
+    "bytes": 63076,
+    "sha256": "f88f67a99693f8b44be5ec017209b24cfbec03a46842fdc76eb9137a301d1cff"
+  },
+  {
+    "path": "docs/controle-phase6-automne-2026-12-28/recette-v3/pitch-ecran-5.png",
+    "bytes": 72375,
+    "sha256": "e36eae311516c76d54a137d78c255381db8ffa913f3827fb53d2bf04d72bc1bc"
+  },
+  {
+    "path": "docs/controle-phase6-automne-2026-12-28/recette-v3/pitch-ecran-8.png",
+    "bytes": 71365,
+    "sha256": "ce0bd9f4222124ad7a73401de1698b3e9cd86ef6f28ffeff4a31919762257b0e"
+  },
+  {
+    "path": "docs/controle-phase6-automne-2026-12-28/recette-v3/preuve-p07.png",
+    "bytes": 124382,
+    "sha256": "917357f0987026ed2967ad1083c53c88eb488b9dc473c0157c7c836bcef3492d"
+  },
+  {
+    "path": "docs/controle-phase6-automne-2026-12-28/recette-v3/production-s25.png",
+    "bytes": 130909,
+    "sha256": "ab3e6a9ed3f7ec5b2da2096bfedb0ae2dbef3dde0d3d768762f5e471555b1375"
+  },
+  {
+    "path": "docs/controle-phase6-automne-2026-12-28/recette-v3/recette-integration.json",
+    "bytes": 7632,
+    "sha256": "0e8ed7ac22f80655adc314907780329dcda154e26e247b9763945b4cab5c9b52"
+  },
+  {
+    "path": "docs/controle-phase6-automne-2026-12-28/recette-v3/secours-hors-ligne.png",
+    "bytes": 68306,
+    "sha256": "5930e11ae7d14ba8df71fe65c64e1570822f928b25906bb7b3b50b54276d04dc"
+  },
+  {
+    "path": "docs/controle-phase6-automne-2026-12-28/test-chronometre.json",
+    "bytes": 210,
+    "sha256": "86ae6b1099e3b185fcb1ffa56a43834a8c6ee06b6ed16d17017ec946f7093c29"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/bilan-final.json",
+    "bytes": 2663,
+    "sha256": "922e95cc014f4193489f7256785a91b3b763f42866490319bb3e648c98d6c444"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/controle-html.json",
+    "bytes": 9994,
+    "sha256": "46cb14d7a49197236e1326c7adebbcec1f412c078a4a390081ec0fbc202a89aa"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/controle-pdf.json",
+    "bytes": 2657,
+    "sha256": "558675868f3c7fe7485e60729ac46be6b3823b3aa284b355a50b220645a42c76"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/html-inspection.json",
+    "bytes": 592,
+    "sha256": "84a684fa9f3dbbb838c339c2d884aa4c5c6191324303c83c34fa6e391720e5ad"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/html/page-1.png",
+    "bytes": 60302,
+    "sha256": "ffa5c38a3a5eb7316ed66c9a7a1dbb0dcaed97efd8b48045ac2fe98b54cd1aaa"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/html/page-2.png",
+    "bytes": 79169,
+    "sha256": "7897b756473f833de4957d1b70d0be1bcb4e16e5a57bbe281027bf83e4d3f9e0"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/html/page-3.png",
+    "bytes": 79995,
+    "sha256": "f5116e9516edc6f1d40b47c83c5cf69efe2228b78cd1055e248c476d926020cb"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/html/page-4.png",
+    "bytes": 73141,
+    "sha256": "958160a0ecc463141402eeca0b1c473dcc4bbd895cdfbade4e848a62ca70841b"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/html/page-5.png",
+    "bytes": 79965,
+    "sha256": "45c3d43af5153304228cc2cd2498deca8c0eee8a8e1f2a7db9020f13f00d4d16"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/html/page-6.png",
+    "bytes": 102615,
+    "sha256": "50367c4c649cde4eed280f34b4ece8d72841b5452a79217aa88908aa61cc6bb2"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/html/page-7.png",
+    "bytes": 98923,
+    "sha256": "82c86debb1b8d3453b874a2e0ad94ff7d2f6bc631b9995fb289f25b58bce3c5e"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/html/page-8.png",
+    "bytes": 73273,
+    "sha256": "355de524d75f540f9bc756c77fee93a8b32ae535ab8bb46d40be1ef122de0f4d"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/pdf-inspection.json",
+    "bytes": 719,
+    "sha256": "7d0f89887aead96a52cc75e0a37b76e89b55c58a08bf9b6079abdedbc21c660b"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/pdf/page-1.png",
+    "bytes": 95885,
+    "sha256": "17642872f4f62abb08f36701bfec5018502b19b4a0f005c4817f2aabc3b2f0bf"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/pdf/page-2.png",
+    "bytes": 133169,
+    "sha256": "557198b67a96c9f1a982350192f4d75f9bbb839dad4f3dc858ad0ac0cccbf584"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/pdf/page-3.png",
+    "bytes": 135153,
+    "sha256": "4e8339c1dfbb22571359b3454c7b40fcc26a6e39aa0b371448cd53d7d943f5e5"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/pdf/page-4.png",
+    "bytes": 125849,
+    "sha256": "aaa7aaf9178f907986790d7cb498ea562547254e43278dccaf20b53404ee8289"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/pdf/page-5.png",
+    "bytes": 140995,
+    "sha256": "b8c6308d6a72ae316cf6f4930740715745aedbcd5fd3b72f42573e0d666c25ff"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/pdf/page-6.png",
+    "bytes": 181499,
+    "sha256": "a9b5113070748e4af5ceaa15530fd94a219c2b2326d4c0a8cb6db2e2c66a4feb"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/pdf/page-7.png",
+    "bytes": 168002,
+    "sha256": "ace35710680a209dba1a86585fe86e1c4baf094eb967fbc0b4923d44b58061cb"
+  },
+  {
+    "path": "docs/controle-phase7-automne-2026-12-28/pdf/page-8.png",
+    "bytes": 122747,
+    "sha256": "d39d4cd11e7697e4a3f4a3334855f97f19a7f525fa4caf113263df1f15444ff8"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/controle-guide-et-distribution.json",
+    "bytes": 3938,
+    "sha256": "3fd0eed35be57e25d61ce01dba3055c9185a1da0c81e1e2ade058d6ed64e0718"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/controle-public-demonstration.json",
+    "bytes": 81878,
+    "sha256": "bc7c59fc40d56afc5c52e1bc77de63c979394a2677fa5461357fb91ee438a4a1"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/copies-phase8.json",
+    "bytes": 70109,
+    "sha256": "71ec8f537cc2bd14877e2bf34dbe72674adb60b1265d7baf9c920b172e21d1f7"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/public-demo-visuel/accueil-1440.png",
+    "bytes": 156166,
+    "sha256": "2690c5709d076f0b96e1043362b3c6a8f99da661c472fc458d929b8ecc8dea82"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/public-demo-visuel/accueil-360.png",
+    "bytes": 98793,
+    "sha256": "dd8dab7626455b2d355ee4bbf8553f6faee366ac0b382bf3241845600b2468ea"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/public-demo-visuel/controle-visuel.json",
+    "bytes": 5767,
+    "sha256": "231c96c849480311e0852cf314b6dc02d23decaea9f3df8f8afd9947e538c64d"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/public-demo-visuel/inspection-visuelle.json",
+    "bytes": 1371,
+    "sha256": "bc48067f9b1a79bbef30297831282fa3cace4712fa4cd8aa6adea83ee8e352db"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/public-demo-visuel/production-s25-1440.png",
+    "bytes": 130913,
+    "sha256": "920e9ac092a2f9aef736b164e429fad76dbb615eb63f51ea19582b4834dff284"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/public-demo-visuel/production-s25-360.png",
+    "bytes": 67942,
+    "sha256": "119ecfbde022c70f83d1ad5eff02362679c32cb7780ae6c711ea6e48927fa676"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/public-demo-visuel/secours-p07-1440.png",
+    "bytes": 52312,
+    "sha256": "73e6299865b0e1bda93f29e359478d4c463ed55ec4cae444c368de56ee3ec8c5"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/public-demo-visuel/secours-p07-360.png",
+    "bytes": 34814,
+    "sha256": "dff50e1a80c2dfea19a48d037c9db6f95ac738590cf994ccddf79c3d68cfb7e2"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/recette/atelier-1440.png",
+    "bytes": 319376,
+    "sha256": "cc0b2327000e8d9c1ef043f49013a1dbaa4d6f6187d4b8e7450a8d8a2f092e5c"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/recette/atelier-360.png",
+    "bytes": 69996,
+    "sha256": "1444a106ef019792e7b812532a1584d9e7622f318368da9c80f52dae846351db"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/recette/atelier-presentation.png",
+    "bytes": 55752,
+    "sha256": "cb86192ec36cb62eff6daf3d905e52798883fdd9fd91d5138fab49b9328d5f34"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/recette/lecteur-diff.png",
+    "bytes": 119663,
+    "sha256": "f43b5d01196ddd50e545695c83d02c39f91135906e073e9424cede2a2894dcbd"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/recette/pitch-360.png",
+    "bytes": 45105,
+    "sha256": "fa7dc6c35097d3a2163e530135aec009793120c14c27cbb36ca06975f7415771"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/recette/pitch-ecran-1.png",
+    "bytes": 63076,
+    "sha256": "f88f67a99693f8b44be5ec017209b24cfbec03a46842fdc76eb9137a301d1cff"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/recette/pitch-ecran-5.png",
+    "bytes": 72375,
+    "sha256": "e36eae311516c76d54a137d78c255381db8ffa913f3827fb53d2bf04d72bc1bc"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/recette/pitch-ecran-8.png",
+    "bytes": 71365,
+    "sha256": "ce0bd9f4222124ad7a73401de1698b3e9cd86ef6f28ffeff4a31919762257b0e"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/recette/preuve-p07.png",
+    "bytes": 124382,
+    "sha256": "917357f0987026ed2967ad1083c53c88eb488b9dc473c0157c7c836bcef3492d"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/recette/production-s25.png",
+    "bytes": 130909,
+    "sha256": "ab3e6a9ed3f7ec5b2da2096bfedb0ae2dbef3dde0d3d768762f5e471555b1375"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/recette/recette-integration.json",
+    "bytes": 7992,
+    "sha256": "ac0136cdb2dffc79679fdff4683f2fa7e29f99b6fa823a58f3feaad5eb396462"
+  },
+  {
+    "path": "docs/controle-phase8-automne-2026-12-28/recette/secours-hors-ligne.png",
+    "bytes": 68306,
+    "sha256": "5930e11ae7d14ba8df71fe65c64e1570822f928b25906bb7b3b50b54276d04dc"
+  },
+  {
+    "path": "docs/plan-editorial-mini-site-automne-v2.md",
+    "bytes": 27491,
+    "sha256": "40e3872bf84b3efda5789b11fa848fb553360fad096c5100ac81ae0d4ac48067"
+  },
+  {
+    "path": "edition-automne-s27/.gitignore",
+    "bytes": 38,
+    "sha256": "968c9bac305f0a2c1fb701d00fa30e58fc1be7e43e565e76787e02046d543c40"
+  },
+  {
+    "path": "edition-automne-s27/AGENTS.md",
+    "bytes": 2893,
+    "sha256": "c08e565fdf0f56cdd4313e46412936023f162ebc6bcc14d6735dd39fd5f5bf18"
+  },
+  {
+    "path": "edition-automne-s27/INSTRUCTIONS-PRODUCTION-S27.md",
+    "bytes": 2129,
+    "sha256": "b7f3a7fc63055c90844db78c961eb9d4becf7c077aa10315084759ab1fe691f5"
+  },
+  {
+    "path": "edition-automne-s27/LICENSE-ASSETS.md",
+    "bytes": 596,
+    "sha256": "4a4b8caa6ee3f9cd0555f6506e86155275fd1dfc8eb8d574caaa8099f6689a54"
+  },
+  {
+    "path": "edition-automne-s27/PROMPT-MAITRE-PRODUCTION-S27.md",
+    "bytes": 2361,
+    "sha256": "ffee2d157f3e3f57234b8d7db7554c8d5bd103a9c2e4d275ba98cf1f91665470"
+  },
+  {
+    "path": "edition-automne-s27/README.md",
+    "bytes": 1612,
+    "sha256": "c072926787fa2fec954d8a3df85fa61862b68cdd00a87c5564f3a2a03259b4ee"
+  },
+  {
+    "path": "edition-automne-s27/index.html",
+    "bytes": 727,
+    "sha256": "9ab289ac14904bef311f36f870411cf47e372ac5694c584752889c09e67aed96"
+  },
+  {
+    "path": "edition-automne-s27/phase6/.gitignore",
+    "bytes": 32,
+    "sha256": "4930f5b20e0fcd3073b10a264cbdc3973267c855057a3d8ea3ef5e8391aa8271"
+  },
+  {
+    "path": "edition-automne-s27/phase6/AGENTS.md",
+    "bytes": 1115,
+    "sha256": "d4f6e1bcfa9030a47f1131dce473ab2cdb3156a859f8fd4cf7f9a8f96e6252e5"
+  },
+  {
+    "path": "edition-automne-s27/phase6/README.md",
+    "bytes": 3209,
+    "sha256": "2eed4825a10c7fa048e889ba8cdd3fd1198cbff884c38619e559d8eb6a731768"
+  },
+  {
+    "path": "edition-automne-s27/phase6/REPRISE-PHASE7.md",
+    "bytes": 2183,
+    "sha256": "6509e4e419a727ee39a190e415366bb141a8bbd217e4fc1ce0e50e64b0c2be6a"
+  },
+  {
+    "path": "edition-automne-s27/phase6/index.html",
+    "bytes": 677,
+    "sha256": "53e304b5bf7d8bddb5d847a46484c74fb0db94dcb1f16921c326c64f5b7d3044"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/.nojekyll",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/assets/images/affiche-seance-27.webp",
+    "bytes": 225224,
+    "sha256": "2aa7ae080754fa7062cc701b9b337f1cf95e2b597d54420c52d4ddafdedbdfa6"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/assets/images/logo-ln-ia.png",
+    "bytes": 856856,
+    "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/assets/licences/OFL-Barlow-Condensed-Bz6qbqoO.txt",
+    "bytes": 4377,
+    "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/assets/licences/OFL-Inter-RF0OG9Le.txt",
+    "bytes": 4377,
+    "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/.gitignore",
+    "bytes": 52,
+    "sha256": "54425d196b389d1364dcfd2ff2d954a494dc1386a85240866ab8dbeec15b9444"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/.nojekyll",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/AGENTS.md",
+    "bytes": 2893,
+    "sha256": "c08e565fdf0f56cdd4313e46412936023f162ebc6bcc14d6735dd39fd5f5bf18"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/CONTROLES-LOCAUX.md",
+    "bytes": 3871,
+    "sha256": "6ff13863bf2ba45d590f2d3dbd6fa05f09f4940cd3ccc7572cb2af07b1056d99"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/INSTRUCTIONS-PRODUCTION-S27.md",
+    "bytes": 2129,
+    "sha256": "b7f3a7fc63055c90844db78c961eb9d4becf7c077aa10315084759ab1fe691f5"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/LICENSE-ASSETS.md",
+    "bytes": 844,
+    "sha256": "5040cf989f660a2e73f46180165190743c5e5f58950c5b69fd8161d8e6b089bd"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/PROMPT-MAITRE-PRODUCTION-S27.md",
+    "bytes": 2361,
+    "sha256": "ffee2d157f3e3f57234b8d7db7554c8d5bd103a9c2e4d275ba98cf1f91665470"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/README.md",
+    "bytes": 3264,
+    "sha256": "b7013c3cb7d8ae9549265c8ef74091e858f0444137460081adaa3719ddef5281"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/assets/logo-ln-ia.png",
+    "bytes": 856856,
+    "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/documents/03-plan-demonstration-automne-v2.md",
+    "bytes": 6439,
+    "sha256": "13b1b284acfba9cd5d33bad483fe5268250410b1e0afa29c6bdb7bea5f5845ab"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/documents/04-questions-reponses-automne-v2.md",
+    "bytes": 5133,
+    "sha256": "182419b27457c48c8d5b26e258ee4c82e7b4878ee1c6adaacebc760e7ceac513"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/documents/pitch-progression-automne-v3.md",
+    "bytes": 6262,
+    "sha256": "192ccd754c07cd8e02989e31739d7f905f078e8f0b573a904b0d06b7cabbf0ba"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/documents/references/analyse-test2.md",
+    "bytes": 12058,
+    "sha256": "6168344c6d243bf0449a1fc27c29128b7910c3682971d36f3eb748c679ad8217"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/documents/references/consigne-preparation-s27.md",
+    "bytes": 12218,
+    "sha256": "1df977297894cd993a032c0c336f6c08aa3116e65c0230fe540e0afc9c76f6a2"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/documents/references/controle-sources-phase1.json",
+    "bytes": 7409,
+    "sha256": "b0e78f3ec8881a488e658b56685e842ecafed8b6e2b675a87948abe35c1bfa06"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/documents/references/fiche-apres-test2.md",
+    "bytes": 2505,
+    "sha256": "1790327254e7aba3099498684f9fcd91d4683b92fab43e611aa3feb1e7441a24"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/documents/references/matrice-sources-pitch.md",
+    "bytes": 17924,
+    "sha256": "01760b0e8937ec6e358a35c88876e5c4222d4eb770c20c10d7f7971176252203"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/documents/references/portfolio-s26.md",
+    "bytes": 9875,
+    "sha256": "dfacee433aae6678e2061e95c4992bbfd3e8c4f5451d2f426f8e3cf19285aa11"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/documents/references/preuve26.md",
+    "bytes": 2072,
+    "sha256": "961fe5c464732417f35f6a4e0f6f0a6f61f2613765b8ba87a46216ed248fc1fa"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/documents/references/progression-avant-apres.md",
+    "bytes": 2495,
+    "sha256": "ed79b270e72d680188e5b34bb5077dbf28b7b439a037174aa9b6a768b1494f9b"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/documents/references/rapport-phase3.md",
+    "bytes": 13641,
+    "sha256": "a30f19e8e015f12ed09a44fd881a852565ff32d1160bb5468a71f255a63f2e0f"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/index.html",
+    "bytes": 3617,
+    "sha256": "f8ac41c3025c75ae019db0e0e8fbec962cfd102fcc64659450ada1b90b9326b7"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/liste-blanche-git.txt",
+    "bytes": 10972,
+    "sha256": "8a017e2839756736e047f6b1ee88a7a4a295d591400344d55a38b9f30afd6578"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/manifest-provenance.json",
+    "bytes": 96140,
+    "sha256": "63ff43a6fbbd79e9e25019ca35c0d22d1e119722231e8ed0798912cadd0e8a5f"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/index.html",
+    "bytes": 17854,
+    "sha256": "9a5034b5ea62b487448a1e58867ee8681d7732deaeae666cd973218a3e0c8dc4"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/manifest-copies.json",
+    "bytes": 50495,
+    "sha256": "52173b6f9621854efa776484005e809da274a01dafc7daf8e29cc860dfa6b145"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/preuves/P07.md",
+    "bytes": 2655,
+    "sha256": "1d334cb1ca302c4d92e32d08cbdcbf6bc1f756897094f0ba52b695eb48606499"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/preuves/correction-palette.diff",
+    "bytes": 6005,
+    "sha256": "3ebbb28c5f707c4d0103db41f827ccaf1fc02e2834c35425439593cd37a3f514"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/preuves/palette-apres.css",
+    "bytes": 598,
+    "sha256": "da466af067e29ea48fab7019bff73b76065661c5d22ce3feaca84e495c5a697c"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/preuves/palette-avant.css",
+    "bytes": 597,
+    "sha256": "f5e01a99dcddc0673bf3cbdd5bc9f7cee76f772553e824482c6530eaaa269a58"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/preuves/validation-contenu-s26.md",
+    "bytes": 1856,
+    "sha256": "75f496fc6d93ec83fefd5d51b2909b279a274c30e4d408eb914ec95e24337415"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/Affiches-M07/Affiche-finale-28-decembre-2026-quatre-finalistes.png",
+    "bytes": 1777928,
+    "sha256": "c5324292a3430716ba5060ef12ea309df64b92a72cc35316d4faa4caba07a756"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/Affiches-M07/Affiche-portfolio-module07.png",
+    "bytes": 1970748,
+    "sha256": "af0f732b26c5f9ac43c6b84a7220471f1adeeab0fdade4cc7beab9117dcffddc"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/Affiches-M07/Affiche-presentation-seance-25-MODULE07.png",
+    "bytes": 2059051,
+    "sha256": "26392a6cbf69c78f69e70b1c129b8ed2f7ef6309b44485b33b4afd8ed7c56c17"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/Affiches-M07/Affiche-presentation-seance-26-Module07.png",
+    "bytes": 2062837,
+    "sha256": "9ed63dc4ad6adf26191980f1e04abcebe3c1cf1155b6c41162b761282c9e25f4"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/Affiches-M07/Affiche-presentation-seance-28-finale-offichielle.png",
+    "bytes": 1756080,
+    "sha256": "1f8ba233325f581575be1469e95e6c29f750c51fb7227853edbabee2b6ce2b19"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/Affiches-M07/Affiche-presentation-séance26.png",
+    "bytes": 2062837,
+    "sha256": "9ed63dc4ad6adf26191980f1e04abcebe3c1cf1155b6c41162b761282c9e25f4"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/Affiches-M07/Affiche-présentation-module-O7.png",
+    "bytes": 1967496,
+    "sha256": "3326e3352e9b96a55c9f45233bd46444e456364a6112cc0542704b69bc2dd8a1"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/Affiches-M07/affiche-presentation-seance-27-pitch-portfolio-ln-ia.png",
+    "bytes": 1986725,
+    "sha256": "dfcb4b22f88bf9f841d50fde326441c900c3b323d55a957a7942155f98f08584"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/Affiches-M07/couverture-guide-source-module-07.png",
+    "bytes": 1897766,
+    "sha256": "fc00f47ffc745cfda5c47cf2fb8eb00ec4ff05f8d7a2e1169318a9f262f1ce42"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/assets/OFL-Barlow-Condensed-Bz6qbqoO.txt",
+    "bytes": 4377,
+    "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/assets/OFL-Inter-RF0OG9Le.txt",
+    "bytes": 4377,
+    "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/assets/barlow-condensed-bold-P7caT00I.woff2",
+    "bytes": 24524,
+    "sha256": "5257f136ca41a38589428fa0aae76d573160643f19e4a0392a7b8c188be3e502"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/assets/index-B2hYp6mG.js",
+    "bytes": 45945,
+    "sha256": "45a152e88fcbed2a0a29e1e4452081fc9c8c045f0298c6c5e7a0999313b30acf"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/assets/index-C4a8K9u2.css",
+    "bytes": 21775,
+    "sha256": "eb292383c24907ddfad541b509c36f2ac0d6225a6aa48be02e92dd44f6f27903"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/assets/inter-bold-Bum26yvJ.woff2",
+    "bytes": 31844,
+    "sha256": "d5f34ad3f32b6a0b8a8e48c7de9de5404d568f37458e3bde0f3731f4b4556e08"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/assets/inter-regular-CaS1pYGr.woff2",
+    "bytes": 30824,
+    "sha256": "daad0b3c70b427402f0dfce82a997ec659e70b3e90b3c048624458547efd38de"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demo/01-capture-etat-initial.webp",
+    "bytes": 52924,
+    "sha256": "9556b37a8099461f9af684c74ca4b92ef0c5088ace8db6cfeefdd5933d4e3f2d"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demo/02-mini-site-corrige/index.html",
+    "bytes": 3772,
+    "sha256": "4be5a92190c550cb58fb33d17638c8c0cc46b791ae73c55e0ecc046a65a89f2d"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demo/03-fiche-preuve-correction-bouton.html",
+    "bytes": 5352,
+    "sha256": "cb8b9504859cae0db7079c3dfd7a91feed8180692be6dc576b7fcb55b9fd1827"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/assets/index-B9awolN0.css",
+    "bytes": 18217,
+    "sha256": "f9403a9324fba49a90a39e479a5bd89e1f2fac888c53f184981a1a91f7dd1a13"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/assets/index-BiRyToZn.js",
+    "bytes": 52269,
+    "sha256": "bbbde9d78a192eebdfcd64cf69258038ba73a1cc6dc235bd3b666f6696de270f"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/00-diagnostic-perimetre.md",
+    "bytes": 2083,
+    "sha256": "a6b6f69270a0db89063eeb937e39842deb9fb19627bde8c2ada6b4b7a8900276"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/01-inventaire-productions.md",
+    "bytes": 3565,
+    "sha256": "9e2bfb0a3289021f3e384eb15741129716b355d5c236239d2e6240e7e4a586ab"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/02-selection-preuves-portfolio.md",
+    "bytes": 12227,
+    "sha256": "2230133ca33e8acff28222622969c5c99f0801d14377e049ecfa2793bf07639f"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/03-matrice-competences-preuves.md",
+    "bytes": 2810,
+    "sha256": "7249ac4baf98b140f1aa10631be65b648f020560a2da4d9a8ce5d00b4ed69040"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/04-progression-avant-apres.md",
+    "bytes": 2486,
+    "sha256": "d32338eec814a4b1709f29502cd9717af1374c9ddab4fee4a2fcb05073873b8a"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/05-preuve-25.md",
+    "bytes": 1477,
+    "sha256": "f717415defed0156fd0fa357886ca80c85d772d7a912c7f026efea3f1f01c291"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/06-portfolio-preuves-v1.md",
+    "bytes": 7403,
+    "sha256": "bf7880b625ec946777f4b0009bbb160330f9cef2d63aab85817f17cace063ef2"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/07-rapport-controle-qualite.md",
+    "bytes": 3366,
+    "sha256": "e8288d9de794f20a07f5736c3e599b32832a3c5837e1ff244fa2a5afe879cf2b"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/08-journal-suivi.md",
+    "bytes": 1258,
+    "sha256": "84cab60078adfa8c769ed888fef1e9f14fed0f6e77718239ecc93152f3e561fa"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/09-conducteur-seance-et-reponses.md",
+    "bytes": 3217,
+    "sha256": "52ecc24f4ed10151cdbc6759f8076d23cc152977be9f894fd6ea923abe3c863a"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/index.html",
+    "bytes": 668,
+    "sha256": "2f1f1998c7613e1e6b1a6c92b279c1bbc111cb0c1cebcf842a29835db28ac154"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/logo-ln-ia.webp",
+    "bytes": 7496,
+    "sha256": "fad1794fe83e035e0085ad40a1ec4ef9769a3188797e5da952f34aa36068a0c4"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P01.md",
+    "bytes": 2135,
+    "sha256": "dc6fa53eac3ce6b235cc744a1866c49cb7af8ae49d4bd565e0f7850e2ba36285"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P02.md",
+    "bytes": 3067,
+    "sha256": "53f286c073174b6f64f2c502ff96076f2dfbe0b7416e636c23b3b877b66e0d23"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P03.md",
+    "bytes": 3372,
+    "sha256": "84683fedcabf0008344bde9f0c7e9a7a0585fbbd5b4c44fc661e0890f15b6052"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P04.md",
+    "bytes": 3047,
+    "sha256": "c17b71999f4b52da3ff28e024a13b8ce2c28fb26bae032104db416b1b495f6e0"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P05.md",
+    "bytes": 2395,
+    "sha256": "9c52806c409176358a4426a78d833f37c556a64e8c2e4d6bcb08bec0c1508247"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P06.md",
+    "bytes": 1825,
+    "sha256": "44646e9735d42b03644f52341fafac76f1489d649fc1683a65635f2e57d20ca8"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P07.md",
+    "bytes": 2655,
+    "sha256": "1d334cb1ca302c4d92e32d08cbdcbf6bc1f756897094f0ba52b695eb48606499"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P08-manifest.webmanifest",
+    "bytes": 880,
+    "sha256": "cfb86780af68ab5811ed0834d9ac6ca3aab31ef08192adb9d10e15c0c804694c"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P08-recette-actuelle.json",
+    "bytes": 2614,
+    "sha256": "2f63cfebabf5629e661fa9204ce8957c147cdca503c9bffd8ddb4a8a61dec48d"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P08-service-worker.js",
+    "bytes": 1991,
+    "sha256": "11f1370d532bed6f46adceed950fe6a1f3e7cdd0fdfb9a065a4504fc76b3e78a"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P08.md",
+    "bytes": 4199,
+    "sha256": "39c1541ea7b045801cce0453ec794ede0d0c321e808dbe7f0208e138dcaa4716"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P09-correctif.diff",
+    "bytes": 1748,
+    "sha256": "9dc035eb704f5afc5990246d00353408667cd6d0b615b83a47daa6a937c743fe"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P09-recette-historique.md",
+    "bytes": 2403,
+    "sha256": "5476dcf6c1f9880b1640566558b432732b7a1ee654aad34ff87a81091ef9cab9"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P09.md",
+    "bytes": 2097,
+    "sha256": "f491fafacc9c7128d42cfe20604d254febfe95e6f53b290e61185e61de3cdcef"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P10-diff-synchronisation.diff",
+    "bytes": 3237,
+    "sha256": "012d055f84f9aefd21a9dff1bb064138eba92067068faa330136debf56a59ed3"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P10.md",
+    "bytes": 2773,
+    "sha256": "3d3318d48cf2675356caa4eae827c50187bf576efe27ed0c3444f13adec05db3"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/avant-apres.json",
+    "bytes": 483,
+    "sha256": "73cf98e4d01009ba37a65bdd4cf83592c7c8e6f15816f782b5c7d60063147bac"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/correction-palette.diff",
+    "bytes": 6005,
+    "sha256": "3ebbb28c5f707c4d0103db41f827ccaf1fc02e2834c35425439593cd37a3f514"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/manifeste.json",
+    "bytes": 15154,
+    "sha256": "036fd71ba48628f8721ed360a4f4d9ab93962b495e39242aaaaad011324cb1a5"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/palette-apres.css",
+    "bytes": 598,
+    "sha256": "da466af067e29ea48fab7019bff73b76065661c5d22ce3feaca84e495c5a697c"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/palette-avant.css",
+    "bytes": 597,
+    "sha256": "f5e01a99dcddc0673bf3cbdd5bc9f7cee76f772553e824482c6530eaaa269a58"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/demonstration-reelle/synchronisation.json",
+    "bytes": 5124,
+    "sha256": "c05f6fba5cede1af0414aa60f69ee01aefd568820212648679b11903a4bf105f"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/guide-source/Guide-source-Module-07-LN-IA-Automne-2026.docx",
+    "bytes": 2802470,
+    "sha256": "6e5da5a77b61850868610c442df7c4b20a14bae3d4663f05cbaf428cc0868344"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/guide-source/Guide-source-Module-07-LN-IA-Automne-2026.pdf",
+    "bytes": 1911912,
+    "sha256": "4e1a3319765ce7a2093a348e6b9aa1398eceb621526d3b3a9f5759f87f7edb5b"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/fiche-01.webp",
+    "bytes": 103950,
+    "sha256": "f8cba90095416319c0291cdece3b1edb698d7742bbe3524390e9625c3bb407b5"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/fiche-02.webp",
+    "bytes": 114668,
+    "sha256": "40e146b5ec99cf2496f92857df58129c1c341273b12dd72fd8f6bf5c8ef60b36"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/fiche-03.webp",
+    "bytes": 134980,
+    "sha256": "f3177a03bdf96d5439e76b603954c5036771ad5d3ad8415a1d9304cb071f9978"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/fiche-04.webp",
+    "bytes": 165222,
+    "sha256": "a40f1be41aaa38c42713b70bd10e0d7de297fd2580276aabd0b18d3066f3cb9c"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/fiche-05.webp",
+    "bytes": 151996,
+    "sha256": "50eed2697abdb80834a5176d5dcd86ac382ea9bbe1d0cec83209242cb7133eb1"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/fiche-06.webp",
+    "bytes": 140738,
+    "sha256": "8c95e1a7e8bd88164f3eafd625841f5b9e1671a3f59ac9543102d9f16ecc2520"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/fiche-07.webp",
+    "bytes": 178490,
+    "sha256": "c4e79fd03d98d8f6341cc52da3a65a0e623a08e79c2060c818a9329826c8425a"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/logo-ln-ia.webp",
+    "bytes": 7496,
+    "sha256": "fad1794fe83e035e0085ad40a1ec4ef9769a3188797e5da952f34aa36068a0c4"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/module-07/guide.png",
+    "bytes": 1897766,
+    "sha256": "fc00f47ffc745cfda5c47cf2fb8eb00ec4ff05f8d7a2e1169318a9f262f1ce42"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/module-07/guide.webp",
+    "bytes": 125938,
+    "sha256": "533bc692df228a0947ae60d8d14feeaae7e70032dbd120806241793cd31fdc47"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/module-07/module.png",
+    "bytes": 1989681,
+    "sha256": "c56a14b3160fcd146d5d79607a5b332bf3e05084440592b7c0f519dd28ce7b46"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/module-07/module.webp",
+    "bytes": 124520,
+    "sha256": "9511519ea47a63bf9b264fe76bee99579135615e60149abb04b0a6c91c208e7e"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/module-07/portfolio.png",
+    "bytes": 1970748,
+    "sha256": "af0f732b26c5f9ac43c6b84a7220471f1adeeab0fdade4cc7beab9117dcffddc"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/module-07/portfolio.webp",
+    "bytes": 135370,
+    "sha256": "728ec93fdb25ce655a0dd5f4ca3779b332d5bc2cd0b7fe9221e9d0eb1b55d9ce"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/module-07/s25.png",
+    "bytes": 2059051,
+    "sha256": "26392a6cbf69c78f69e70b1c129b8ed2f7ef6309b44485b33b4afd8ed7c56c17"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/module-07/s25.webp",
+    "bytes": 152666,
+    "sha256": "0579d94a5fb2a9c145ffc485124b0b032543f4a8ee7f46bd01908b9dabafac71"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/module-07/s26.png",
+    "bytes": 2062837,
+    "sha256": "9ed63dc4ad6adf26191980f1e04abcebe3c1cf1155b6c41162b761282c9e25f4"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/module-07/s26.webp",
+    "bytes": 138752,
+    "sha256": "4c60213e51b38d8b928da9f09cfa4700704d709e00d1be4277547ee8b8ac4529"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/module-07/s27.png",
+    "bytes": 1986725,
+    "sha256": "dfcb4b22f88bf9f841d50fde326441c900c3b323d55a957a7942155f98f08584"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/module-07/s27.webp",
+    "bytes": 133826,
+    "sha256": "8b2d65ebd9adb480def56bd2b18fd3c94f0a872cd1db6b88dfa8752639245c54"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/module-07/s28.png",
+    "bytes": 1777928,
+    "sha256": "c5324292a3430716ba5060ef12ea309df64b92a72cc35316d4faa4caba07a756"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/module-07/s28.webp",
+    "bytes": 233130,
+    "sha256": "f1fe653cfdb1903538c1be459b6db29493a434c01f7ded60d1a9b211277f8aac"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/module-07/sources.json",
+    "bytes": 2650,
+    "sha256": "9b027784cf1ba2e41bfe184e0787b96e79124689c72f8c2956a6c6cbe5d9c8df"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/s25-affiche.webp",
+    "bytes": 253240,
+    "sha256": "85050ea3f37165dad9ad5f2b1930d66f8bd1be236d7329fdb91a8e8bea529eeb"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/images/s25-hero.webp",
+    "bytes": 126644,
+    "sha256": "3c953d98e59f070cd4cd3ada3c5a7e85a9eb80befbe74ce8671119a20eb5a7d9"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/index.html",
+    "bytes": 1523,
+    "sha256": "b65f3b95dd33db0b14b558e3fc6d6e8f39e86a6db8626cd05c1d89c7817a776a"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/lecture-module-07.html",
+    "bytes": 4314,
+    "sha256": "4c0dd28f4f95da85629bf1d8a4f89d2695ca8536c00ee21dc655df89e5efc903"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/00-LIRE-EN-PREMIER.md",
+    "bytes": 728,
+    "sha256": "f25217b9fa920062fa80a35ced997e4cdb387026c24edbda7b4dee185a72ba55"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S25/README.md",
+    "bytes": 1729,
+    "sha256": "9bdfb5cfed886666121d80cf46ca8a39df83a4fd59b86f52ee00f52432a7c009"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S25/checklist-controle.md",
+    "bytes": 1448,
+    "sha256": "32e0f645876cc301ce4dc75a46316402b99530cbf67b72f9de017db389ffd5ac"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S25/fiche-candidat.md",
+    "bytes": 2040,
+    "sha256": "efc0ef7fcfa4e83e9e476579fad845241c2c4cfde99f09baec0307db553ea26a"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S25/preuve-25.md",
+    "bytes": 1358,
+    "sha256": "4a4d338ecf594d21fc3334b41cdec487c0029bb7083ea3f4575eb31299adeca7"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S25/prompts-candidats.md",
+    "bytes": 4054,
+    "sha256": "e4ea938c7ec9cd1b5b87d112df4e9ae93f3ce1c49984fa2b4e6cc11900f81a00"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S25/support-formateur.md",
+    "bytes": 4441,
+    "sha256": "58380b2c9d05eb368aeaaadc39a2aea9bb9996f1f17e0c0f28f96a61a77a6859"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S26/README.md",
+    "bytes": 1182,
+    "sha256": "11f2b01c4bd7ebb37b1e14b9e54f83fb3707499145d58a5368383f185ae660de"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S26/checklist-controle.md",
+    "bytes": 1057,
+    "sha256": "b6cdb0f30e271381369d155d75ab048de90cd3d32c95efa0539e9a8a8cd1f5e6"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S26/fiche-candidat.md",
+    "bytes": 1408,
+    "sha256": "00341bd9e835dd51ac17ff83f60cac25e9baec5f176718fa2342c68b7df7480b"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S26/preuve-26.md",
+    "bytes": 963,
+    "sha256": "fdb901c2da814ab7e6b89e83532148b886217e0c29f6ecaeeefd258101f9349c"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S26/scenario-demonstration.md",
+    "bytes": 5527,
+    "sha256": "d772c91bf60a7c58208f95ab74528d97c43ab137cdbf4f54228f0d6106ef0d0d"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S26/support-formateur.md",
+    "bytes": 3798,
+    "sha256": "420ddfefb01a14bb7eeddf373eed2543756f7fa597d639c2d26bd6733b658754"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S27/README.md",
+    "bytes": 1184,
+    "sha256": "b46e37d53a34ee61293f9aca56e3d16628b72f26a997b72683c872f3e598870e"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S27/checklist-controle.md",
+    "bytes": 1132,
+    "sha256": "3db75b8e38b02d79f2219a3284a36e818ef5c904753940945c84b2b495a597d6"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S27/fiche-candidat.md",
+    "bytes": 1153,
+    "sha256": "8b63404f2357472c47fdc567bc5a28ac34544d559e65df79e027d88ae7d2f2c1"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S27/preuve-27.md",
+    "bytes": 840,
+    "sha256": "28e0cf48a34534c997331e127cd870a9cad8514aa5cd38e0d0f16098ca18e420"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S27/support-formateur.md",
+    "bytes": 3729,
+    "sha256": "fd2fa1d8e0ccaf93bb27456df64b63fd59b743f063a745541ab2b2c0f452fc94"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S28/README.md",
+    "bytes": 1580,
+    "sha256": "a5042196353763ce2afec3a4398788056aa5b6cde7fd1e2a757062d75e5176d8"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S28/checklist-logistique-securite.md",
+    "bytes": 3773,
+    "sha256": "d1fcbe9d50c8baccf58de3d11ca6b45b04afede464a80d33ec9f03e90044086b"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S28/dossier-jury.md",
+    "bytes": 1351,
+    "sha256": "dd9d917341fa57ce03cece7e3494e127c3cd4e156cf22966d98665b592b6d9c3"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S28/fiche-finaliste.md",
+    "bytes": 3526,
+    "sha256": "acc8710f03cdc456253c447c9eff9d4b099df47bc6a6ed963a77ee1a6c126e3d"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S28/preuve-28.md",
+    "bytes": 3440,
+    "sha256": "c14a9a9f73c3eee2213f46fb750cce04eb1f51ea1738b6ce0315533712ae5885"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S28/support-formateur.md",
+    "bytes": 8838,
+    "sha256": "935f9b0bdf4329dfbe6546b42938b6a57fec25f7b103440003cc5d0b5f85397e"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/02-GUIDES/guide-construire-portfolio-professionnel-v1-a-valider.md",
+    "bytes": 1784,
+    "sha256": "11a135421d5250ebf3408341f1d5962f9acca6ba1a0fd25b29602ce17d0461ac"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/02-GUIDES/guide-jury-equite-deliberation-v1-a-valider.md",
+    "bytes": 1464,
+    "sha256": "d074b5ae0bc4ffbd65549ef02c26a170052bf2c82ea5f8a5a65d370dfbb1377d"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/02-GUIDES/guide-pitch-demonstration-soutenance-v1-a-valider.md",
+    "bytes": 1566,
+    "sha256": "72086d51333a63e4b24c7dea5a36799095d04b5e7811eacf0a2fd42c26a3ddb0"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/02-GUIDES/guide-securite-confidentialite-publication-v1-a-valider.md",
+    "bytes": 1411,
+    "sha256": "9d18a1d531d0cb904a2c7aaf9ade492797d4d729c716102243b2f0560d644318"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/02-GUIDES/guide-selection-preuves-et-progression-v1-a-valider.md",
+    "bytes": 1907,
+    "sha256": "35a6168806a320180ea3f5f2a159537ccf7ed461636df6da0e9a32f01c9997ca"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/03-MODELES/modele-fiche-evaluation-finale-v1-a-valider.md",
+    "bytes": 1048,
+    "sha256": "821bafbd3c41b80c4d94d9f9bf6f7dc2953ece5ea659c730b99f65f6aa556abf"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/03-MODELES/modele-matrice-competences-preuves-v1-a-valider.md",
+    "bytes": 3248,
+    "sha256": "7c89a9181eaa15ab2af62bfa932d6f7274e47563a5126e66b63ff6ac0be34e9e"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/03-MODELES/modele-pitch-progression-v1-a-valider.md",
+    "bytes": 1011,
+    "sha256": "7bfe3dbfeefbebedaed91c748055110e8eb306b132afff9fdae8bb4d60c1d10e"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/03-MODELES/modele-portfolio-professionnel-v1-a-valider.md",
+    "bytes": 1675,
+    "sha256": "aa140d8f1f863001c2e9a0830d11c675059e713736edc4b45d5a02344550ba9e"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/03-MODELES/modele-selection-preuves-portfolio-v1-a-valider.md",
+    "bytes": 3625,
+    "sha256": "bf23edff72b210988439701753306ffbc2960940a0a5370428b9f06a16faef2c"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/fiche-evaluation-finale-v1.md",
+    "bytes": 553,
+    "sha256": "a2aea7061d91d6e514d5297a126972d202cb0ce88d49f37daae5f2b57bafb41c"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/matrice-competences-preuves-v1.md",
+    "bytes": 697,
+    "sha256": "48494b4d52680470537a2ffdd36b757ad72e4ebf1ef58fd8bdd27e9d4b374421"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/pitch-progression-v1.md",
+    "bytes": 444,
+    "sha256": "bf8b999ea99d9cb818fc050615028c383046eeb2420255b8354cbb1bf5188337"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/portfolio-professionnel-v1.md",
+    "bytes": 1073,
+    "sha256": "b007b51f53b5832b916a07ed6580be2a6296f139e4f0525a2953e4f482866325"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/selection-preuves-portfolio-v1.md",
+    "bytes": 873,
+    "sha256": "d253715e171d56d8ce4f1e84ee280fb0cce5b7a4deffb69960059da2abcc638e"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/README.md",
+    "bytes": 1084,
+    "sha256": "e008866596c684eb436bd60cbe616afc73c2d7bce34b11ee5966a958114ea1d2"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/05-COMMUNICATION/message-WhatsApp-S26.md",
+    "bytes": 771,
+    "sha256": "1d236f979fe4720e8a78d4c43b89439f307e6da7f1cceb626e8b9ea860525631"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/05-COMMUNICATION/messages-annonce-et-suivi-module-07-v1-a-valider.md",
+    "bytes": 2374,
+    "sha256": "3f97a0aea74c6eb276fe4ec79b885de1b13a6bd6a244dd488a399f26aa08b9c2"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/05-COMMUNICATION/trame-ceremonie-finale-et-annonce-resultats-v1-a-valider.md",
+    "bytes": 1065,
+    "sha256": "c7c852b26a27ac576c35e31461a31ce3778fa883d1658a48bbc78c6be178ff2a"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/06-EVALUATION/fiche-jury-finaliste-v1-a-valider.md",
+    "bytes": 768,
+    "sha256": "d9585e47366c663618d2e43e81e302c5b8e0681d09d415af8969025ca8d51082"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/06-EVALUATION/grille-admissibilite-et-preselection-v1-a-valider.md",
+    "bytes": 736,
+    "sha256": "4b01ff3370cbe1edc4ae7a9c383503ceb85d840de5e107bc102595da1df34883"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/06-EVALUATION/grille-evaluation-module-07-sur-100-v1-a-valider.md",
+    "bytes": 1127,
+    "sha256": "28165f740afb3880bd0d5854710c87c4b13fec89e542a51f64c1a186f416e460"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/06-EVALUATION/proces-verbal-deliberation-v1-a-valider.md",
+    "bytes": 898,
+    "sha256": "8f9cb0485ed7de5c66e600cdb9c8fb251837b623a5e4f87ea04761e4348cf854"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/06-EVALUATION/synthese-scores-finalistes-v1-a-valider.md",
+    "bytes": 787,
+    "sha256": "39e8daa972eec6e3a1333307604d273d08bba087cc3d4fcb37a98370d27b8ded"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/09-DEMONSTRATION-PORTFOLIO/FEUILLE-DE-ROUTE-PORTFOLIO-MODULE-07-S25-S26-GITHUB-PAGES-LN-IA-V1.md",
+    "bytes": 3889,
+    "sha256": "3a8de727099d65031091a768a9a46e1961faf997aeb7dfb13ccb524881c939bc"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/09-DEMONSTRATION-PORTFOLIO/PROMPT-MAITRE-STANDARD-AGENT-WORK-MODULE-07-PORTFOLIO-S25-S26-GITHUB-PAGES-LN-IA-V1.md",
+    "bytes": 17388,
+    "sha256": "21447b840d51b38dcc67498b8aee50b8770ccef2c7519dfba2a7c6b4fcc4193f"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/MANIFESTE-PACK.json",
+    "bytes": 2162,
+    "sha256": "a71ff3525e168488ce7a3c99a745022253ae210f39c564fbd83aefa0e9ba11f8"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/README.md",
+    "bytes": 3788,
+    "sha256": "7d9652ef2f9ddc1a3d7bb58f7e93260d5bc3cb70419f74e87f20c0ad70c93b6f"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/decisions-humaines-a-confirmer.md",
+    "bytes": 2268,
+    "sha256": "457f2a5d69d56e7c46cc17929c8d7fb231dbbd13e6fb2a196001c4494c7dc663"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/plan-documents-et-prompts-module-07-v1-a-valider.md",
+    "bytes": 2391,
+    "sha256": "bad8869bdd3f3b01e2c1974beed9d9ca56a642181c967d23b3dc87551c20360a"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/programme-cadre.md",
+    "bytes": 9752,
+    "sha256": "f0f38427446ecd3b64ea9c7eea9733c69b2ff97187fa8d6f69e6efcd951a23b4"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/module-07/prompt-maitre-module-07-v1-a-valider.md",
+    "bytes": 5587,
+    "sha256": "edf73414536fefad618c07d2b650932373d4c37fdfb86596f88f9d4ee23d5369"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/pilotage-demonstration/AGENTS.md",
+    "bytes": 2782,
+    "sha256": "baa9f743e301e07678550631a4ca4d3fac2065819c9a796475cad766249c5c95"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/pilotage-demonstration/INSTRUCTIONS-PRODUCTION-S25.md",
+    "bytes": 3389,
+    "sha256": "a9099e41398f377df995222c79cb4477b6ef7c5f070b8e0f840a87a4a3513432"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/secours/production-s25/pilotage-demonstration/PROMPT-MAITRE-PRODUCTION-S25.md",
+    "bytes": 2602,
+    "sha256": "a825add58e638c55ca09317e52611ce98f4b7d962597d38b2780cc9527815808"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/cas-formateur/style.css",
+    "bytes": 2850,
+    "sha256": "746377a1c4905ce9695671241648d54d57702bac3367513b5cb274ecf95a70de"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/modeles/07-portfolio/pitch-progression-v1.md",
+    "bytes": 938,
+    "sha256": "2443b7849bd05fa5c18308ad606f664bda84837a93022808bba6124b69321c6b"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/modeles/grille-preselection-seance-27.md",
+    "bytes": 1107,
+    "sha256": "794ce35778b8363c12f3ff5b402afd73063da1e68dea97654f3cae23e23d3246"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/modeles/preuve-27-pitch-progression.md",
+    "bytes": 938,
+    "sha256": "7e5d8f6ce4fead8680de568f3fa58717d3878add9d63647160da7cecaf5b2531"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/pilotage/INSTRUCTIONS-PHASE6-S27.md",
+    "bytes": 1648,
+    "sha256": "7ce96edc54d803d55e6963c437090e62c5b7bcbb2bc09dce0d534ad737014ce4"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/pilotage/PROMPT-MAITRE-PHASE6-S27.md",
+    "bytes": 1679,
+    "sha256": "eca212cedf1f2f9580ba29c361ee85acae28486bfc275d01dd92e647378932d2"
+  },
+  {
+    "path": "edition-automne-s27/phase6/public/provenance-phase6.json",
+    "bytes": 57686,
+    "sha256": "0f56f5e86e060036d0b6b3df0ea17c73de6611b5ec407b5f04241cbc08ca39a8"
+  },
+  {
+    "path": "edition-automne-s27/phase6/src/content.json",
+    "bytes": 5774,
+    "sha256": "0171f5f92cddb210dfff9aa2bf0a8453c13848436731303d61a0eab18648fcd8"
+  },
+  {
+    "path": "edition-automne-s27/phase6/src/editorial.js",
+    "bytes": 17903,
+    "sha256": "a74520bc77a3462104f0d2e17be3266f2733e156e1de3c638bd14116217dd8e3"
+  },
+  {
+    "path": "edition-automne-s27/phase6/src/main.js",
+    "bytes": 5357,
+    "sha256": "1a1b666955d8e7d46efc772fef1d3a74bf98b72c6ef1457b173af56211d75c07"
+  },
+  {
+    "path": "edition-automne-s27/phase6/src/presentation.js",
+    "bytes": 4371,
+    "sha256": "6bead5c423dca709364d171561f69e6af0f363a535df0df508a06ef8c4b06462"
+  },
+  {
+    "path": "edition-automne-s27/phase6/src/styles.css",
+    "bytes": 11495,
+    "sha256": "af831bbbcbd06e413d9ef0697efac878cc32e3a3919c760506e2c0bdf8f0bc66"
+  },
+  {
+    "path": "edition-automne-s27/phase6/src/timer.js",
+    "bytes": 5427,
+    "sha256": "77acd72ba6fc26a155e6d3bd49b37d49e75fd0e134dfe1d079a557227ae9772f"
+  },
+  {
+    "path": "edition-automne-s27/phase6/vite.config.js",
+    "bytes": 334,
+    "sha256": "cb0990a72690c89006f7042f3c6338820df4180a69dc1cee91a54cacac9eeeed"
+  },
+  {
+    "path": "edition-automne-s27/phase7/AGENTS.md",
+    "bytes": 1067,
+    "sha256": "5f89faf3b1a9dc962d9d2276c3664fefbfa58624e13afc193320efc284fb2f8f"
+  },
+  {
+    "path": "edition-automne-s27/phase7/PROMPT-REPRISE-PHASE8.md",
+    "bytes": 2515,
+    "sha256": "ec1ef33d6f6796cc2bb198fb860d0bb3b107c668718b30d63bd573a8cc39e8ce"
+  },
+  {
+    "path": "edition-automne-s27/phase7/README.md",
+    "bytes": 2660,
+    "sha256": "8ebf5a560c6c867bdf77c9705d292171279d9932226dd140480733c35f63ac0f"
+  },
+  {
+    "path": "edition-automne-s27/phase7/assets/logo-ln-ia.png",
+    "bytes": 856856,
+    "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963"
+  },
+  {
+    "path": "edition-automne-s27/phase7/contenu-guide.json",
+    "bytes": 20487,
+    "sha256": "af97debfcdca3fb189888f814de8cbb373a60c1d8179e5eca401b998ed892c55"
+  },
+  {
+    "path": "edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html",
+    "bytes": 24901,
+    "sha256": "c4b437db8989ab1441717f486388d485c874788754d7df40467dfc0e47476f2a"
+  },
+  {
+    "path": "edition-automne-s27/phase7/guide-s27-automne-2026-12-28.md",
+    "bytes": 17896,
+    "sha256": "e3b955b67730efa41283d746d87214f4c386abb54a3ebee728538a573cade515"
+  },
+  {
+    "path": "edition-automne-s27/phase7/guide.css",
+    "bytes": 2723,
+    "sha256": "1156b3faeccbc57dde48fb6f9374c5e2e61f26dbd6a4bc5d4381427954058b37"
+  },
+  {
+    "path": "edition-automne-s27/phase8/.gitignore",
+    "bytes": 32,
+    "sha256": "4930f5b20e0fcd3073b10a264cbdc3973267c855057a3d8ea3ef5e8391aa8271"
+  },
+  {
+    "path": "edition-automne-s27/phase8/AGENTS.md",
+    "bytes": 581,
+    "sha256": "8475405e5b76409d84dcab19b8262d40ec5da2cc88e9954d367c1258a60a32d9"
+  },
+  {
+    "path": "edition-automne-s27/phase8/README.md",
+    "bytes": 771,
+    "sha256": "4d016afd93fc66e5e5e302ea56a3ad74ed551018b30671a5b8a2a0990f54d707"
+  },
+  {
+    "path": "edition-automne-s27/phase8/index.html",
+    "bytes": 677,
+    "sha256": "53e304b5bf7d8bddb5d847a46484c74fb0db94dcb1f16921c326c64f5b7d3044"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/.nojekyll",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/assets/images/affiche-seance-27.webp",
+    "bytes": 225224,
+    "sha256": "2aa7ae080754fa7062cc701b9b337f1cf95e2b597d54420c52d4ddafdedbdfa6"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/assets/images/logo-ln-ia.png",
+    "bytes": 856856,
+    "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/assets/licences/OFL-Barlow-Condensed-Bz6qbqoO.txt",
+    "bytes": 4377,
+    "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/assets/licences/OFL-Inter-RF0OG9Le.txt",
+    "bytes": 4377,
+    "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/.gitignore",
+    "bytes": 52,
+    "sha256": "54425d196b389d1364dcfd2ff2d954a494dc1386a85240866ab8dbeec15b9444"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/.nojekyll",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/AGENTS.md",
+    "bytes": 2893,
+    "sha256": "c08e565fdf0f56cdd4313e46412936023f162ebc6bcc14d6735dd39fd5f5bf18"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/CONTROLES-LOCAUX.md",
+    "bytes": 3871,
+    "sha256": "6ff13863bf2ba45d590f2d3dbd6fa05f09f4940cd3ccc7572cb2af07b1056d99"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/INSTRUCTIONS-PRODUCTION-S27.md",
+    "bytes": 2129,
+    "sha256": "b7f3a7fc63055c90844db78c961eb9d4becf7c077aa10315084759ab1fe691f5"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/LICENSE-ASSETS.md",
+    "bytes": 844,
+    "sha256": "5040cf989f660a2e73f46180165190743c5e5f58950c5b69fd8161d8e6b089bd"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/PROMPT-MAITRE-PRODUCTION-S27.md",
+    "bytes": 2361,
+    "sha256": "ffee2d157f3e3f57234b8d7db7554c8d5bd103a9c2e4d275ba98cf1f91665470"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/README.md",
+    "bytes": 3264,
+    "sha256": "b7013c3cb7d8ae9549265c8ef74091e858f0444137460081adaa3719ddef5281"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/assets/logo-ln-ia.png",
+    "bytes": 856856,
+    "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/documents/03-plan-demonstration-automne-v2.md",
+    "bytes": 6439,
+    "sha256": "13b1b284acfba9cd5d33bad483fe5268250410b1e0afa29c6bdb7bea5f5845ab"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/documents/04-questions-reponses-automne-v2.md",
+    "bytes": 5133,
+    "sha256": "182419b27457c48c8d5b26e258ee4c82e7b4878ee1c6adaacebc760e7ceac513"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/documents/pitch-progression-automne-v3.md",
+    "bytes": 6262,
+    "sha256": "192ccd754c07cd8e02989e31739d7f905f078e8f0b573a904b0d06b7cabbf0ba"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/documents/references/analyse-test2.md",
+    "bytes": 12058,
+    "sha256": "6168344c6d243bf0449a1fc27c29128b7910c3682971d36f3eb748c679ad8217"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/documents/references/consigne-preparation-s27.md",
+    "bytes": 12218,
+    "sha256": "1df977297894cd993a032c0c336f6c08aa3116e65c0230fe540e0afc9c76f6a2"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/documents/references/controle-sources-phase1.json",
+    "bytes": 7409,
+    "sha256": "b0e78f3ec8881a488e658b56685e842ecafed8b6e2b675a87948abe35c1bfa06"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/documents/references/fiche-apres-test2.md",
+    "bytes": 2505,
+    "sha256": "1790327254e7aba3099498684f9fcd91d4683b92fab43e611aa3feb1e7441a24"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/documents/references/matrice-sources-pitch.md",
+    "bytes": 17924,
+    "sha256": "01760b0e8937ec6e358a35c88876e5c4222d4eb770c20c10d7f7971176252203"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/documents/references/portfolio-s26.md",
+    "bytes": 9875,
+    "sha256": "dfacee433aae6678e2061e95c4992bbfd3e8c4f5451d2f426f8e3cf19285aa11"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/documents/references/preuve26.md",
+    "bytes": 2072,
+    "sha256": "961fe5c464732417f35f6a4e0f6f0a6f61f2613765b8ba87a46216ed248fc1fa"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/documents/references/progression-avant-apres.md",
+    "bytes": 2495,
+    "sha256": "ed79b270e72d680188e5b34bb5077dbf28b7b439a037174aa9b6a768b1494f9b"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/documents/references/rapport-phase3.md",
+    "bytes": 13641,
+    "sha256": "a30f19e8e015f12ed09a44fd881a852565ff32d1160bb5468a71f255a63f2e0f"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/index.html",
+    "bytes": 3617,
+    "sha256": "f8ac41c3025c75ae019db0e0e8fbec962cfd102fcc64659450ada1b90b9326b7"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/liste-blanche-git.txt",
+    "bytes": 10972,
+    "sha256": "8a017e2839756736e047f6b1ee88a7a4a295d591400344d55a38b9f30afd6578"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/manifest-provenance.json",
+    "bytes": 96140,
+    "sha256": "63ff43a6fbbd79e9e25019ca35c0d22d1e119722231e8ed0798912cadd0e8a5f"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/index.html",
+    "bytes": 17854,
+    "sha256": "9a5034b5ea62b487448a1e58867ee8681d7732deaeae666cd973218a3e0c8dc4"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/manifest-copies.json",
+    "bytes": 50495,
+    "sha256": "52173b6f9621854efa776484005e809da274a01dafc7daf8e29cc860dfa6b145"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/preuves/P07.md",
+    "bytes": 2655,
+    "sha256": "1d334cb1ca302c4d92e32d08cbdcbf6bc1f756897094f0ba52b695eb48606499"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/preuves/correction-palette.diff",
+    "bytes": 6005,
+    "sha256": "3ebbb28c5f707c4d0103db41f827ccaf1fc02e2834c35425439593cd37a3f514"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/preuves/palette-apres.css",
+    "bytes": 598,
+    "sha256": "da466af067e29ea48fab7019bff73b76065661c5d22ce3feaca84e495c5a697c"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/preuves/palette-avant.css",
+    "bytes": 597,
+    "sha256": "f5e01a99dcddc0673bf3cbdd5bc9f7cee76f772553e824482c6530eaaa269a58"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/preuves/validation-contenu-s26.md",
+    "bytes": 1856,
+    "sha256": "75f496fc6d93ec83fefd5d51b2909b279a274c30e4d408eb914ec95e24337415"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/Affiches-M07/Affiche-finale-28-decembre-2026-quatre-finalistes.png",
+    "bytes": 1777928,
+    "sha256": "c5324292a3430716ba5060ef12ea309df64b92a72cc35316d4faa4caba07a756"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/Affiches-M07/Affiche-portfolio-module07.png",
+    "bytes": 1970748,
+    "sha256": "af0f732b26c5f9ac43c6b84a7220471f1adeeab0fdade4cc7beab9117dcffddc"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/Affiches-M07/Affiche-presentation-seance-25-MODULE07.png",
+    "bytes": 2059051,
+    "sha256": "26392a6cbf69c78f69e70b1c129b8ed2f7ef6309b44485b33b4afd8ed7c56c17"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/Affiches-M07/Affiche-presentation-seance-26-Module07.png",
+    "bytes": 2062837,
+    "sha256": "9ed63dc4ad6adf26191980f1e04abcebe3c1cf1155b6c41162b761282c9e25f4"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/Affiches-M07/Affiche-presentation-seance-28-finale-offichielle.png",
+    "bytes": 1756080,
+    "sha256": "1f8ba233325f581575be1469e95e6c29f750c51fb7227853edbabee2b6ce2b19"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/Affiches-M07/Affiche-presentation-séance26.png",
+    "bytes": 2062837,
+    "sha256": "9ed63dc4ad6adf26191980f1e04abcebe3c1cf1155b6c41162b761282c9e25f4"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/Affiches-M07/Affiche-présentation-module-O7.png",
+    "bytes": 1967496,
+    "sha256": "3326e3352e9b96a55c9f45233bd46444e456364a6112cc0542704b69bc2dd8a1"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/Affiches-M07/affiche-presentation-seance-27-pitch-portfolio-ln-ia.png",
+    "bytes": 1986725,
+    "sha256": "dfcb4b22f88bf9f841d50fde326441c900c3b323d55a957a7942155f98f08584"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/Affiches-M07/couverture-guide-source-module-07.png",
+    "bytes": 1897766,
+    "sha256": "fc00f47ffc745cfda5c47cf2fb8eb00ec4ff05f8d7a2e1169318a9f262f1ce42"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/assets/OFL-Barlow-Condensed-Bz6qbqoO.txt",
+    "bytes": 4377,
+    "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/assets/OFL-Inter-RF0OG9Le.txt",
+    "bytes": 4377,
+    "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/assets/barlow-condensed-bold-P7caT00I.woff2",
+    "bytes": 24524,
+    "sha256": "5257f136ca41a38589428fa0aae76d573160643f19e4a0392a7b8c188be3e502"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/assets/index-B2hYp6mG.js",
+    "bytes": 45945,
+    "sha256": "45a152e88fcbed2a0a29e1e4452081fc9c8c045f0298c6c5e7a0999313b30acf"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/assets/index-C4a8K9u2.css",
+    "bytes": 21775,
+    "sha256": "eb292383c24907ddfad541b509c36f2ac0d6225a6aa48be02e92dd44f6f27903"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/assets/inter-bold-Bum26yvJ.woff2",
+    "bytes": 31844,
+    "sha256": "d5f34ad3f32b6a0b8a8e48c7de9de5404d568f37458e3bde0f3731f4b4556e08"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/assets/inter-regular-CaS1pYGr.woff2",
+    "bytes": 30824,
+    "sha256": "daad0b3c70b427402f0dfce82a997ec659e70b3e90b3c048624458547efd38de"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demo/01-capture-etat-initial.webp",
+    "bytes": 52924,
+    "sha256": "9556b37a8099461f9af684c74ca4b92ef0c5088ace8db6cfeefdd5933d4e3f2d"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demo/02-mini-site-corrige/index.html",
+    "bytes": 3772,
+    "sha256": "4be5a92190c550cb58fb33d17638c8c0cc46b791ae73c55e0ecc046a65a89f2d"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demo/03-fiche-preuve-correction-bouton.html",
+    "bytes": 5352,
+    "sha256": "cb8b9504859cae0db7079c3dfd7a91feed8180692be6dc576b7fcb55b9fd1827"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/assets/index-B9awolN0.css",
+    "bytes": 18217,
+    "sha256": "f9403a9324fba49a90a39e479a5bd89e1f2fac888c53f184981a1a91f7dd1a13"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/assets/index-BiRyToZn.js",
+    "bytes": 52269,
+    "sha256": "bbbde9d78a192eebdfcd64cf69258038ba73a1cc6dc235bd3b666f6696de270f"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/00-diagnostic-perimetre.md",
+    "bytes": 2083,
+    "sha256": "a6b6f69270a0db89063eeb937e39842deb9fb19627bde8c2ada6b4b7a8900276"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/01-inventaire-productions.md",
+    "bytes": 3565,
+    "sha256": "9e2bfb0a3289021f3e384eb15741129716b355d5c236239d2e6240e7e4a586ab"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/02-selection-preuves-portfolio.md",
+    "bytes": 12227,
+    "sha256": "2230133ca33e8acff28222622969c5c99f0801d14377e049ecfa2793bf07639f"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/03-matrice-competences-preuves.md",
+    "bytes": 2810,
+    "sha256": "7249ac4baf98b140f1aa10631be65b648f020560a2da4d9a8ce5d00b4ed69040"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/04-progression-avant-apres.md",
+    "bytes": 2486,
+    "sha256": "d32338eec814a4b1709f29502cd9717af1374c9ddab4fee4a2fcb05073873b8a"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/05-preuve-25.md",
+    "bytes": 1477,
+    "sha256": "f717415defed0156fd0fa357886ca80c85d772d7a912c7f026efea3f1f01c291"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/06-portfolio-preuves-v1.md",
+    "bytes": 7403,
+    "sha256": "bf7880b625ec946777f4b0009bbb160330f9cef2d63aab85817f17cace063ef2"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/07-rapport-controle-qualite.md",
+    "bytes": 3366,
+    "sha256": "e8288d9de794f20a07f5736c3e599b32832a3c5837e1ff244fa2a5afe879cf2b"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/08-journal-suivi.md",
+    "bytes": 1258,
+    "sha256": "84cab60078adfa8c769ed888fef1e9f14fed0f6e77718239ecc93152f3e561fa"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/documents/09-conducteur-seance-et-reponses.md",
+    "bytes": 3217,
+    "sha256": "52ecc24f4ed10151cdbc6759f8076d23cc152977be9f894fd6ea923abe3c863a"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/index.html",
+    "bytes": 668,
+    "sha256": "2f1f1998c7613e1e6b1a6c92b279c1bbc111cb0c1cebcf842a29835db28ac154"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/logo-ln-ia.webp",
+    "bytes": 7496,
+    "sha256": "fad1794fe83e035e0085ad40a1ec4ef9769a3188797e5da952f34aa36068a0c4"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P01.md",
+    "bytes": 2135,
+    "sha256": "dc6fa53eac3ce6b235cc744a1866c49cb7af8ae49d4bd565e0f7850e2ba36285"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P02.md",
+    "bytes": 3067,
+    "sha256": "53f286c073174b6f64f2c502ff96076f2dfbe0b7416e636c23b3b877b66e0d23"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P03.md",
+    "bytes": 3372,
+    "sha256": "84683fedcabf0008344bde9f0c7e9a7a0585fbbd5b4c44fc661e0890f15b6052"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P04.md",
+    "bytes": 3047,
+    "sha256": "c17b71999f4b52da3ff28e024a13b8ce2c28fb26bae032104db416b1b495f6e0"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P05.md",
+    "bytes": 2395,
+    "sha256": "9c52806c409176358a4426a78d833f37c556a64e8c2e4d6bcb08bec0c1508247"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P06.md",
+    "bytes": 1825,
+    "sha256": "44646e9735d42b03644f52341fafac76f1489d649fc1683a65635f2e57d20ca8"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P07.md",
+    "bytes": 2655,
+    "sha256": "1d334cb1ca302c4d92e32d08cbdcbf6bc1f756897094f0ba52b695eb48606499"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P08-manifest.webmanifest",
+    "bytes": 880,
+    "sha256": "cfb86780af68ab5811ed0834d9ac6ca3aab31ef08192adb9d10e15c0c804694c"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P08-recette-actuelle.json",
+    "bytes": 2614,
+    "sha256": "2f63cfebabf5629e661fa9204ce8957c147cdca503c9bffd8ddb4a8a61dec48d"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P08-service-worker.js",
+    "bytes": 1991,
+    "sha256": "11f1370d532bed6f46adceed950fe6a1f3e7cdd0fdfb9a065a4504fc76b3e78a"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P08.md",
+    "bytes": 4199,
+    "sha256": "39c1541ea7b045801cce0453ec794ede0d0c321e808dbe7f0208e138dcaa4716"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P09-correctif.diff",
+    "bytes": 1748,
+    "sha256": "9dc035eb704f5afc5990246d00353408667cd6d0b615b83a47daa6a937c743fe"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P09-recette-historique.md",
+    "bytes": 2403,
+    "sha256": "5476dcf6c1f9880b1640566558b432732b7a1ee654aad34ff87a81091ef9cab9"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P09.md",
+    "bytes": 2097,
+    "sha256": "f491fafacc9c7128d42cfe20604d254febfe95e6f53b290e61185e61de3cdcef"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P10-diff-synchronisation.diff",
+    "bytes": 3237,
+    "sha256": "012d055f84f9aefd21a9dff1bb064138eba92067068faa330136debf56a59ed3"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/P10.md",
+    "bytes": 2773,
+    "sha256": "3d3318d48cf2675356caa4eae827c50187bf576efe27ed0c3444f13adec05db3"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/avant-apres.json",
+    "bytes": 483,
+    "sha256": "73cf98e4d01009ba37a65bdd4cf83592c7c8e6f15816f782b5c7d60063147bac"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/correction-palette.diff",
+    "bytes": 6005,
+    "sha256": "3ebbb28c5f707c4d0103db41f827ccaf1fc02e2834c35425439593cd37a3f514"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/manifeste.json",
+    "bytes": 15154,
+    "sha256": "036fd71ba48628f8721ed360a4f4d9ab93962b495e39242aaaaad011324cb1a5"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/palette-apres.css",
+    "bytes": 598,
+    "sha256": "da466af067e29ea48fab7019bff73b76065661c5d22ce3feaca84e495c5a697c"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/preuves/palette-avant.css",
+    "bytes": 597,
+    "sha256": "f5e01a99dcddc0673bf3cbdd5bc9f7cee76f772553e824482c6530eaaa269a58"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/demonstration-reelle/synchronisation.json",
+    "bytes": 5124,
+    "sha256": "c05f6fba5cede1af0414aa60f69ee01aefd568820212648679b11903a4bf105f"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/guide-source/Guide-source-Module-07-LN-IA-Automne-2026.docx",
+    "bytes": 2802470,
+    "sha256": "6e5da5a77b61850868610c442df7c4b20a14bae3d4663f05cbaf428cc0868344"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/guide-source/Guide-source-Module-07-LN-IA-Automne-2026.pdf",
+    "bytes": 1911912,
+    "sha256": "4e1a3319765ce7a2093a348e6b9aa1398eceb621526d3b3a9f5759f87f7edb5b"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/fiche-01.webp",
+    "bytes": 103950,
+    "sha256": "f8cba90095416319c0291cdece3b1edb698d7742bbe3524390e9625c3bb407b5"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/fiche-02.webp",
+    "bytes": 114668,
+    "sha256": "40e146b5ec99cf2496f92857df58129c1c341273b12dd72fd8f6bf5c8ef60b36"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/fiche-03.webp",
+    "bytes": 134980,
+    "sha256": "f3177a03bdf96d5439e76b603954c5036771ad5d3ad8415a1d9304cb071f9978"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/fiche-04.webp",
+    "bytes": 165222,
+    "sha256": "a40f1be41aaa38c42713b70bd10e0d7de297fd2580276aabd0b18d3066f3cb9c"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/fiche-05.webp",
+    "bytes": 151996,
+    "sha256": "50eed2697abdb80834a5176d5dcd86ac382ea9bbe1d0cec83209242cb7133eb1"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/fiche-06.webp",
+    "bytes": 140738,
+    "sha256": "8c95e1a7e8bd88164f3eafd625841f5b9e1671a3f59ac9543102d9f16ecc2520"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/fiche-07.webp",
+    "bytes": 178490,
+    "sha256": "c4e79fd03d98d8f6341cc52da3a65a0e623a08e79c2060c818a9329826c8425a"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/logo-ln-ia.webp",
+    "bytes": 7496,
+    "sha256": "fad1794fe83e035e0085ad40a1ec4ef9769a3188797e5da952f34aa36068a0c4"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/module-07/guide.png",
+    "bytes": 1897766,
+    "sha256": "fc00f47ffc745cfda5c47cf2fb8eb00ec4ff05f8d7a2e1169318a9f262f1ce42"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/module-07/guide.webp",
+    "bytes": 125938,
+    "sha256": "533bc692df228a0947ae60d8d14feeaae7e70032dbd120806241793cd31fdc47"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/module-07/module.png",
+    "bytes": 1989681,
+    "sha256": "c56a14b3160fcd146d5d79607a5b332bf3e05084440592b7c0f519dd28ce7b46"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/module-07/module.webp",
+    "bytes": 124520,
+    "sha256": "9511519ea47a63bf9b264fe76bee99579135615e60149abb04b0a6c91c208e7e"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/module-07/portfolio.png",
+    "bytes": 1970748,
+    "sha256": "af0f732b26c5f9ac43c6b84a7220471f1adeeab0fdade4cc7beab9117dcffddc"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/module-07/portfolio.webp",
+    "bytes": 135370,
+    "sha256": "728ec93fdb25ce655a0dd5f4ca3779b332d5bc2cd0b7fe9221e9d0eb1b55d9ce"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/module-07/s25.png",
+    "bytes": 2059051,
+    "sha256": "26392a6cbf69c78f69e70b1c129b8ed2f7ef6309b44485b33b4afd8ed7c56c17"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/module-07/s25.webp",
+    "bytes": 152666,
+    "sha256": "0579d94a5fb2a9c145ffc485124b0b032543f4a8ee7f46bd01908b9dabafac71"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/module-07/s26.png",
+    "bytes": 2062837,
+    "sha256": "9ed63dc4ad6adf26191980f1e04abcebe3c1cf1155b6c41162b761282c9e25f4"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/module-07/s26.webp",
+    "bytes": 138752,
+    "sha256": "4c60213e51b38d8b928da9f09cfa4700704d709e00d1be4277547ee8b8ac4529"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/module-07/s27.png",
+    "bytes": 1986725,
+    "sha256": "dfcb4b22f88bf9f841d50fde326441c900c3b323d55a957a7942155f98f08584"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/module-07/s27.webp",
+    "bytes": 133826,
+    "sha256": "8b2d65ebd9adb480def56bd2b18fd3c94f0a872cd1db6b88dfa8752639245c54"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/module-07/s28.png",
+    "bytes": 1777928,
+    "sha256": "c5324292a3430716ba5060ef12ea309df64b92a72cc35316d4faa4caba07a756"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/module-07/s28.webp",
+    "bytes": 233130,
+    "sha256": "f1fe653cfdb1903538c1be459b6db29493a434c01f7ded60d1a9b211277f8aac"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/module-07/sources.json",
+    "bytes": 2650,
+    "sha256": "9b027784cf1ba2e41bfe184e0787b96e79124689c72f8c2956a6c6cbe5d9c8df"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/s25-affiche.webp",
+    "bytes": 253240,
+    "sha256": "85050ea3f37165dad9ad5f2b1930d66f8bd1be236d7329fdb91a8e8bea529eeb"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/images/s25-hero.webp",
+    "bytes": 126644,
+    "sha256": "3c953d98e59f070cd4cd3ada3c5a7e85a9eb80befbe74ce8671119a20eb5a7d9"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/index.html",
+    "bytes": 1523,
+    "sha256": "b65f3b95dd33db0b14b558e3fc6d6e8f39e86a6db8626cd05c1d89c7817a776a"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/lecture-module-07.html",
+    "bytes": 4314,
+    "sha256": "4c0dd28f4f95da85629bf1d8a4f89d2695ca8536c00ee21dc655df89e5efc903"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/00-LIRE-EN-PREMIER.md",
+    "bytes": 728,
+    "sha256": "f25217b9fa920062fa80a35ced997e4cdb387026c24edbda7b4dee185a72ba55"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S25/README.md",
+    "bytes": 1729,
+    "sha256": "9bdfb5cfed886666121d80cf46ca8a39df83a4fd59b86f52ee00f52432a7c009"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S25/checklist-controle.md",
+    "bytes": 1448,
+    "sha256": "32e0f645876cc301ce4dc75a46316402b99530cbf67b72f9de017db389ffd5ac"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S25/fiche-candidat.md",
+    "bytes": 2040,
+    "sha256": "efc0ef7fcfa4e83e9e476579fad845241c2c4cfde99f09baec0307db553ea26a"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S25/preuve-25.md",
+    "bytes": 1358,
+    "sha256": "4a4d338ecf594d21fc3334b41cdec487c0029bb7083ea3f4575eb31299adeca7"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S25/prompts-candidats.md",
+    "bytes": 4054,
+    "sha256": "e4ea938c7ec9cd1b5b87d112df4e9ae93f3ce1c49984fa2b4e6cc11900f81a00"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S25/support-formateur.md",
+    "bytes": 4441,
+    "sha256": "58380b2c9d05eb368aeaaadc39a2aea9bb9996f1f17e0c0f28f96a61a77a6859"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S26/README.md",
+    "bytes": 1182,
+    "sha256": "11f2b01c4bd7ebb37b1e14b9e54f83fb3707499145d58a5368383f185ae660de"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S26/checklist-controle.md",
+    "bytes": 1057,
+    "sha256": "b6cdb0f30e271381369d155d75ab048de90cd3d32c95efa0539e9a8a8cd1f5e6"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S26/fiche-candidat.md",
+    "bytes": 1408,
+    "sha256": "00341bd9e835dd51ac17ff83f60cac25e9baec5f176718fa2342c68b7df7480b"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S26/preuve-26.md",
+    "bytes": 963,
+    "sha256": "fdb901c2da814ab7e6b89e83532148b886217e0c29f6ecaeeefd258101f9349c"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S26/scenario-demonstration.md",
+    "bytes": 5527,
+    "sha256": "d772c91bf60a7c58208f95ab74528d97c43ab137cdbf4f54228f0d6106ef0d0d"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S26/support-formateur.md",
+    "bytes": 3798,
+    "sha256": "420ddfefb01a14bb7eeddf373eed2543756f7fa597d639c2d26bd6733b658754"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S27/README.md",
+    "bytes": 1184,
+    "sha256": "b46e37d53a34ee61293f9aca56e3d16628b72f26a997b72683c872f3e598870e"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S27/checklist-controle.md",
+    "bytes": 1132,
+    "sha256": "3db75b8e38b02d79f2219a3284a36e818ef5c904753940945c84b2b495a597d6"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S27/fiche-candidat.md",
+    "bytes": 1153,
+    "sha256": "8b63404f2357472c47fdc567bc5a28ac34544d559e65df79e027d88ae7d2f2c1"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S27/preuve-27.md",
+    "bytes": 840,
+    "sha256": "28e0cf48a34534c997331e127cd870a9cad8514aa5cd38e0d0f16098ca18e420"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S27/support-formateur.md",
+    "bytes": 3729,
+    "sha256": "fd2fa1d8e0ccaf93bb27456df64b63fd59b743f063a745541ab2b2c0f452fc94"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S28/README.md",
+    "bytes": 1580,
+    "sha256": "a5042196353763ce2afec3a4398788056aa5b6cde7fd1e2a757062d75e5176d8"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S28/checklist-logistique-securite.md",
+    "bytes": 3773,
+    "sha256": "d1fcbe9d50c8baccf58de3d11ca6b45b04afede464a80d33ec9f03e90044086b"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S28/dossier-jury.md",
+    "bytes": 1351,
+    "sha256": "dd9d917341fa57ce03cece7e3494e127c3cd4e156cf22966d98665b592b6d9c3"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S28/fiche-finaliste.md",
+    "bytes": 3526,
+    "sha256": "acc8710f03cdc456253c447c9eff9d4b099df47bc6a6ed963a77ee1a6c126e3d"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S28/preuve-28.md",
+    "bytes": 3440,
+    "sha256": "c14a9a9f73c3eee2213f46fb750cce04eb1f51ea1738b6ce0315533712ae5885"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/01-SEANCES/S28/support-formateur.md",
+    "bytes": 8838,
+    "sha256": "935f9b0bdf4329dfbe6546b42938b6a57fec25f7b103440003cc5d0b5f85397e"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/02-GUIDES/guide-construire-portfolio-professionnel-v1-a-valider.md",
+    "bytes": 1784,
+    "sha256": "11a135421d5250ebf3408341f1d5962f9acca6ba1a0fd25b29602ce17d0461ac"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/02-GUIDES/guide-jury-equite-deliberation-v1-a-valider.md",
+    "bytes": 1464,
+    "sha256": "d074b5ae0bc4ffbd65549ef02c26a170052bf2c82ea5f8a5a65d370dfbb1377d"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/02-GUIDES/guide-pitch-demonstration-soutenance-v1-a-valider.md",
+    "bytes": 1566,
+    "sha256": "72086d51333a63e4b24c7dea5a36799095d04b5e7811eacf0a2fd42c26a3ddb0"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/02-GUIDES/guide-securite-confidentialite-publication-v1-a-valider.md",
+    "bytes": 1411,
+    "sha256": "9d18a1d531d0cb904a2c7aaf9ade492797d4d729c716102243b2f0560d644318"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/02-GUIDES/guide-selection-preuves-et-progression-v1-a-valider.md",
+    "bytes": 1907,
+    "sha256": "35a6168806a320180ea3f5f2a159537ccf7ed461636df6da0e9a32f01c9997ca"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/03-MODELES/modele-fiche-evaluation-finale-v1-a-valider.md",
+    "bytes": 1048,
+    "sha256": "821bafbd3c41b80c4d94d9f9bf6f7dc2953ece5ea659c730b99f65f6aa556abf"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/03-MODELES/modele-matrice-competences-preuves-v1-a-valider.md",
+    "bytes": 3248,
+    "sha256": "7c89a9181eaa15ab2af62bfa932d6f7274e47563a5126e66b63ff6ac0be34e9e"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/03-MODELES/modele-pitch-progression-v1-a-valider.md",
+    "bytes": 1011,
+    "sha256": "7bfe3dbfeefbebedaed91c748055110e8eb306b132afff9fdae8bb4d60c1d10e"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/03-MODELES/modele-portfolio-professionnel-v1-a-valider.md",
+    "bytes": 1675,
+    "sha256": "aa140d8f1f863001c2e9a0830d11c675059e713736edc4b45d5a02344550ba9e"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/03-MODELES/modele-selection-preuves-portfolio-v1-a-valider.md",
+    "bytes": 3625,
+    "sha256": "bf23edff72b210988439701753306ffbc2960940a0a5370428b9f06a16faef2c"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/fiche-evaluation-finale-v1.md",
+    "bytes": 553,
+    "sha256": "a2aea7061d91d6e514d5297a126972d202cb0ce88d49f37daae5f2b57bafb41c"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/matrice-competences-preuves-v1.md",
+    "bytes": 697,
+    "sha256": "48494b4d52680470537a2ffdd36b757ad72e4ebf1ef58fd8bdd27e9d4b374421"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/pitch-progression-v1.md",
+    "bytes": 444,
+    "sha256": "bf8b999ea99d9cb818fc050615028c383046eeb2420255b8354cbb1bf5188337"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/portfolio-professionnel-v1.md",
+    "bytes": 1073,
+    "sha256": "b007b51f53b5832b916a07ed6580be2a6296f139e4f0525a2953e4f482866325"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/selection-preuves-portfolio-v1.md",
+    "bytes": 873,
+    "sha256": "d253715e171d56d8ce4f1e84ee280fb0cce5b7a4deffb69960059da2abcc638e"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/README.md",
+    "bytes": 1084,
+    "sha256": "e008866596c684eb436bd60cbe616afc73c2d7bce34b11ee5966a958114ea1d2"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/05-COMMUNICATION/message-WhatsApp-S26.md",
+    "bytes": 771,
+    "sha256": "1d236f979fe4720e8a78d4c43b89439f307e6da7f1cceb626e8b9ea860525631"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/05-COMMUNICATION/messages-annonce-et-suivi-module-07-v1-a-valider.md",
+    "bytes": 2374,
+    "sha256": "3f97a0aea74c6eb276fe4ec79b885de1b13a6bd6a244dd488a399f26aa08b9c2"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/05-COMMUNICATION/trame-ceremonie-finale-et-annonce-resultats-v1-a-valider.md",
+    "bytes": 1065,
+    "sha256": "c7c852b26a27ac576c35e31461a31ce3778fa883d1658a48bbc78c6be178ff2a"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/06-EVALUATION/fiche-jury-finaliste-v1-a-valider.md",
+    "bytes": 768,
+    "sha256": "d9585e47366c663618d2e43e81e302c5b8e0681d09d415af8969025ca8d51082"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/06-EVALUATION/grille-admissibilite-et-preselection-v1-a-valider.md",
+    "bytes": 736,
+    "sha256": "4b01ff3370cbe1edc4ae7a9c383503ceb85d840de5e107bc102595da1df34883"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/06-EVALUATION/grille-evaluation-module-07-sur-100-v1-a-valider.md",
+    "bytes": 1127,
+    "sha256": "28165f740afb3880bd0d5854710c87c4b13fec89e542a51f64c1a186f416e460"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/06-EVALUATION/proces-verbal-deliberation-v1-a-valider.md",
+    "bytes": 898,
+    "sha256": "8f9cb0485ed7de5c66e600cdb9c8fb251837b623a5e4f87ea04761e4348cf854"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/06-EVALUATION/synthese-scores-finalistes-v1-a-valider.md",
+    "bytes": 787,
+    "sha256": "39e8daa972eec6e3a1333307604d273d08bba087cc3d4fcb37a98370d27b8ded"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/09-DEMONSTRATION-PORTFOLIO/FEUILLE-DE-ROUTE-PORTFOLIO-MODULE-07-S25-S26-GITHUB-PAGES-LN-IA-V1.md",
+    "bytes": 3889,
+    "sha256": "3a8de727099d65031091a768a9a46e1961faf997aeb7dfb13ccb524881c939bc"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/09-DEMONSTRATION-PORTFOLIO/PROMPT-MAITRE-STANDARD-AGENT-WORK-MODULE-07-PORTFOLIO-S25-S26-GITHUB-PAGES-LN-IA-V1.md",
+    "bytes": 17388,
+    "sha256": "21447b840d51b38dcc67498b8aee50b8770ccef2c7519dfba2a7c6b4fcc4193f"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/MANIFESTE-PACK.json",
+    "bytes": 2162,
+    "sha256": "a71ff3525e168488ce7a3c99a745022253ae210f39c564fbd83aefa0e9ba11f8"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/README.md",
+    "bytes": 3788,
+    "sha256": "7d9652ef2f9ddc1a3d7bb58f7e93260d5bc3cb70419f74e87f20c0ad70c93b6f"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/decisions-humaines-a-confirmer.md",
+    "bytes": 2268,
+    "sha256": "457f2a5d69d56e7c46cc17929c8d7fb231dbbd13e6fb2a196001c4494c7dc663"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/plan-documents-et-prompts-module-07-v1-a-valider.md",
+    "bytes": 2391,
+    "sha256": "bad8869bdd3f3b01e2c1974beed9d9ca56a642181c967d23b3dc87551c20360a"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/programme-cadre.md",
+    "bytes": 9752,
+    "sha256": "f0f38427446ecd3b64ea9c7eea9733c69b2ff97187fa8d6f69e6efcd951a23b4"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/module-07/prompt-maitre-module-07-v1-a-valider.md",
+    "bytes": 5587,
+    "sha256": "edf73414536fefad618c07d2b650932373d4c37fdfb86596f88f9d4ee23d5369"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/pilotage-demonstration/AGENTS.md",
+    "bytes": 2782,
+    "sha256": "baa9f743e301e07678550631a4ca4d3fac2065819c9a796475cad766249c5c95"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/pilotage-demonstration/INSTRUCTIONS-PRODUCTION-S25.md",
+    "bytes": 3389,
+    "sha256": "a9099e41398f377df995222c79cb4477b6ef7c5f070b8e0f840a87a4a3513432"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/secours/production-s25/pilotage-demonstration/PROMPT-MAITRE-PRODUCTION-S25.md",
+    "bytes": 2602,
+    "sha256": "a825add58e638c55ca09317e52611ce98f4b7d962597d38b2780cc9527815808"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/cas-formateur/style.css",
+    "bytes": 2850,
+    "sha256": "746377a1c4905ce9695671241648d54d57702bac3367513b5cb274ecf95a70de"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/guides/assets/logo-ln-ia.png",
+    "bytes": 856856,
+    "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/guides/guide-s27-automne-2026-12-28.html",
+    "bytes": 24740,
+    "sha256": "e1f885b3c7eddbeba1b69d4da6b29fb945253e30c69203fcf739e343da4d61c1"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/guides/guide-s27-automne-2026-12-28.md",
+    "bytes": 17735,
+    "sha256": "ddce461106c7b718a2c17a621a550f72c0229ca25ab749395f53f8665763045b"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/guides/guide-s27-automne-2026-12-28.pdf",
+    "bytes": 1170041,
+    "sha256": "f580ed418f850e009f2c51a71eab2acfe8f1b134e45455cb9198718f8ffc2ba7"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/guides/guide.css",
+    "bytes": 2723,
+    "sha256": "1156b3faeccbc57dde48fb6f9374c5e2e61f26dbd6a4bc5d4381427954058b37"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/modeles/07-portfolio/pitch-progression-v1.md",
+    "bytes": 938,
+    "sha256": "2443b7849bd05fa5c18308ad606f664bda84837a93022808bba6124b69321c6b"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/modeles/grille-preselection-seance-27.md",
+    "bytes": 1107,
+    "sha256": "794ce35778b8363c12f3ff5b402afd73063da1e68dea97654f3cae23e23d3246"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/modeles/preuve-27-pitch-progression.md",
+    "bytes": 938,
+    "sha256": "7e5d8f6ce4fead8680de568f3fa58717d3878add9d63647160da7cecaf5b2531"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/pilotage/DEMARRER-S27.md",
+    "bytes": 475,
+    "sha256": "978392eedd3bfd27243125585595063fb38761c240f872544b367d46b1577a85"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/pilotage/INSTRUCTIONS-PHASE6-S27.md",
+    "bytes": 1648,
+    "sha256": "7ce96edc54d803d55e6963c437090e62c5b7bcbb2bc09dce0d534ad737014ce4"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/pilotage/INSTRUCTIONS-PHASE8-S27.md",
+    "bytes": 641,
+    "sha256": "393cfc7e5fdffbc8b5c3d31ef648e3c6aff23bc1e36aae8174b468c7ea11889f"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/pilotage/PROMPT-MAITRE-PHASE6-S27.md",
+    "bytes": 1679,
+    "sha256": "eca212cedf1f2f9580ba29c361ee85acae28486bfc275d01dd92e647378932d2"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/pilotage/PROMPT-MAITRE-PHASE8-S27.md",
+    "bytes": 565,
+    "sha256": "e37f5df02e51ef74f8adfe28cd437affd4b7a8b640a880acb3ac6e63e5993588"
+  },
+  {
+    "path": "edition-automne-s27/phase8/public/provenance-phase6.json",
+    "bytes": 57686,
+    "sha256": "0f56f5e86e060036d0b6b3df0ea17c73de6611b5ec407b5f04241cbc08ca39a8"
+  },
+  {
+    "path": "edition-automne-s27/phase8/src/content.json",
+    "bytes": 5774,
+    "sha256": "0171f5f92cddb210dfff9aa2bf0a8453c13848436731303d61a0eab18648fcd8"
+  },
+  {
+    "path": "edition-automne-s27/phase8/src/editorial.js",
+    "bytes": 18280,
+    "sha256": "2836973c8667ad0e68494cf87e36099f03522acb842638ecc5cb82566a6f9e90"
+  },
+  {
+    "path": "edition-automne-s27/phase8/src/main.js",
+    "bytes": 5375,
+    "sha256": "dc57bd5ef97013f8a1a34e5731d5cddf5116f88fdb3713370d1cc5d804244814"
+  },
+  {
+    "path": "edition-automne-s27/phase8/src/presentation.js",
+    "bytes": 4371,
+    "sha256": "6bead5c423dca709364d171561f69e6af0f363a535df0df508a06ef8c4b06462"
+  },
+  {
+    "path": "edition-automne-s27/phase8/src/styles.css",
+    "bytes": 11495,
+    "sha256": "af831bbbcbd06e413d9ef0697efac878cc32e3a3919c760506e2c0bdf8f0bc66"
+  },
+  {
+    "path": "edition-automne-s27/phase8/src/timer.js",
+    "bytes": 5427,
+    "sha256": "77acd72ba6fc26a155e6d3bd49b37d49e75fd0e134dfe1d079a557227ae9772f"
+  },
+  {
+    "path": "edition-automne-s27/phase8/vite.config.js",
+    "bytes": 337,
+    "sha256": "e5156766384537838ecf8e1f1c1cedaab6fd9cd441f5f7a7011b1fb6d8b45fcb"
+  },
+  {
+    "path": "edition-automne-s27/public/.nojekyll",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "edition-automne-s27/public/assets/images/logo-ln-ia.png",
+    "bytes": 856856,
+    "sha256": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963"
+  },
+  {
+    "path": "edition-automne-s27/public/assets/licences/OFL-Barlow-Condensed-Bz6qbqoO.txt",
+    "bytes": 4377,
+    "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+  },
+  {
+    "path": "edition-automne-s27/public/assets/licences/OFL-Inter-RF0OG9Le.txt",
+    "bytes": 4377,
+    "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+  },
+  {
+    "path": "edition-automne-s27/public/pilotage/INSTRUCTIONS-PRODUCTION-S27.md",
+    "bytes": 2129,
+    "sha256": "b7f3a7fc63055c90844db78c961eb9d4becf7c077aa10315084759ab1fe691f5"
+  },
+  {
+    "path": "edition-automne-s27/public/pilotage/PROMPT-MAITRE-PRODUCTION-S27.md",
+    "bytes": 2361,
+    "sha256": "ffee2d157f3e3f57234b8d7db7554c8d5bd103a9c2e4d275ba98cf1f91665470"
+  },
+  {
+    "path": "edition-automne-s27/src/assets/fonts/barlow-condensed-bold.woff2",
+    "bytes": 24524,
+    "sha256": "5257f136ca41a38589428fa0aae76d573160643f19e4a0392a7b8c188be3e502"
+  },
+  {
+    "path": "edition-automne-s27/src/assets/fonts/inter-bold.woff2",
+    "bytes": 31844,
+    "sha256": "d5f34ad3f32b6a0b8a8e48c7de9de5404d568f37458e3bde0f3731f4b4556e08"
+  },
+  {
+    "path": "edition-automne-s27/src/assets/fonts/inter-regular.woff2",
+    "bytes": 30824,
+    "sha256": "daad0b3c70b427402f0dfce82a997ec659e70b3e90b3c048624458547efd38de"
+  },
+  {
+    "path": "edition-automne-s27/src/data/edition.js",
+    "bytes": 508,
+    "sha256": "ecb475c2d08bb0445c365010affca184712121a13cf1bb6563bdd7c8bcd31842"
+  },
+  {
+    "path": "edition-automne-s27/src/data/rubriques.js",
+    "bytes": 2572,
+    "sha256": "d1138069738c12ed2ced3fab78f9098ac2549e4d61c6b12bf5fbd9eb28eecd91"
+  },
+  {
+    "path": "edition-automne-s27/src/main.js",
+    "bytes": 5478,
+    "sha256": "4b9a8dd2cebb78ce68cc4ee24b54d9242bdb088cad5cb81cbb378809aeebb772"
+  },
+  {
+    "path": "edition-automne-s27/src/modules/navigation.js",
+    "bytes": 794,
+    "sha256": "ef122a0eb85c6dccc861e8c85f83ce7da571c20c94d96e0ce8908c3f5b75b716"
+  },
+  {
+    "path": "edition-automne-s27/src/styles/base.css",
+    "bytes": 959,
+    "sha256": "41c8ef008c426dcec707e73a0ef39d0621d867a66384d4b8741de86fac2b7d56"
+  },
+  {
+    "path": "edition-automne-s27/src/styles/components.css",
+    "bytes": 4410,
+    "sha256": "5d5a3851473f49756d052460a6df3d5075de5346291af5c809ba635a80b98e48"
+  },
+  {
+    "path": "edition-automne-s27/src/styles/print.css",
+    "bytes": 804,
+    "sha256": "72652a9bbdb04c6e0743d9551566225b919740d17ace139c3f85b629b03179ca"
+  },
+  {
+    "path": "edition-automne-s27/src/styles/responsive.css",
+    "bytes": 1331,
+    "sha256": "efcd089243637a1490c0786754409d93107f89e821c6dbb75dc232734c611c9b"
+  },
+  {
+    "path": "edition-automne-s27/src/styles/tokens.css",
+    "bytes": 703,
+    "sha256": "cd4893a51ae53dda6965ce25c50e9cb9c035e569f1fe4e4d5d16a9e1f03cb686"
+  },
+  {
+    "path": "edition-automne-s27/vite.config.js",
+    "bytes": 380,
+    "sha256": "8ee57b1c375950f349fbd1567b33255191e1407e1923c61d7fbdaaefa854add1"
+  },
+  {
+    "path": "livrables-s27/phase6-automne/07-portfolio/pitch-progression-v1.md",
+    "bytes": 938,
+    "sha256": "2443b7849bd05fa5c18308ad606f664bda84837a93022808bba6124b69321c6b"
+  },
+  {
+    "path": "livrables-s27/phase6-automne/grille-preselection-seance-27.md",
+    "bytes": 1107,
+    "sha256": "794ce35778b8363c12f3ff5b402afd73063da1e68dea97654f3cae23e23d3246"
+  },
+  {
+    "path": "livrables-s27/phase6-automne/preuve-27-pitch-progression.md",
+    "bytes": 938,
+    "sha256": "7e5d8f6ce4fead8680de568f3fa58717d3878add9d63647160da7cecaf5b2531"
+  },
+  {
+    "path": "livrables-s27/phase8-automne/07-portfolio/pitch-progression-v1.md",
+    "bytes": 938,
+    "sha256": "2443b7849bd05fa5c18308ad606f664bda84837a93022808bba6124b69321c6b"
+  },
+  {
+    "path": "livrables-s27/phase8-automne/grille-preselection-seance-27.md",
+    "bytes": 1107,
+    "sha256": "794ce35778b8363c12f3ff5b402afd73063da1e68dea97654f3cae23e23d3246"
+  },
+  {
+    "path": "livrables-s27/phase8-automne/journal-repetitions-a-completer.md",
+    "bytes": 562,
+    "sha256": "a1785152e39560051f3c3a55a1131ee4923ea4e3df1741d9dd10a43c273a5f8d"
+  },
+  {
+    "path": "livrables-s27/phase8-automne/preuve-27-pitch-progression.md",
+    "bytes": 938,
+    "sha256": "7e5d8f6ce4fead8680de568f3fa58717d3878add9d63647160da7cecaf5b2531"
+  },
+  {
+    "path": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+    "bytes": 27491,
+    "sha256": "40e3872bf84b3efda5789b11fa848fb553360fad096c5100ac81ae0d4ac48067"
+  },
+  {
+    "path": "output/pdf/guide-s27-automne-2026-12-28.pdf",
+    "bytes": 1170041,
+    "sha256": "f580ed418f850e009f2c51a71eab2acfe8f1b134e45455cb9198718f8ffc2ba7"
+  },
+  {
+    "path": "ouvrir-s27-phase6.cmd",
+    "bytes": 235,
+    "sha256": "8cf8bf6b08aae83af859e685d9205fecfca8467282e0f7eba7868acdd478d94a"
+  },
+  {
+    "path": "package-lock.json",
+    "bytes": 34850,
+    "sha256": "346d00fbee6922d9eba48a749bddd372ab72ee6a3b7114e226a9e8043c0c1cd5"
+  },
+  {
+    "path": "package.json",
+    "bytes": 291,
+    "sha256": "5f3165f12eea68ab0b9728adf8e33f2e5cbfc45a511ec5802ac9eb384ef3adac"
+  },
+  {
+    "path": "publication-s27/README.md",
+    "bytes": 1821,
+    "sha256": "f8ca11301e7107714d3c7ad13de1ebd0cbaca699eccaaa0a392591e7c7cf06ae"
+  },
+  {
+    "path": "publication-s27/pages-atelier.json",
+    "bytes": 30,
+    "sha256": "8cfa47555c8dacd91f2b99d5f2d0dfebd6efcce686a34e61f3472faa4369d7ca"
+  },
+  {
+    "path": "publication-s27/pages-demonstration.json",
+    "bytes": 114,
+    "sha256": "90a9559bec61dd3359d86a58a5516cb51a6c6ca62752a521cad8167064c83934"
+  },
+  {
+    "path": "scripts/controler-guide-distribution-phase8-s27.py",
+    "bytes": 2473,
+    "sha256": "18996b2f9f81db64ec867551e5ef76eab874f770e5dec2d540886ce1d179e295"
+  },
+  {
+    "path": "scripts/controler-html-guide-phase7-s27.mjs",
+    "bytes": 4813,
+    "sha256": "3523ae6c9a3fe1a4ce6d6087fa2041993f5436b959d1e59ee4d642505d934ccb"
+  },
+  {
+    "path": "scripts/controler-pdf-guide-phase7-s27.py",
+    "bytes": 3620,
+    "sha256": "c38eb712d4668159b8ea7dbf4a48ba38ac7d69a947f5d361f7c5b2bd186e5076"
+  },
+  {
+    "path": "scripts/controler-phase5-s27-2026-12-28.mjs",
+    "bytes": 8065,
+    "sha256": "fe946291710380a84a3ae48bd97cfdb6d0f18346659b1eeef858da3e83a1771a"
+  },
+  {
+    "path": "scripts/controler-phase5-s27-apres-expurgation-2026-12-28.mjs",
+    "bytes": 8083,
+    "sha256": "7c641f32b153bdea230b3109d286b3085d8f18cac8d723b6711985602c9bb17b"
+  },
+  {
+    "path": "scripts/controler-phase6-s27-2026-12-28.mjs",
+    "bytes": 11641,
+    "sha256": "8193b507ec75246896fc46c71157798c995cc8c8e401c49da94443063e6a81ee"
+  },
+  {
+    "path": "scripts/controler-phase6-s27-v2-2026-12-28.mjs",
+    "bytes": 11982,
+    "sha256": "ec9c78b26efa06947d18dfca867352f6bc6cdb572a0987a6763ecf1194ef920f"
+  },
+  {
+    "path": "scripts/controler-phase6-s27-v3-2026-12-28.mjs",
+    "bytes": 12347,
+    "sha256": "6e6f686cbc7f288d475727ee3ceb6f5c9d989e19eacc219065ec6b91bb25845b"
+  },
+  {
+    "path": "scripts/controler-phase8-s27-2026-12-28.mjs",
+    "bytes": 12344,
+    "sha256": "a2d9e52813236c55424188819277990ce43c7279ea13a3bf10ed7d0d89e8c645"
+  },
+  {
+    "path": "scripts/controler-prefixe-phase6-s27.mjs",
+    "bytes": 4826,
+    "sha256": "1210ed8da58776ad0bb89b47594f3035a3d5a3673fe288226c86903b2dba5990"
+  },
+  {
+    "path": "scripts/controler-public-demo-s27-2026-12-28.py",
+    "bytes": 4170,
+    "sha256": "aaad6564282224d52d60bbb718a98fae22dc2466a482303f7e14aaa7d0a1726e"
+  },
+  {
+    "path": "scripts/controler-visuel-public-demo-s27.mjs",
+    "bytes": 5732,
+    "sha256": "5314a9f51974dde9a83a6df2ab7158e237f2832e42ac186838c91db6471c8a88"
+  },
+  {
+    "path": "scripts/finaliser-liens-phase8-s27.py",
+    "bytes": 773,
+    "sha256": "c54e7cb66a798cd911d1c4e4ef66f1ce6da91764ad3bcc153aad7b81f3dde009"
+  },
+  {
+    "path": "scripts/generer-guide-phase7-s27.py",
+    "bytes": 15155,
+    "sha256": "f3d645fd3958b46684232350ea7c1a06162c8bf3ea6e61a0635968362b9ddd0b"
+  },
+  {
+    "path": "scripts/initialiser-controle-phase7-s27.py",
+    "bytes": 1376,
+    "sha256": "ad6bb5b3e54ccd4db90d4ca0bd9dfd7a515e05dbbbd494ce783b126499dc93ef"
+  },
+  {
+    "path": "scripts/initialiser-phase8-versionnement-s27.py",
+    "bytes": 2252,
+    "sha256": "0c57ea5589cc4f5ac1bf3161e611554219a300934f7248e4953c7def98900d8a"
+  },
+  {
+    "path": "scripts/preparer-phase5-separation-s27-2026-12-28.py",
+    "bytes": 7553,
+    "sha256": "e23a75970ffbe091d45360547a268d04d5ff9db70ae6765f7b55c9bb554a349f"
+  },
+  {
+    "path": "scripts/preparer-phase8-s27-2026-12-28.py",
+    "bytes": 2685,
+    "sha256": "864ea380a3fbc810b428c8f7c25b7575401384e566c2e8ee70b80c90a80a8093"
+  },
+  {
+    "path": "scripts/preparer-versionnement-final-s27.py",
+    "bytes": 8850,
+    "sha256": "36a001ff745479cd4674dfb1666e8097afbab7282d7e0bef6c2b2c1c6cd8b8a8"
+  },
+  {
+    "path": "scripts/test-chronometre-phase6-s27.mjs",
+    "bytes": 1288,
+    "sha256": "6fa6e1ce6759e3cca0bf7465ca528798719203fb239497f0124f0f5fe850f0ac"
+  },
+  {
+    "path": "scripts/verifier-preservation-phase7-s27.py",
+    "bytes": 2391,
+    "sha256": "99333b7117ef0c168217d1659d4da3accd55ae9e59e9e378b52a9013d2e97b8a"
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-28",
+  "originaux": 656,
+  "originaux_modifies_ou_absents": [],
+  "copies": 179,
+  "copies_invalides": [],
+  "six_blocs_exacts": true,
+  "quatre_reponses": true,
+  "confidentialite": {
+    "alertes_motifs": [],
+    "chemins_absolus": [],
+    "fichiers_exclus": []
+  },
+  "contrastes_principaux": [
+    {
+      "texte": "#14243c",
+      "fond": "#f7f5ef",
+      "ratio": 14.3,
+      "seuil_4_5": true
+    },
+    {
+      "texte": "#14243c",
+      "fond": "#ffffff",
+      "ratio": 15.59,
+      "seuil_4_5": true
+    },
+    {
+      "texte": "#4e5e73",
+      "fond": "#ffffff",
+      "ratio": 6.62,
+      "seuil_4_5": true
+    },
+    {
+      "texte": "#244a82",
+      "fond": "#ffffff",
+      "ratio": 8.84,
+      "seuil_4_5": true
+    },
+    {
+      "texte": "#77501b",
+      "fond": "#ffffff",
+      "ratio": 7.12,
+      "seuil_4_5": true
+    },
+    {
+      "texte": "#ffffff",
+      "fond": "#0b1933",
+      "ratio": 17.48,
+      "seuil_4_5": true
+    },
+    {
+      "texte": "#efc879",
+      "fond": "#0b1933",
+      "ratio": 11.0,
+      "seuil_4_5": true
+    },
+    {
+      "texte": "#43d9e8",
+      "fond": "#0b1933",
+      "ratio": 10.26,
+      "seuil_4_5": true
+    },
+    {
+      "texte": "#0b1933",
+      "fond": "#efc879",
+      "ratio": 11.0,
+      "seuil_4_5": true
+    },
+    {
+      "texte": "#d0dbec",
+      "fond": "#0b1933",
+      "ratio": 12.51,
+      "seuil_4_5": true
+    }
+  ],
+  "demo_commit": "1138bac3620b38324948091961f40ea2ed45d512",
+  "demo_propre": true,
+  "pass": true
+}

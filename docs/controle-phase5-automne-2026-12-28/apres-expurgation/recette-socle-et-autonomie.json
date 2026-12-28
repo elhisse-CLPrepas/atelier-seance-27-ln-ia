@@ -1,0 +1,552 @@
+{
+  "date": "2026-12-28",
+  "portee": "Socle de phase5 et extraction du secours existant ; pas une recette du contenu complet phase6",
+  "pass": true,
+  "results": [
+    {
+      "name": "atelier-1440",
+      "viewport": [
+        1440,
+        900
+      ],
+      "state": {
+        "title": "S27 · Du portfolio à l’oral · LN-IA",
+        "h1": 1,
+        "overflow": false,
+        "width": 1440,
+        "headings": [
+          "H1",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2"
+        ],
+        "rubrics": [
+          {
+            "id": "accueil",
+            "label": "Accueil"
+          },
+          {
+            "id": "livrables",
+            "label": "Livrables"
+          },
+          {
+            "id": "prerequis",
+            "label": "Prérequis"
+          },
+          {
+            "id": "methode",
+            "label": "Méthode"
+          },
+          {
+            "id": "demonstration",
+            "label": "Démonstration"
+          },
+          {
+            "id": "atelier",
+            "label": "Atelier pratique"
+          },
+          {
+            "id": "prompt-maitre",
+            "label": "Prompt maître"
+          },
+          {
+            "id": "controle",
+            "label": "Contrôle qualité"
+          },
+          {
+            "id": "exemple",
+            "label": "Exemple"
+          },
+          {
+            "id": "preparation-s28",
+            "label": "Préparation de S28"
+          },
+          {
+            "id": "ressources",
+            "label": "Ressources"
+          }
+        ],
+        "logo": true,
+        "bodyBackground": "rgb(247, 245, 239)",
+        "rubricsCorrect": true,
+        "keyboard": {
+          "href": "#livrables",
+          "focusVisible": true,
+          "outline": "solid"
+        },
+        "activeAfterNavigation": "#prerequis"
+      },
+      "offline": false,
+      "externalOrigins": [],
+      "javascriptErrors": [],
+      "httpErrors": []
+    },
+    {
+      "name": "atelier-1024",
+      "viewport": [
+        1024,
+        768
+      ],
+      "state": {
+        "title": "S27 · Du portfolio à l’oral · LN-IA",
+        "h1": 1,
+        "overflow": false,
+        "width": 1024,
+        "headings": [
+          "H1",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2"
+        ],
+        "rubrics": [
+          {
+            "id": "accueil",
+            "label": "Accueil"
+          },
+          {
+            "id": "livrables",
+            "label": "Livrables"
+          },
+          {
+            "id": "prerequis",
+            "label": "Prérequis"
+          },
+          {
+            "id": "methode",
+            "label": "Méthode"
+          },
+          {
+            "id": "demonstration",
+            "label": "Démonstration"
+          },
+          {
+            "id": "atelier",
+            "label": "Atelier pratique"
+          },
+          {
+            "id": "prompt-maitre",
+            "label": "Prompt maître"
+          },
+          {
+            "id": "controle",
+            "label": "Contrôle qualité"
+          },
+          {
+            "id": "exemple",
+            "label": "Exemple"
+          },
+          {
+            "id": "preparation-s28",
+            "label": "Préparation de S28"
+          },
+          {
+            "id": "ressources",
+            "label": "Ressources"
+          }
+        ],
+        "logo": true,
+        "bodyBackground": "rgb(247, 245, 239)",
+        "rubricsCorrect": true,
+        "keyboard": {
+          "href": "#livrables",
+          "focusVisible": true,
+          "outline": "solid"
+        },
+        "activeAfterNavigation": "#methode"
+      },
+      "offline": false,
+      "externalOrigins": [],
+      "javascriptErrors": [],
+      "httpErrors": []
+    },
+    {
+      "name": "atelier-768",
+      "viewport": [
+        768,
+        1024
+      ],
+      "state": {
+        "title": "S27 · Du portfolio à l’oral · LN-IA",
+        "h1": 1,
+        "overflow": false,
+        "width": 768,
+        "headings": [
+          "H1",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2"
+        ],
+        "rubrics": [
+          {
+            "id": "accueil",
+            "label": "Accueil"
+          },
+          {
+            "id": "livrables",
+            "label": "Livrables"
+          },
+          {
+            "id": "prerequis",
+            "label": "Prérequis"
+          },
+          {
+            "id": "methode",
+            "label": "Méthode"
+          },
+          {
+            "id": "demonstration",
+            "label": "Démonstration"
+          },
+          {
+            "id": "atelier",
+            "label": "Atelier pratique"
+          },
+          {
+            "id": "prompt-maitre",
+            "label": "Prompt maître"
+          },
+          {
+            "id": "controle",
+            "label": "Contrôle qualité"
+          },
+          {
+            "id": "exemple",
+            "label": "Exemple"
+          },
+          {
+            "id": "preparation-s28",
+            "label": "Préparation de S28"
+          },
+          {
+            "id": "ressources",
+            "label": "Ressources"
+          }
+        ],
+        "logo": true,
+        "bodyBackground": "rgb(247, 245, 239)",
+        "rubricsCorrect": true,
+        "keyboard": {
+          "href": "#livrables",
+          "focusVisible": true,
+          "outline": "solid"
+        },
+        "activeAfterNavigation": "#methode"
+      },
+      "offline": false,
+      "externalOrigins": [],
+      "javascriptErrors": [],
+      "httpErrors": []
+    },
+    {
+      "name": "atelier-360",
+      "viewport": [
+        360,
+        800
+      ],
+      "state": {
+        "title": "S27 · Du portfolio à l’oral · LN-IA",
+        "h1": 1,
+        "overflow": false,
+        "width": 360,
+        "headings": [
+          "H1",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2"
+        ],
+        "rubrics": [
+          {
+            "id": "accueil",
+            "label": "Accueil"
+          },
+          {
+            "id": "livrables",
+            "label": "Livrables"
+          },
+          {
+            "id": "prerequis",
+            "label": "Prérequis"
+          },
+          {
+            "id": "methode",
+            "label": "Méthode"
+          },
+          {
+            "id": "demonstration",
+            "label": "Démonstration"
+          },
+          {
+            "id": "atelier",
+            "label": "Atelier pratique"
+          },
+          {
+            "id": "prompt-maitre",
+            "label": "Prompt maître"
+          },
+          {
+            "id": "controle",
+            "label": "Contrôle qualité"
+          },
+          {
+            "id": "exemple",
+            "label": "Exemple"
+          },
+          {
+            "id": "preparation-s28",
+            "label": "Préparation de S28"
+          },
+          {
+            "id": "ressources",
+            "label": "Ressources"
+          }
+        ],
+        "logo": true,
+        "bodyBackground": "rgb(247, 245, 239)",
+        "rubricsCorrect": true,
+        "keyboard": {
+          "href": "#livrables",
+          "focusVisible": true,
+          "outline": "solid"
+        },
+        "activeAfterNavigation": "#methode"
+      },
+      "offline": false,
+      "externalOrigins": [],
+      "javascriptErrors": [],
+      "httpErrors": []
+    },
+    {
+      "name": "atelier-projection-16-9",
+      "viewport": [
+        1600,
+        900
+      ],
+      "state": {
+        "title": "S27 · Du portfolio à l’oral · LN-IA",
+        "h1": 1,
+        "overflow": false,
+        "width": 1600,
+        "headings": [
+          "H1",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2"
+        ],
+        "rubrics": [
+          {
+            "id": "accueil",
+            "label": "Accueil"
+          },
+          {
+            "id": "livrables",
+            "label": "Livrables"
+          },
+          {
+            "id": "prerequis",
+            "label": "Prérequis"
+          },
+          {
+            "id": "methode",
+            "label": "Méthode"
+          },
+          {
+            "id": "demonstration",
+            "label": "Démonstration"
+          },
+          {
+            "id": "atelier",
+            "label": "Atelier pratique"
+          },
+          {
+            "id": "prompt-maitre",
+            "label": "Prompt maître"
+          },
+          {
+            "id": "controle",
+            "label": "Contrôle qualité"
+          },
+          {
+            "id": "exemple",
+            "label": "Exemple"
+          },
+          {
+            "id": "preparation-s28",
+            "label": "Préparation de S28"
+          },
+          {
+            "id": "ressources",
+            "label": "Ressources"
+          }
+        ],
+        "logo": true,
+        "bodyBackground": "rgb(247, 245, 239)",
+        "rubricsCorrect": true,
+        "keyboard": {
+          "href": "#livrables",
+          "focusVisible": true,
+          "outline": "solid"
+        },
+        "activeAfterNavigation": "#methode"
+      },
+      "offline": false,
+      "externalOrigins": [],
+      "javascriptErrors": [],
+      "httpErrors": []
+    },
+    {
+      "name": "demonstration-1440",
+      "viewport": [
+        1440,
+        900
+      ],
+      "state": {
+        "title": "Démonstration réelle P07 · Pitch S27 · LN-IA",
+        "h1": 1,
+        "overflow": false,
+        "width": 1440,
+        "headings": [
+          "H1",
+          "H2",
+          "H2",
+          "H2",
+          "H2"
+        ],
+        "rubrics": [],
+        "logo": true,
+        "bodyBackground": "rgb(247, 245, 239)"
+      },
+      "offline": false,
+      "externalOrigins": [],
+      "javascriptErrors": [],
+      "httpErrors": []
+    },
+    {
+      "name": "demonstration-360",
+      "viewport": [
+        360,
+        800
+      ],
+      "state": {
+        "title": "Démonstration réelle P07 · Pitch S27 · LN-IA",
+        "h1": 1,
+        "overflow": false,
+        "width": 360,
+        "headings": [
+          "H1",
+          "H2",
+          "H2",
+          "H2",
+          "H2"
+        ],
+        "rubrics": [],
+        "logo": true,
+        "bodyBackground": "rgb(247, 245, 239)"
+      },
+      "offline": false,
+      "externalOrigins": [],
+      "javascriptErrors": [],
+      "httpErrors": []
+    },
+    {
+      "name": "s25-autonome",
+      "viewport": [
+        1440,
+        900
+      ],
+      "state": {
+        "title": "Atelier S25 · Sélectionner les preuves de sa progression | LN-IA",
+        "h1": 1,
+        "overflow": false,
+        "width": 1440,
+        "headings": [
+          "H1",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2",
+          "H2"
+        ],
+        "rubrics": [],
+        "logo": false,
+        "bodyBackground": "rgb(247, 245, 239)"
+      },
+      "offline": false,
+      "externalOrigins": [],
+      "javascriptErrors": [],
+      "httpErrors": []
+    },
+    {
+      "name": "secours-autonome-hors-ligne",
+      "viewport": [
+        1440,
+        900
+      ],
+      "state": {
+        "title": "Secours P07 · S27 Automne",
+        "h1": 1,
+        "overflow": false,
+        "width": 1440,
+        "headings": [
+          "H1",
+          "H2",
+          "H2",
+          "H2",
+          "H2"
+        ],
+        "rubrics": [],
+        "logo": true,
+        "bodyBackground": "rgb(247, 245, 239)"
+      },
+      "offline": true,
+      "externalOrigins": [],
+      "javascriptErrors": [],
+      "httpErrors": []
+    }
+  ],
+  "reducedMotion": {
+    "requested": true,
+    "scrollBehavior": "auto"
+  }
+}

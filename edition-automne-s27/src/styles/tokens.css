@@ -1,0 +1,4 @@
+@font-face{font-family:AtelierInter;src:url('../assets/fonts/inter-regular.woff2') format('woff2');font-display:swap;font-weight:400}
+@font-face{font-family:AtelierInter;src:url('../assets/fonts/inter-bold.woff2') format('woff2');font-display:swap;font-weight:700}
+@font-face{font-family:AtelierBarlow;src:url('../assets/fonts/barlow-condensed-bold.woff2') format('woff2');font-display:swap;font-weight:700}
+:root{color-scheme:light;--paper:#f7f5ef;--white:#fff;--navy:#14243c;--deep:#0b1933;--blue:#244a82;--cyan:#43d9e8;--gold:#efc879;--gold-ink:#77501b;--line:#d9dfe7;--muted:#4e5e73;--radius:14px;--body:AtelierInter,system-ui,sans-serif;--display:AtelierBarlow,'Arial Narrow',system-ui,sans-serif}

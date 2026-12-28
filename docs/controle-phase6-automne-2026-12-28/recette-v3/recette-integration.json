@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-28",
+  "pass": true,
+  "checks": [
+    {
+      "name": "contenu-1440",
+      "pass": true,
+      "h1": 1,
+      "rubrics": 11,
+      "blocks": 6,
+      "questions": 4,
+      "overflow": false,
+      "timer": true,
+      "logo": true
+    },
+    {
+      "name": "pitch-mobile-et-projection-1440",
+      "pass": true
+    },
+    {
+      "name": "contenu-1024",
+      "pass": true,
+      "h1": 1,
+      "rubrics": 11,
+      "blocks": 6,
+      "questions": 4,
+      "overflow": false,
+      "timer": true,
+      "logo": true
+    },
+    {
+      "name": "pitch-mobile-et-projection-1024",
+      "pass": true
+    },
+    {
+      "name": "contenu-768",
+      "pass": true,
+      "h1": 1,
+      "rubrics": 11,
+      "blocks": 6,
+      "questions": 4,
+      "overflow": false,
+      "timer": true,
+      "logo": true
+    },
+    {
+      "name": "pitch-mobile-et-projection-768",
+      "pass": true
+    },
+    {
+      "name": "contenu-360",
+      "pass": true,
+      "h1": 1,
+      "rubrics": 11,
+      "blocks": 6,
+      "questions": 4,
+      "overflow": false,
+      "timer": true,
+      "logo": true
+    },
+    {
+      "name": "pitch-mobile-et-projection-360",
+      "pass": true
+    },
+    {
+      "name": "contenu-1600",
+      "pass": true,
+      "h1": 1,
+      "rubrics": 11,
+      "blocks": 6,
+      "questions": 4,
+      "overflow": false,
+      "timer": true,
+      "logo": true
+    },
+    {
+      "name": "pitch-mobile-et-projection-1600",
+      "pass": true
+    },
+    {
+      "name": "navigation-clavier-focus",
+      "pass": true,
+      "href": "#livrables",
+      "visible": true,
+      "outline": "solid"
+    },
+    {
+      "name": "navigation-active",
+      "pass": true
+    },
+    {
+      "name": "presentation-conserve-contexte",
+      "pass": true
+    },
+    {
+      "name": "atelier-ecran-1",
+      "pass": true
+    },
+    {
+      "name": "atelier-ecran-2",
+      "pass": true
+    },
+    {
+      "name": "atelier-ecran-3",
+      "pass": true
+    },
+    {
+      "name": "atelier-ecran-4",
+      "pass": true
+    },
+    {
+      "name": "atelier-ecran-5",
+      "pass": true
+    },
+    {
+      "name": "atelier-ecran-6",
+      "pass": true
+    },
+    {
+      "name": "atelier-ecran-7",
+      "pass": true
+    },
+    {
+      "name": "atelier-ecran-8",
+      "pass": true
+    },
+    {
+      "name": "atelier-ecran-9",
+      "pass": true
+    },
+    {
+      "name": "atelier-ecran-10",
+      "pass": true
+    },
+    {
+      "name": "atelier-ecran-11",
+      "pass": true
+    },
+    {
+      "name": "sortie-focus",
+      "pass": true
+    },
+    {
+      "name": "pitch-ecran-1",
+      "pass": true
+    },
+    {
+      "name": "pitch-ecran-2",
+      "pass": true
+    },
+    {
+      "name": "pitch-ecran-3",
+      "pass": true
+    },
+    {
+      "name": "pitch-ecran-4",
+      "pass": true
+    },
+    {
+      "name": "pitch-ecran-5",
+      "pass": true
+    },
+    {
+      "name": "pitch-ecran-6",
+      "pass": true
+    },
+    {
+      "name": "pitch-ecran-7",
+      "pass": true
+    },
+    {
+      "name": "pitch-ecran-8",
+      "pass": true
+    },
+    {
+      "name": "pitch-ecran-9",
+      "pass": true
+    },
+    {
+      "name": "lecteur-preuve",
+      "pass": true,
+      "open": true,
+      "text": "diff --git a/src/styles.css b/src/styles.css\r\nindex e43ba8e..36689ab 100644\r\n--- a/src/styles.css\r\n+++ b/src/styles.css\r\n@@ -23,17 +23,17 @@\r\n }\r\n \r\n :root {\r\n-  color-scheme: dark;\r\n-  --background: #06111f;\r\n-  --background-deep: #07101d;\r\n-  --surface: #0e2034;\r\n-  --surface-alt: #12283e;\r\n-  --l",
+      "hasAfter": true
+    },
+    {
+      "name": "chrono-pause-reelle",
+      "pass": true,
+      "temps_logiciel_test": "00:01",
+      "est_repetition_humaine": false
+    },
+    {
+      "name": "chrono-compteurs-separes",
+      "pass": true
+    },
+    {
+      "name": "chrono-retour-mesure",
+      "pass": true
+    },
+    {
+      "name": "journal-ajout",
+      "pass": true
+    },
+    {
+      "name": "journal-export",
+      "pass": true
+    },
+    {
+      "name": "chrono-remise-zero",
+      "pass": true
+    },
+    {
+      "name": "absence-persistance",
+      "pass": true
+    },
+    {
+      "name": "mouvement-reduit",
+      "pass": true
+    },
+    {
+      "name": "ressource-modeles/07-portfolio/pitch-progression-v1.md",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-modeles/preuve-27-pitch-progression.md",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-modeles/grille-preselection-seance-27.md",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-cas-formateur/documents/references/portfolio-s26.md",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-cas-formateur/documents/pitch-progression-automne-v3.md",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-cas-formateur/documents/references/matrice-sources-pitch.md",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-cas-formateur/secours/production-s25/index.html#livrables",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-cas-formateur/secours/index.html#correction",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-cas-formateur/secours/preuves/correction-palette.diff",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-cas-formateur/secours/preuves/palette-avant.css",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-cas-formateur/secours/preuves/palette-apres.css",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-cas-formateur/secours/preuves/P07.md",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-cas-formateur/documents/references/preuve26.md",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-cas-formateur/secours/preuves/validation-contenu-s26.md",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-cas-formateur/documents/references/analyse-test2.md",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-pilotage/PROMPT-MAITRE-PHASE6-S27.md",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-cas-formateur/documents/03-plan-demonstration-automne-v2.md",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-cas-formateur/documents/04-questions-reponses-automne-v2.md",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-cas-formateur/documents/references/consigne-preparation-s27.md",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-pilotage/INSTRUCTIONS-PHASE6-S27.md",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-provenance-phase6.json",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-cas-formateur/index.html",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "ressource-assets/images/affiche-seance-27.webp",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "name": "production-reelle-s25",
+      "pass": true
+    },
+    {
+      "name": "secours-fichier-hors-ligne",
+      "pass": true
+    },
+    {
+      "name": "console-sans-erreur",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "name": "http-sans-erreur",
+      "pass": true,
+      "httpErrors": []
+    },
+    {
+      "name": "aucun-appel-externe",
+      "pass": true,
+      "external": []
+    }
+  ],
+  "limite": "Recette logicielle, ne remplace ni la revue humaine du fond ni les repetitions."
+}

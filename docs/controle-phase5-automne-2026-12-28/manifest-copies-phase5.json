@@ -1,0 +1,1687 @@
+{
+  "fichiers": [
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/index.html",
+      "destination": "demonstration-pitch-s27-autonome/secours/index.html",
+      "sha256_source": "9a5034b5ea62b487448a1e58867ee8681d7732deaeae666cd973218a3e0c8dc4",
+      "sha256_destination": "9a5034b5ea62b487448a1e58867ee8681d7732deaeae666cd973218a3e0c8dc4",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/preuves/correction-palette.diff",
+      "destination": "demonstration-pitch-s27-autonome/secours/preuves/correction-palette.diff",
+      "sha256_source": "3ebbb28c5f707c4d0103db41f827ccaf1fc02e2834c35425439593cd37a3f514",
+      "sha256_destination": "3ebbb28c5f707c4d0103db41f827ccaf1fc02e2834c35425439593cd37a3f514",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/preuves/P07.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/preuves/P07.md",
+      "sha256_source": "1d334cb1ca302c4d92e32d08cbdcbf6bc1f756897094f0ba52b695eb48606499",
+      "sha256_destination": "1d334cb1ca302c4d92e32d08cbdcbf6bc1f756897094f0ba52b695eb48606499",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/preuves/palette-apres.css",
+      "destination": "demonstration-pitch-s27-autonome/secours/preuves/palette-apres.css",
+      "sha256_source": "da466af067e29ea48fab7019bff73b76065661c5d22ce3feaca84e495c5a697c",
+      "sha256_destination": "da466af067e29ea48fab7019bff73b76065661c5d22ce3feaca84e495c5a697c",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/preuves/palette-avant.css",
+      "destination": "demonstration-pitch-s27-autonome/secours/preuves/palette-avant.css",
+      "sha256_source": "f5e01a99dcddc0673bf3cbdd5bc9f7cee76f772553e824482c6530eaaa269a58",
+      "sha256_destination": "f5e01a99dcddc0673bf3cbdd5bc9f7cee76f772553e824482c6530eaaa269a58",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/preuves/validation-contenu-s26.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/preuves/validation-contenu-s26.md",
+      "sha256_source": "75f496fc6d93ec83fefd5d51b2909b279a274c30e4d408eb914ec95e24337415",
+      "sha256_destination": "75f496fc6d93ec83fefd5d51b2909b279a274c30e4d408eb914ec95e24337415",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/Affiches-M07/Affiche-finale-28-decembre-2026-quatre-finalistes.png",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/Affiches-M07/Affiche-finale-28-decembre-2026-quatre-finalistes.png",
+      "sha256_source": "c5324292a3430716ba5060ef12ea309df64b92a72cc35316d4faa4caba07a756",
+      "sha256_destination": "c5324292a3430716ba5060ef12ea309df64b92a72cc35316d4faa4caba07a756",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/Affiches-M07/Affiche-portfolio-module07.png",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/Affiches-M07/Affiche-portfolio-module07.png",
+      "sha256_source": "af0f732b26c5f9ac43c6b84a7220471f1adeeab0fdade4cc7beab9117dcffddc",
+      "sha256_destination": "af0f732b26c5f9ac43c6b84a7220471f1adeeab0fdade4cc7beab9117dcffddc",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/Affiches-M07/Affiche-presentation-seance-25-MODULE07.png",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/Affiches-M07/Affiche-presentation-seance-25-MODULE07.png",
+      "sha256_source": "26392a6cbf69c78f69e70b1c129b8ed2f7ef6309b44485b33b4afd8ed7c56c17",
+      "sha256_destination": "26392a6cbf69c78f69e70b1c129b8ed2f7ef6309b44485b33b4afd8ed7c56c17",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/Affiches-M07/Affiche-presentation-seance-26-Module07.png",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/Affiches-M07/Affiche-presentation-seance-26-Module07.png",
+      "sha256_source": "9ed63dc4ad6adf26191980f1e04abcebe3c1cf1155b6c41162b761282c9e25f4",
+      "sha256_destination": "9ed63dc4ad6adf26191980f1e04abcebe3c1cf1155b6c41162b761282c9e25f4",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/Affiches-M07/affiche-presentation-seance-27-pitch-portfolio-ln-ia.png",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/Affiches-M07/affiche-presentation-seance-27-pitch-portfolio-ln-ia.png",
+      "sha256_source": "dfcb4b22f88bf9f841d50fde326441c900c3b323d55a957a7942155f98f08584",
+      "sha256_destination": "dfcb4b22f88bf9f841d50fde326441c900c3b323d55a957a7942155f98f08584",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/Affiches-M07/Affiche-presentation-seance-28-finale-offichielle.png",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/Affiches-M07/Affiche-presentation-seance-28-finale-offichielle.png",
+      "sha256_source": "1f8ba233325f581575be1469e95e6c29f750c51fb7227853edbabee2b6ce2b19",
+      "sha256_destination": "1f8ba233325f581575be1469e95e6c29f750c51fb7227853edbabee2b6ce2b19",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/Affiches-M07/Affiche-presentation-séance26.png",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/Affiches-M07/Affiche-presentation-séance26.png",
+      "sha256_source": "9ed63dc4ad6adf26191980f1e04abcebe3c1cf1155b6c41162b761282c9e25f4",
+      "sha256_destination": "9ed63dc4ad6adf26191980f1e04abcebe3c1cf1155b6c41162b761282c9e25f4",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/Affiches-M07/Affiche-présentation-module-O7.png",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/Affiches-M07/Affiche-présentation-module-O7.png",
+      "sha256_source": "3326e3352e9b96a55c9f45233bd46444e456364a6112cc0542704b69bc2dd8a1",
+      "sha256_destination": "3326e3352e9b96a55c9f45233bd46444e456364a6112cc0542704b69bc2dd8a1",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/Affiches-M07/couverture-guide-source-module-07.png",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/Affiches-M07/couverture-guide-source-module-07.png",
+      "sha256_source": "fc00f47ffc745cfda5c47cf2fb8eb00ec4ff05f8d7a2e1169318a9f262f1ce42",
+      "sha256_destination": "fc00f47ffc745cfda5c47cf2fb8eb00ec4ff05f8d7a2e1169318a9f262f1ce42",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/assets/barlow-condensed-bold-P7caT00I.woff2",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/assets/barlow-condensed-bold-P7caT00I.woff2",
+      "sha256_source": "5257f136ca41a38589428fa0aae76d573160643f19e4a0392a7b8c188be3e502",
+      "sha256_destination": "5257f136ca41a38589428fa0aae76d573160643f19e4a0392a7b8c188be3e502",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/assets/index-B2hYp6mG.js",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/assets/index-B2hYp6mG.js",
+      "sha256_source": "8d187f43bd535a94f72946155eeaab2b7bc35a9a13aebed22f80c9e95dc3e649",
+      "sha256_destination": "45a152e88fcbed2a0a29e1e4452081fc9c8c045f0298c6c5e7a0999313b30acf",
+      "traitement": "copie adaptee : chemin absolu historique remplace par un repere relatif ; contenu pedagogique conserve"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/assets/index-C4a8K9u2.css",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/assets/index-C4a8K9u2.css",
+      "sha256_source": "eb292383c24907ddfad541b509c36f2ac0d6225a6aa48be02e92dd44f6f27903",
+      "sha256_destination": "eb292383c24907ddfad541b509c36f2ac0d6225a6aa48be02e92dd44f6f27903",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/assets/inter-bold-Bum26yvJ.woff2",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/assets/inter-bold-Bum26yvJ.woff2",
+      "sha256_source": "d5f34ad3f32b6a0b8a8e48c7de9de5404d568f37458e3bde0f3731f4b4556e08",
+      "sha256_destination": "d5f34ad3f32b6a0b8a8e48c7de9de5404d568f37458e3bde0f3731f4b4556e08",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/assets/inter-regular-CaS1pYGr.woff2",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/assets/inter-regular-CaS1pYGr.woff2",
+      "sha256_source": "daad0b3c70b427402f0dfce82a997ec659e70b3e90b3c048624458547efd38de",
+      "sha256_destination": "daad0b3c70b427402f0dfce82a997ec659e70b3e90b3c048624458547efd38de",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/assets/OFL-Barlow-Condensed-Bz6qbqoO.txt",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/assets/OFL-Barlow-Condensed-Bz6qbqoO.txt",
+      "sha256_source": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "sha256_destination": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/assets/OFL-Inter-RF0OG9Le.txt",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/assets/OFL-Inter-RF0OG9Le.txt",
+      "sha256_source": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "sha256_destination": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demo/01-capture-etat-initial.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demo/01-capture-etat-initial.webp",
+      "sha256_source": "9556b37a8099461f9af684c74ca4b92ef0c5088ace8db6cfeefdd5933d4e3f2d",
+      "sha256_destination": "9556b37a8099461f9af684c74ca4b92ef0c5088ace8db6cfeefdd5933d4e3f2d",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demo/02-mini-site-corrige/index.html",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demo/02-mini-site-corrige/index.html",
+      "sha256_source": "4be5a92190c550cb58fb33d17638c8c0cc46b791ae73c55e0ecc046a65a89f2d",
+      "sha256_destination": "4be5a92190c550cb58fb33d17638c8c0cc46b791ae73c55e0ecc046a65a89f2d",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demo/03-fiche-preuve-correction-bouton.html",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demo/03-fiche-preuve-correction-bouton.html",
+      "sha256_source": "cb8b9504859cae0db7079c3dfd7a91feed8180692be6dc576b7fcb55b9fd1827",
+      "sha256_destination": "cb8b9504859cae0db7079c3dfd7a91feed8180692be6dc576b7fcb55b9fd1827",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/assets/index-B9awolN0.css",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/assets/index-B9awolN0.css",
+      "sha256_source": "f9403a9324fba49a90a39e479a5bd89e1f2fac888c53f184981a1a91f7dd1a13",
+      "sha256_destination": "f9403a9324fba49a90a39e479a5bd89e1f2fac888c53f184981a1a91f7dd1a13",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/assets/index-BiRyToZn.js",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/assets/index-BiRyToZn.js",
+      "sha256_source": "399f3b0a922f6986a16e28d254e33ed8730e0d42a6b9e33512a70212dc7558f9",
+      "sha256_destination": "bbbde9d78a192eebdfcd64cf69258038ba73a1cc6dc235bd3b666f6696de270f",
+      "traitement": "copie adaptee : chemin absolu historique remplace par un repere relatif ; contenu pedagogique conserve"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/documents/00-diagnostic-perimetre.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/documents/00-diagnostic-perimetre.md",
+      "sha256_source": "fb8d4598444606fadbf0036b7d23c94cedf56f8c77d24fc288a921024ada3a40",
+      "sha256_destination": "a6b6f69270a0db89063eeb937e39842deb9fb19627bde8c2ada6b4b7a8900276",
+      "traitement": "copie adaptee : chemin absolu historique remplace par un repere relatif ; contenu pedagogique conserve"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/documents/01-inventaire-productions.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/documents/01-inventaire-productions.md",
+      "sha256_source": "9e2bfb0a3289021f3e384eb15741129716b355d5c236239d2e6240e7e4a586ab",
+      "sha256_destination": "9e2bfb0a3289021f3e384eb15741129716b355d5c236239d2e6240e7e4a586ab",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/documents/02-selection-preuves-portfolio.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/documents/02-selection-preuves-portfolio.md",
+      "sha256_source": "2230133ca33e8acff28222622969c5c99f0801d14377e049ecfa2793bf07639f",
+      "sha256_destination": "2230133ca33e8acff28222622969c5c99f0801d14377e049ecfa2793bf07639f",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/documents/03-matrice-competences-preuves.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/documents/03-matrice-competences-preuves.md",
+      "sha256_source": "7249ac4baf98b140f1aa10631be65b648f020560a2da4d9a8ce5d00b4ed69040",
+      "sha256_destination": "7249ac4baf98b140f1aa10631be65b648f020560a2da4d9a8ce5d00b4ed69040",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/documents/04-progression-avant-apres.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/documents/04-progression-avant-apres.md",
+      "sha256_source": "d32338eec814a4b1709f29502cd9717af1374c9ddab4fee4a2fcb05073873b8a",
+      "sha256_destination": "d32338eec814a4b1709f29502cd9717af1374c9ddab4fee4a2fcb05073873b8a",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/documents/05-preuve-25.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/documents/05-preuve-25.md",
+      "sha256_source": "f717415defed0156fd0fa357886ca80c85d772d7a912c7f026efea3f1f01c291",
+      "sha256_destination": "f717415defed0156fd0fa357886ca80c85d772d7a912c7f026efea3f1f01c291",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/documents/06-portfolio-preuves-v1.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/documents/06-portfolio-preuves-v1.md",
+      "sha256_source": "bf7880b625ec946777f4b0009bbb160330f9cef2d63aab85817f17cace063ef2",
+      "sha256_destination": "bf7880b625ec946777f4b0009bbb160330f9cef2d63aab85817f17cace063ef2",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/documents/07-rapport-controle-qualite.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/documents/07-rapport-controle-qualite.md",
+      "sha256_source": "e8288d9de794f20a07f5736c3e599b32832a3c5837e1ff244fa2a5afe879cf2b",
+      "sha256_destination": "e8288d9de794f20a07f5736c3e599b32832a3c5837e1ff244fa2a5afe879cf2b",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/documents/08-journal-suivi.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/documents/08-journal-suivi.md",
+      "sha256_source": "84cab60078adfa8c769ed888fef1e9f14fed0f6e77718239ecc93152f3e561fa",
+      "sha256_destination": "84cab60078adfa8c769ed888fef1e9f14fed0f6e77718239ecc93152f3e561fa",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/documents/09-conducteur-seance-et-reponses.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/documents/09-conducteur-seance-et-reponses.md",
+      "sha256_source": "52ecc24f4ed10151cdbc6759f8076d23cc152977be9f894fd6ea923abe3c863a",
+      "sha256_destination": "52ecc24f4ed10151cdbc6759f8076d23cc152977be9f894fd6ea923abe3c863a",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/index.html",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/index.html",
+      "sha256_source": "2f1f1998c7613e1e6b1a6c92b279c1bbc111cb0c1cebcf842a29835db28ac154",
+      "sha256_destination": "2f1f1998c7613e1e6b1a6c92b279c1bbc111cb0c1cebcf842a29835db28ac154",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/logo-ln-ia.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/logo-ln-ia.webp",
+      "sha256_source": "fad1794fe83e035e0085ad40a1ec4ef9769a3188797e5da952f34aa36068a0c4",
+      "sha256_destination": "fad1794fe83e035e0085ad40a1ec4ef9769a3188797e5da952f34aa36068a0c4",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/avant-apres.json",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/avant-apres.json",
+      "sha256_source": "73cf98e4d01009ba37a65bdd4cf83592c7c8e6f15816f782b5c7d60063147bac",
+      "sha256_destination": "73cf98e4d01009ba37a65bdd4cf83592c7c8e6f15816f782b5c7d60063147bac",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/correction-palette.diff",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/correction-palette.diff",
+      "sha256_source": "3ebbb28c5f707c4d0103db41f827ccaf1fc02e2834c35425439593cd37a3f514",
+      "sha256_destination": "3ebbb28c5f707c4d0103db41f827ccaf1fc02e2834c35425439593cd37a3f514",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/manifeste.json",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/manifeste.json",
+      "sha256_source": "036fd71ba48628f8721ed360a4f4d9ab93962b495e39242aaaaad011324cb1a5",
+      "sha256_destination": "036fd71ba48628f8721ed360a4f4d9ab93962b495e39242aaaaad011324cb1a5",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/P01.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/P01.md",
+      "sha256_source": "dc6fa53eac3ce6b235cc744a1866c49cb7af8ae49d4bd565e0f7850e2ba36285",
+      "sha256_destination": "dc6fa53eac3ce6b235cc744a1866c49cb7af8ae49d4bd565e0f7850e2ba36285",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/P02.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/P02.md",
+      "sha256_source": "53f286c073174b6f64f2c502ff96076f2dfbe0b7416e636c23b3b877b66e0d23",
+      "sha256_destination": "53f286c073174b6f64f2c502ff96076f2dfbe0b7416e636c23b3b877b66e0d23",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/P03.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/P03.md",
+      "sha256_source": "84683fedcabf0008344bde9f0c7e9a7a0585fbbd5b4c44fc661e0890f15b6052",
+      "sha256_destination": "84683fedcabf0008344bde9f0c7e9a7a0585fbbd5b4c44fc661e0890f15b6052",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/P04.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/P04.md",
+      "sha256_source": "c17b71999f4b52da3ff28e024a13b8ce2c28fb26bae032104db416b1b495f6e0",
+      "sha256_destination": "c17b71999f4b52da3ff28e024a13b8ce2c28fb26bae032104db416b1b495f6e0",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/P05.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/P05.md",
+      "sha256_source": "9c52806c409176358a4426a78d833f37c556a64e8c2e4d6bcb08bec0c1508247",
+      "sha256_destination": "9c52806c409176358a4426a78d833f37c556a64e8c2e4d6bcb08bec0c1508247",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/P06.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/P06.md",
+      "sha256_source": "44646e9735d42b03644f52341fafac76f1489d649fc1683a65635f2e57d20ca8",
+      "sha256_destination": "44646e9735d42b03644f52341fafac76f1489d649fc1683a65635f2e57d20ca8",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/P07.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/P07.md",
+      "sha256_source": "1d334cb1ca302c4d92e32d08cbdcbf6bc1f756897094f0ba52b695eb48606499",
+      "sha256_destination": "1d334cb1ca302c4d92e32d08cbdcbf6bc1f756897094f0ba52b695eb48606499",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/P08-manifest.webmanifest",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/P08-manifest.webmanifest",
+      "sha256_source": "cfb86780af68ab5811ed0834d9ac6ca3aab31ef08192adb9d10e15c0c804694c",
+      "sha256_destination": "cfb86780af68ab5811ed0834d9ac6ca3aab31ef08192adb9d10e15c0c804694c",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/P08-recette-actuelle.json",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/P08-recette-actuelle.json",
+      "sha256_source": "2f63cfebabf5629e661fa9204ce8957c147cdca503c9bffd8ddb4a8a61dec48d",
+      "sha256_destination": "2f63cfebabf5629e661fa9204ce8957c147cdca503c9bffd8ddb4a8a61dec48d",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/P08-service-worker.js",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/P08-service-worker.js",
+      "sha256_source": "11f1370d532bed6f46adceed950fe6a1f3e7cdd0fdfb9a065a4504fc76b3e78a",
+      "sha256_destination": "11f1370d532bed6f46adceed950fe6a1f3e7cdd0fdfb9a065a4504fc76b3e78a",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/P08.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/P08.md",
+      "sha256_source": "39c1541ea7b045801cce0453ec794ede0d0c321e808dbe7f0208e138dcaa4716",
+      "sha256_destination": "39c1541ea7b045801cce0453ec794ede0d0c321e808dbe7f0208e138dcaa4716",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/P09-correctif.diff",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/P09-correctif.diff",
+      "sha256_source": "9dc035eb704f5afc5990246d00353408667cd6d0b615b83a47daa6a937c743fe",
+      "sha256_destination": "9dc035eb704f5afc5990246d00353408667cd6d0b615b83a47daa6a937c743fe",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/P09-recette-historique.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/P09-recette-historique.md",
+      "sha256_source": "5476dcf6c1f9880b1640566558b432732b7a1ee654aad34ff87a81091ef9cab9",
+      "sha256_destination": "5476dcf6c1f9880b1640566558b432732b7a1ee654aad34ff87a81091ef9cab9",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/P09.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/P09.md",
+      "sha256_source": "f491fafacc9c7128d42cfe20604d254febfe95e6f53b290e61185e61de3cdcef",
+      "sha256_destination": "f491fafacc9c7128d42cfe20604d254febfe95e6f53b290e61185e61de3cdcef",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/P10-diff-synchronisation.diff",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/P10-diff-synchronisation.diff",
+      "sha256_source": "012d055f84f9aefd21a9dff1bb064138eba92067068faa330136debf56a59ed3",
+      "sha256_destination": "012d055f84f9aefd21a9dff1bb064138eba92067068faa330136debf56a59ed3",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/P10.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/P10.md",
+      "sha256_source": "3d3318d48cf2675356caa4eae827c50187bf576efe27ed0c3444f13adec05db3",
+      "sha256_destination": "3d3318d48cf2675356caa4eae827c50187bf576efe27ed0c3444f13adec05db3",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/palette-apres.css",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/palette-apres.css",
+      "sha256_source": "da466af067e29ea48fab7019bff73b76065661c5d22ce3feaca84e495c5a697c",
+      "sha256_destination": "da466af067e29ea48fab7019bff73b76065661c5d22ce3feaca84e495c5a697c",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/preuves/palette-avant.css",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/preuves/palette-avant.css",
+      "sha256_source": "f5e01a99dcddc0673bf3cbdd5bc9f7cee76f772553e824482c6530eaaa269a58",
+      "sha256_destination": "f5e01a99dcddc0673bf3cbdd5bc9f7cee76f772553e824482c6530eaaa269a58",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/demonstration-reelle/synchronisation.json",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/demonstration-reelle/synchronisation.json",
+      "sha256_source": "c05f6fba5cede1af0414aa60f69ee01aefd568820212648679b11903a4bf105f",
+      "sha256_destination": "c05f6fba5cede1af0414aa60f69ee01aefd568820212648679b11903a4bf105f",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/guide-source/Guide-source-Module-07-LN-IA-Automne-2026.docx",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/guide-source/Guide-source-Module-07-LN-IA-Automne-2026.docx",
+      "sha256_source": "6e5da5a77b61850868610c442df7c4b20a14bae3d4663f05cbaf428cc0868344",
+      "sha256_destination": "6e5da5a77b61850868610c442df7c4b20a14bae3d4663f05cbaf428cc0868344",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/guide-source/Guide-source-Module-07-LN-IA-Automne-2026.pdf",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/guide-source/Guide-source-Module-07-LN-IA-Automne-2026.pdf",
+      "sha256_source": "4e1a3319765ce7a2093a348e6b9aa1398eceb621526d3b3a9f5759f87f7edb5b",
+      "sha256_destination": "4e1a3319765ce7a2093a348e6b9aa1398eceb621526d3b3a9f5759f87f7edb5b",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/fiche-01.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/fiche-01.webp",
+      "sha256_source": "f8cba90095416319c0291cdece3b1edb698d7742bbe3524390e9625c3bb407b5",
+      "sha256_destination": "f8cba90095416319c0291cdece3b1edb698d7742bbe3524390e9625c3bb407b5",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/fiche-02.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/fiche-02.webp",
+      "sha256_source": "40e146b5ec99cf2496f92857df58129c1c341273b12dd72fd8f6bf5c8ef60b36",
+      "sha256_destination": "40e146b5ec99cf2496f92857df58129c1c341273b12dd72fd8f6bf5c8ef60b36",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/fiche-03.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/fiche-03.webp",
+      "sha256_source": "f3177a03bdf96d5439e76b603954c5036771ad5d3ad8415a1d9304cb071f9978",
+      "sha256_destination": "f3177a03bdf96d5439e76b603954c5036771ad5d3ad8415a1d9304cb071f9978",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/fiche-04.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/fiche-04.webp",
+      "sha256_source": "a40f1be41aaa38c42713b70bd10e0d7de297fd2580276aabd0b18d3066f3cb9c",
+      "sha256_destination": "a40f1be41aaa38c42713b70bd10e0d7de297fd2580276aabd0b18d3066f3cb9c",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/fiche-05.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/fiche-05.webp",
+      "sha256_source": "50eed2697abdb80834a5176d5dcd86ac382ea9bbe1d0cec83209242cb7133eb1",
+      "sha256_destination": "50eed2697abdb80834a5176d5dcd86ac382ea9bbe1d0cec83209242cb7133eb1",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/fiche-06.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/fiche-06.webp",
+      "sha256_source": "8c95e1a7e8bd88164f3eafd625841f5b9e1671a3f59ac9543102d9f16ecc2520",
+      "sha256_destination": "8c95e1a7e8bd88164f3eafd625841f5b9e1671a3f59ac9543102d9f16ecc2520",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/fiche-07.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/fiche-07.webp",
+      "sha256_source": "c4e79fd03d98d8f6341cc52da3a65a0e623a08e79c2060c818a9329826c8425a",
+      "sha256_destination": "c4e79fd03d98d8f6341cc52da3a65a0e623a08e79c2060c818a9329826c8425a",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/logo-ln-ia.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/logo-ln-ia.webp",
+      "sha256_source": "fad1794fe83e035e0085ad40a1ec4ef9769a3188797e5da952f34aa36068a0c4",
+      "sha256_destination": "fad1794fe83e035e0085ad40a1ec4ef9769a3188797e5da952f34aa36068a0c4",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/module-07/guide.png",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/module-07/guide.png",
+      "sha256_source": "fc00f47ffc745cfda5c47cf2fb8eb00ec4ff05f8d7a2e1169318a9f262f1ce42",
+      "sha256_destination": "fc00f47ffc745cfda5c47cf2fb8eb00ec4ff05f8d7a2e1169318a9f262f1ce42",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/module-07/guide.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/module-07/guide.webp",
+      "sha256_source": "533bc692df228a0947ae60d8d14feeaae7e70032dbd120806241793cd31fdc47",
+      "sha256_destination": "533bc692df228a0947ae60d8d14feeaae7e70032dbd120806241793cd31fdc47",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/module-07/module.png",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/module-07/module.png",
+      "sha256_source": "c56a14b3160fcd146d5d79607a5b332bf3e05084440592b7c0f519dd28ce7b46",
+      "sha256_destination": "c56a14b3160fcd146d5d79607a5b332bf3e05084440592b7c0f519dd28ce7b46",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/module-07/module.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/module-07/module.webp",
+      "sha256_source": "9511519ea47a63bf9b264fe76bee99579135615e60149abb04b0a6c91c208e7e",
+      "sha256_destination": "9511519ea47a63bf9b264fe76bee99579135615e60149abb04b0a6c91c208e7e",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/module-07/portfolio.png",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/module-07/portfolio.png",
+      "sha256_source": "af0f732b26c5f9ac43c6b84a7220471f1adeeab0fdade4cc7beab9117dcffddc",
+      "sha256_destination": "af0f732b26c5f9ac43c6b84a7220471f1adeeab0fdade4cc7beab9117dcffddc",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/module-07/portfolio.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/module-07/portfolio.webp",
+      "sha256_source": "728ec93fdb25ce655a0dd5f4ca3779b332d5bc2cd0b7fe9221e9d0eb1b55d9ce",
+      "sha256_destination": "728ec93fdb25ce655a0dd5f4ca3779b332d5bc2cd0b7fe9221e9d0eb1b55d9ce",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/module-07/s25.png",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/module-07/s25.png",
+      "sha256_source": "26392a6cbf69c78f69e70b1c129b8ed2f7ef6309b44485b33b4afd8ed7c56c17",
+      "sha256_destination": "26392a6cbf69c78f69e70b1c129b8ed2f7ef6309b44485b33b4afd8ed7c56c17",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/module-07/s25.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/module-07/s25.webp",
+      "sha256_source": "0579d94a5fb2a9c145ffc485124b0b032543f4a8ee7f46bd01908b9dabafac71",
+      "sha256_destination": "0579d94a5fb2a9c145ffc485124b0b032543f4a8ee7f46bd01908b9dabafac71",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/module-07/s26.png",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/module-07/s26.png",
+      "sha256_source": "9ed63dc4ad6adf26191980f1e04abcebe3c1cf1155b6c41162b761282c9e25f4",
+      "sha256_destination": "9ed63dc4ad6adf26191980f1e04abcebe3c1cf1155b6c41162b761282c9e25f4",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/module-07/s26.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/module-07/s26.webp",
+      "sha256_source": "4c60213e51b38d8b928da9f09cfa4700704d709e00d1be4277547ee8b8ac4529",
+      "sha256_destination": "4c60213e51b38d8b928da9f09cfa4700704d709e00d1be4277547ee8b8ac4529",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/module-07/s27.png",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/module-07/s27.png",
+      "sha256_source": "dfcb4b22f88bf9f841d50fde326441c900c3b323d55a957a7942155f98f08584",
+      "sha256_destination": "dfcb4b22f88bf9f841d50fde326441c900c3b323d55a957a7942155f98f08584",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/module-07/s27.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/module-07/s27.webp",
+      "sha256_source": "8b2d65ebd9adb480def56bd2b18fd3c94f0a872cd1db6b88dfa8752639245c54",
+      "sha256_destination": "8b2d65ebd9adb480def56bd2b18fd3c94f0a872cd1db6b88dfa8752639245c54",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/module-07/s28.png",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/module-07/s28.png",
+      "sha256_source": "c5324292a3430716ba5060ef12ea309df64b92a72cc35316d4faa4caba07a756",
+      "sha256_destination": "c5324292a3430716ba5060ef12ea309df64b92a72cc35316d4faa4caba07a756",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/module-07/s28.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/module-07/s28.webp",
+      "sha256_source": "f1fe653cfdb1903538c1be459b6db29493a434c01f7ded60d1a9b211277f8aac",
+      "sha256_destination": "f1fe653cfdb1903538c1be459b6db29493a434c01f7ded60d1a9b211277f8aac",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/module-07/sources.json",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/module-07/sources.json",
+      "sha256_source": "9b027784cf1ba2e41bfe184e0787b96e79124689c72f8c2956a6c6cbe5d9c8df",
+      "sha256_destination": "9b027784cf1ba2e41bfe184e0787b96e79124689c72f8c2956a6c6cbe5d9c8df",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/s25-affiche.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/s25-affiche.webp",
+      "sha256_source": "85050ea3f37165dad9ad5f2b1930d66f8bd1be236d7329fdb91a8e8bea529eeb",
+      "sha256_destination": "85050ea3f37165dad9ad5f2b1930d66f8bd1be236d7329fdb91a8e8bea529eeb",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/images/s25-hero.webp",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/images/s25-hero.webp",
+      "sha256_source": "3c953d98e59f070cd4cd3ada3c5a7e85a9eb80befbe74ce8671119a20eb5a7d9",
+      "sha256_destination": "3c953d98e59f070cd4cd3ada3c5a7e85a9eb80befbe74ce8671119a20eb5a7d9",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/index.html",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/index.html",
+      "sha256_source": "b65f3b95dd33db0b14b558e3fc6d6e8f39e86a6db8626cd05c1d89c7817a776a",
+      "sha256_destination": "b65f3b95dd33db0b14b558e3fc6d6e8f39e86a6db8626cd05c1d89c7817a776a",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/lecture-module-07.html",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/lecture-module-07.html",
+      "sha256_source": "4c0dd28f4f95da85629bf1d8a4f89d2695ca8536c00ee21dc655df89e5efc903",
+      "sha256_destination": "4c0dd28f4f95da85629bf1d8a4f89d2695ca8536c00ee21dc655df89e5efc903",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/00-LIRE-EN-PREMIER.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/00-LIRE-EN-PREMIER.md",
+      "sha256_source": "f25217b9fa920062fa80a35ced997e4cdb387026c24edbda7b4dee185a72ba55",
+      "sha256_destination": "f25217b9fa920062fa80a35ced997e4cdb387026c24edbda7b4dee185a72ba55",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S25/checklist-controle.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S25/checklist-controle.md",
+      "sha256_source": "32e0f645876cc301ce4dc75a46316402b99530cbf67b72f9de017db389ffd5ac",
+      "sha256_destination": "32e0f645876cc301ce4dc75a46316402b99530cbf67b72f9de017db389ffd5ac",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S25/fiche-candidat.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S25/fiche-candidat.md",
+      "sha256_source": "efc0ef7fcfa4e83e9e476579fad845241c2c4cfde99f09baec0307db553ea26a",
+      "sha256_destination": "efc0ef7fcfa4e83e9e476579fad845241c2c4cfde99f09baec0307db553ea26a",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S25/preuve-25.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S25/preuve-25.md",
+      "sha256_source": "4a4d338ecf594d21fc3334b41cdec487c0029bb7083ea3f4575eb31299adeca7",
+      "sha256_destination": "4a4d338ecf594d21fc3334b41cdec487c0029bb7083ea3f4575eb31299adeca7",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S25/prompts-candidats.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S25/prompts-candidats.md",
+      "sha256_source": "e4ea938c7ec9cd1b5b87d112df4e9ae93f3ce1c49984fa2b4e6cc11900f81a00",
+      "sha256_destination": "e4ea938c7ec9cd1b5b87d112df4e9ae93f3ce1c49984fa2b4e6cc11900f81a00",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S25/README.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S25/README.md",
+      "sha256_source": "9bdfb5cfed886666121d80cf46ca8a39df83a4fd59b86f52ee00f52432a7c009",
+      "sha256_destination": "9bdfb5cfed886666121d80cf46ca8a39df83a4fd59b86f52ee00f52432a7c009",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S25/support-formateur.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S25/support-formateur.md",
+      "sha256_source": "58380b2c9d05eb368aeaaadc39a2aea9bb9996f1f17e0c0f28f96a61a77a6859",
+      "sha256_destination": "58380b2c9d05eb368aeaaadc39a2aea9bb9996f1f17e0c0f28f96a61a77a6859",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S26/checklist-controle.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S26/checklist-controle.md",
+      "sha256_source": "b6cdb0f30e271381369d155d75ab048de90cd3d32c95efa0539e9a8a8cd1f5e6",
+      "sha256_destination": "b6cdb0f30e271381369d155d75ab048de90cd3d32c95efa0539e9a8a8cd1f5e6",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S26/fiche-candidat.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S26/fiche-candidat.md",
+      "sha256_source": "00341bd9e835dd51ac17ff83f60cac25e9baec5f176718fa2342c68b7df7480b",
+      "sha256_destination": "00341bd9e835dd51ac17ff83f60cac25e9baec5f176718fa2342c68b7df7480b",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S26/preuve-26.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S26/preuve-26.md",
+      "sha256_source": "fdb901c2da814ab7e6b89e83532148b886217e0c29f6ecaeeefd258101f9349c",
+      "sha256_destination": "fdb901c2da814ab7e6b89e83532148b886217e0c29f6ecaeeefd258101f9349c",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S26/README.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S26/README.md",
+      "sha256_source": "11f2b01c4bd7ebb37b1e14b9e54f83fb3707499145d58a5368383f185ae660de",
+      "sha256_destination": "11f2b01c4bd7ebb37b1e14b9e54f83fb3707499145d58a5368383f185ae660de",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S26/scenario-demonstration.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S26/scenario-demonstration.md",
+      "sha256_source": "d772c91bf60a7c58208f95ab74528d97c43ab137cdbf4f54228f0d6106ef0d0d",
+      "sha256_destination": "d772c91bf60a7c58208f95ab74528d97c43ab137cdbf4f54228f0d6106ef0d0d",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S26/support-formateur.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S26/support-formateur.md",
+      "sha256_source": "420ddfefb01a14bb7eeddf373eed2543756f7fa597d639c2d26bd6733b658754",
+      "sha256_destination": "420ddfefb01a14bb7eeddf373eed2543756f7fa597d639c2d26bd6733b658754",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S27/checklist-controle.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S27/checklist-controle.md",
+      "sha256_source": "3db75b8e38b02d79f2219a3284a36e818ef5c904753940945c84b2b495a597d6",
+      "sha256_destination": "3db75b8e38b02d79f2219a3284a36e818ef5c904753940945c84b2b495a597d6",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S27/fiche-candidat.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S27/fiche-candidat.md",
+      "sha256_source": "8b63404f2357472c47fdc567bc5a28ac34544d559e65df79e027d88ae7d2f2c1",
+      "sha256_destination": "8b63404f2357472c47fdc567bc5a28ac34544d559e65df79e027d88ae7d2f2c1",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S27/preuve-27.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S27/preuve-27.md",
+      "sha256_source": "28e0cf48a34534c997331e127cd870a9cad8514aa5cd38e0d0f16098ca18e420",
+      "sha256_destination": "28e0cf48a34534c997331e127cd870a9cad8514aa5cd38e0d0f16098ca18e420",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S27/README.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S27/README.md",
+      "sha256_source": "b46e37d53a34ee61293f9aca56e3d16628b72f26a997b72683c872f3e598870e",
+      "sha256_destination": "b46e37d53a34ee61293f9aca56e3d16628b72f26a997b72683c872f3e598870e",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S27/support-formateur.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S27/support-formateur.md",
+      "sha256_source": "fd2fa1d8e0ccaf93bb27456df64b63fd59b743f063a745541ab2b2c0f452fc94",
+      "sha256_destination": "fd2fa1d8e0ccaf93bb27456df64b63fd59b743f063a745541ab2b2c0f452fc94",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S28/checklist-logistique-securite.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S28/checklist-logistique-securite.md",
+      "sha256_source": "d1fcbe9d50c8baccf58de3d11ca6b45b04afede464a80d33ec9f03e90044086b",
+      "sha256_destination": "d1fcbe9d50c8baccf58de3d11ca6b45b04afede464a80d33ec9f03e90044086b",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S28/dossier-jury.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S28/dossier-jury.md",
+      "sha256_source": "dd9d917341fa57ce03cece7e3494e127c3cd4e156cf22966d98665b592b6d9c3",
+      "sha256_destination": "dd9d917341fa57ce03cece7e3494e127c3cd4e156cf22966d98665b592b6d9c3",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S28/fiche-finaliste.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S28/fiche-finaliste.md",
+      "sha256_source": "acc8710f03cdc456253c447c9eff9d4b099df47bc6a6ed963a77ee1a6c126e3d",
+      "sha256_destination": "acc8710f03cdc456253c447c9eff9d4b099df47bc6a6ed963a77ee1a6c126e3d",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S28/preuve-28.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S28/preuve-28.md",
+      "sha256_source": "c14a9a9f73c3eee2213f46fb750cce04eb1f51ea1738b6ce0315533712ae5885",
+      "sha256_destination": "c14a9a9f73c3eee2213f46fb750cce04eb1f51ea1738b6ce0315533712ae5885",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S28/README.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S28/README.md",
+      "sha256_source": "a5042196353763ce2afec3a4398788056aa5b6cde7fd1e2a757062d75e5176d8",
+      "sha256_destination": "a5042196353763ce2afec3a4398788056aa5b6cde7fd1e2a757062d75e5176d8",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/01-SEANCES/S28/support-formateur.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/01-SEANCES/S28/support-formateur.md",
+      "sha256_source": "935f9b0bdf4329dfbe6546b42938b6a57fec25f7b103440003cc5d0b5f85397e",
+      "sha256_destination": "935f9b0bdf4329dfbe6546b42938b6a57fec25f7b103440003cc5d0b5f85397e",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/02-GUIDES/guide-construire-portfolio-professionnel-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/02-GUIDES/guide-construire-portfolio-professionnel-v1-a-valider.md",
+      "sha256_source": "11a135421d5250ebf3408341f1d5962f9acca6ba1a0fd25b29602ce17d0461ac",
+      "sha256_destination": "11a135421d5250ebf3408341f1d5962f9acca6ba1a0fd25b29602ce17d0461ac",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/02-GUIDES/guide-jury-equite-deliberation-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/02-GUIDES/guide-jury-equite-deliberation-v1-a-valider.md",
+      "sha256_source": "d074b5ae0bc4ffbd65549ef02c26a170052bf2c82ea5f8a5a65d370dfbb1377d",
+      "sha256_destination": "d074b5ae0bc4ffbd65549ef02c26a170052bf2c82ea5f8a5a65d370dfbb1377d",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/02-GUIDES/guide-pitch-demonstration-soutenance-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/02-GUIDES/guide-pitch-demonstration-soutenance-v1-a-valider.md",
+      "sha256_source": "72086d51333a63e4b24c7dea5a36799095d04b5e7811eacf0a2fd42c26a3ddb0",
+      "sha256_destination": "72086d51333a63e4b24c7dea5a36799095d04b5e7811eacf0a2fd42c26a3ddb0",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/02-GUIDES/guide-securite-confidentialite-publication-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/02-GUIDES/guide-securite-confidentialite-publication-v1-a-valider.md",
+      "sha256_source": "9d18a1d531d0cb904a2c7aaf9ade492797d4d729c716102243b2f0560d644318",
+      "sha256_destination": "9d18a1d531d0cb904a2c7aaf9ade492797d4d729c716102243b2f0560d644318",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/02-GUIDES/guide-selection-preuves-et-progression-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/02-GUIDES/guide-selection-preuves-et-progression-v1-a-valider.md",
+      "sha256_source": "35a6168806a320180ea3f5f2a159537ccf7ed461636df6da0e9a32f01c9997ca",
+      "sha256_destination": "35a6168806a320180ea3f5f2a159537ccf7ed461636df6da0e9a32f01c9997ca",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/03-MODELES/modele-fiche-evaluation-finale-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/03-MODELES/modele-fiche-evaluation-finale-v1-a-valider.md",
+      "sha256_source": "821bafbd3c41b80c4d94d9f9bf6f7dc2953ece5ea659c730b99f65f6aa556abf",
+      "sha256_destination": "821bafbd3c41b80c4d94d9f9bf6f7dc2953ece5ea659c730b99f65f6aa556abf",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/03-MODELES/modele-matrice-competences-preuves-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/03-MODELES/modele-matrice-competences-preuves-v1-a-valider.md",
+      "sha256_source": "7c89a9181eaa15ab2af62bfa932d6f7274e47563a5126e66b63ff6ac0be34e9e",
+      "sha256_destination": "7c89a9181eaa15ab2af62bfa932d6f7274e47563a5126e66b63ff6ac0be34e9e",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/03-MODELES/modele-pitch-progression-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/03-MODELES/modele-pitch-progression-v1-a-valider.md",
+      "sha256_source": "7bfe3dbfeefbebedaed91c748055110e8eb306b132afff9fdae8bb4d60c1d10e",
+      "sha256_destination": "7bfe3dbfeefbebedaed91c748055110e8eb306b132afff9fdae8bb4d60c1d10e",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/03-MODELES/modele-portfolio-professionnel-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/03-MODELES/modele-portfolio-professionnel-v1-a-valider.md",
+      "sha256_source": "aa140d8f1f863001c2e9a0830d11c675059e713736edc4b45d5a02344550ba9e",
+      "sha256_destination": "aa140d8f1f863001c2e9a0830d11c675059e713736edc4b45d5a02344550ba9e",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/03-MODELES/modele-selection-preuves-portfolio-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/03-MODELES/modele-selection-preuves-portfolio-v1-a-valider.md",
+      "sha256_source": "bf23edff72b210988439701753306ffbc2960940a0a5370428b9f06a16faef2c",
+      "sha256_destination": "bf23edff72b210988439701753306ffbc2960940a0a5370428b9f06a16faef2c",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/fiche-evaluation-finale-v1.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/fiche-evaluation-finale-v1.md",
+      "sha256_source": "a2aea7061d91d6e514d5297a126972d202cb0ce88d49f37daae5f2b57bafb41c",
+      "sha256_destination": "a2aea7061d91d6e514d5297a126972d202cb0ce88d49f37daae5f2b57bafb41c",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/matrice-competences-preuves-v1.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/matrice-competences-preuves-v1.md",
+      "sha256_source": "48494b4d52680470537a2ffdd36b757ad72e4ebf1ef58fd8bdd27e9d4b374421",
+      "sha256_destination": "48494b4d52680470537a2ffdd36b757ad72e4ebf1ef58fd8bdd27e9d4b374421",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/pitch-progression-v1.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/pitch-progression-v1.md",
+      "sha256_source": "bf8b999ea99d9cb818fc050615028c383046eeb2420255b8354cbb1bf5188337",
+      "sha256_destination": "bf8b999ea99d9cb818fc050615028c383046eeb2420255b8354cbb1bf5188337",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/portfolio-professionnel-v1.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/portfolio-professionnel-v1.md",
+      "sha256_source": "b007b51f53b5832b916a07ed6580be2a6296f139e4f0525a2953e4f482866325",
+      "sha256_destination": "b007b51f53b5832b916a07ed6580be2a6296f139e4f0525a2953e4f482866325",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/selection-preuves-portfolio-v1.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/07-portfolio/selection-preuves-portfolio-v1.md",
+      "sha256_source": "d253715e171d56d8ce4f1e84ee280fb0cce5b7a4deffb69960059da2abcc638e",
+      "sha256_destination": "d253715e171d56d8ce4f1e84ee280fb0cce5b7a4deffb69960059da2abcc638e",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/README.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/04-EXEMPLE-DOSSIER-CANDIDAT/README.md",
+      "sha256_source": "e008866596c684eb436bd60cbe616afc73c2d7bce34b11ee5966a958114ea1d2",
+      "sha256_destination": "e008866596c684eb436bd60cbe616afc73c2d7bce34b11ee5966a958114ea1d2",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/05-COMMUNICATION/message-WhatsApp-S26.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/05-COMMUNICATION/message-WhatsApp-S26.md",
+      "sha256_source": "1d236f979fe4720e8a78d4c43b89439f307e6da7f1cceb626e8b9ea860525631",
+      "sha256_destination": "1d236f979fe4720e8a78d4c43b89439f307e6da7f1cceb626e8b9ea860525631",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/05-COMMUNICATION/messages-annonce-et-suivi-module-07-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/05-COMMUNICATION/messages-annonce-et-suivi-module-07-v1-a-valider.md",
+      "sha256_source": "3f97a0aea74c6eb276fe4ec79b885de1b13a6bd6a244dd488a399f26aa08b9c2",
+      "sha256_destination": "3f97a0aea74c6eb276fe4ec79b885de1b13a6bd6a244dd488a399f26aa08b9c2",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/05-COMMUNICATION/trame-ceremonie-finale-et-annonce-resultats-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/05-COMMUNICATION/trame-ceremonie-finale-et-annonce-resultats-v1-a-valider.md",
+      "sha256_source": "c7c852b26a27ac576c35e31461a31ce3778fa883d1658a48bbc78c6be178ff2a",
+      "sha256_destination": "c7c852b26a27ac576c35e31461a31ce3778fa883d1658a48bbc78c6be178ff2a",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/06-EVALUATION/fiche-jury-finaliste-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/06-EVALUATION/fiche-jury-finaliste-v1-a-valider.md",
+      "sha256_source": "d9585e47366c663618d2e43e81e302c5b8e0681d09d415af8969025ca8d51082",
+      "sha256_destination": "d9585e47366c663618d2e43e81e302c5b8e0681d09d415af8969025ca8d51082",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/06-EVALUATION/grille-admissibilite-et-preselection-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/06-EVALUATION/grille-admissibilite-et-preselection-v1-a-valider.md",
+      "sha256_source": "4b01ff3370cbe1edc4ae7a9c383503ceb85d840de5e107bc102595da1df34883",
+      "sha256_destination": "4b01ff3370cbe1edc4ae7a9c383503ceb85d840de5e107bc102595da1df34883",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/06-EVALUATION/grille-evaluation-module-07-sur-100-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/06-EVALUATION/grille-evaluation-module-07-sur-100-v1-a-valider.md",
+      "sha256_source": "28165f740afb3880bd0d5854710c87c4b13fec89e542a51f64c1a186f416e460",
+      "sha256_destination": "28165f740afb3880bd0d5854710c87c4b13fec89e542a51f64c1a186f416e460",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/06-EVALUATION/proces-verbal-deliberation-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/06-EVALUATION/proces-verbal-deliberation-v1-a-valider.md",
+      "sha256_source": "8f9cb0485ed7de5c66e600cdb9c8fb251837b623a5e4f87ea04761e4348cf854",
+      "sha256_destination": "8f9cb0485ed7de5c66e600cdb9c8fb251837b623a5e4f87ea04761e4348cf854",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/06-EVALUATION/synthese-scores-finalistes-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/06-EVALUATION/synthese-scores-finalistes-v1-a-valider.md",
+      "sha256_source": "39e8daa972eec6e3a1333307604d273d08bba087cc3d4fcb37a98370d27b8ded",
+      "sha256_destination": "39e8daa972eec6e3a1333307604d273d08bba087cc3d4fcb37a98370d27b8ded",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/09-DEMONSTRATION-PORTFOLIO/FEUILLE-DE-ROUTE-PORTFOLIO-MODULE-07-S25-S26-GITHUB-PAGES-LN-IA-V1.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/09-DEMONSTRATION-PORTFOLIO/FEUILLE-DE-ROUTE-PORTFOLIO-MODULE-07-S25-S26-GITHUB-PAGES-LN-IA-V1.md",
+      "sha256_source": "3a8de727099d65031091a768a9a46e1961faf997aeb7dfb13ccb524881c939bc",
+      "sha256_destination": "3a8de727099d65031091a768a9a46e1961faf997aeb7dfb13ccb524881c939bc",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/09-DEMONSTRATION-PORTFOLIO/PROMPT-MAITRE-STANDARD-AGENT-WORK-MODULE-07-PORTFOLIO-S25-S26-GITHUB-PAGES-LN-IA-V1.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/09-DEMONSTRATION-PORTFOLIO/PROMPT-MAITRE-STANDARD-AGENT-WORK-MODULE-07-PORTFOLIO-S25-S26-GITHUB-PAGES-LN-IA-V1.md",
+      "sha256_source": "21447b840d51b38dcc67498b8aee50b8770ccef2c7519dfba2a7c6b4fcc4193f",
+      "sha256_destination": "21447b840d51b38dcc67498b8aee50b8770ccef2c7519dfba2a7c6b4fcc4193f",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/decisions-humaines-a-confirmer.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/decisions-humaines-a-confirmer.md",
+      "sha256_source": "457f2a5d69d56e7c46cc17929c8d7fb231dbbd13e6fb2a196001c4494c7dc663",
+      "sha256_destination": "457f2a5d69d56e7c46cc17929c8d7fb231dbbd13e6fb2a196001c4494c7dc663",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/MANIFESTE-PACK.json",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/MANIFESTE-PACK.json",
+      "sha256_source": "a71ff3525e168488ce7a3c99a745022253ae210f39c564fbd83aefa0e9ba11f8",
+      "sha256_destination": "a71ff3525e168488ce7a3c99a745022253ae210f39c564fbd83aefa0e9ba11f8",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/plan-documents-et-prompts-module-07-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/plan-documents-et-prompts-module-07-v1-a-valider.md",
+      "sha256_source": "bad8869bdd3f3b01e2c1974beed9d9ca56a642181c967d23b3dc87551c20360a",
+      "sha256_destination": "bad8869bdd3f3b01e2c1974beed9d9ca56a642181c967d23b3dc87551c20360a",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/programme-cadre.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/programme-cadre.md",
+      "sha256_source": "f0f38427446ecd3b64ea9c7eea9733c69b2ff97187fa8d6f69e6efcd951a23b4",
+      "sha256_destination": "f0f38427446ecd3b64ea9c7eea9733c69b2ff97187fa8d6f69e6efcd951a23b4",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/prompt-maitre-module-07-v1-a-valider.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/prompt-maitre-module-07-v1-a-valider.md",
+      "sha256_source": "edf73414536fefad618c07d2b650932373d4c37fdfb86596f88f9d4ee23d5369",
+      "sha256_destination": "edf73414536fefad618c07d2b650932373d4c37fdfb86596f88f9d4ee23d5369",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/module-07/README.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/module-07/README.md",
+      "sha256_source": "7d9652ef2f9ddc1a3d7bb58f7e93260d5bc3cb70419f74e87f20c0ad70c93b6f",
+      "sha256_destination": "7d9652ef2f9ddc1a3d7bb58f7e93260d5bc3cb70419f74e87f20c0ad70c93b6f",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/pilotage-demonstration/AGENTS.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/pilotage-demonstration/AGENTS.md",
+      "sha256_source": "baa9f743e301e07678550631a4ca4d3fac2065819c9a796475cad766249c5c95",
+      "sha256_destination": "baa9f743e301e07678550631a4ca4d3fac2065819c9a796475cad766249c5c95",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/pilotage-demonstration/INSTRUCTIONS-PRODUCTION-S25.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/pilotage-demonstration/INSTRUCTIONS-PRODUCTION-S25.md",
+      "sha256_source": "ca3fceb1ef0d36241d4f98aa6eb6101264b826d4057ea7c1d600531b8e85f4da",
+      "sha256_destination": "a9099e41398f377df995222c79cb4477b6ef7c5f070b8e0f840a87a4a3513432",
+      "traitement": "copie adaptee : chemin absolu historique remplace par un repere relatif ; contenu pedagogique conserve"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/pilotage-demonstration/PROMPT-MAITRE-PRODUCTION-S25.md",
+      "destination": "demonstration-pitch-s27-autonome/secours/production-s25/pilotage-demonstration/PROMPT-MAITRE-PRODUCTION-S25.md",
+      "sha256_source": "dd77748d6f929c4aa1975bcd317777fdb906b70e43676ee2af2da75c8d2d6663",
+      "sha256_destination": "a825add58e638c55ca09317e52611ce98f4b7d962597d38b2780cc9527815808",
+      "traitement": "copie adaptee : chemin absolu historique remplace par un repere relatif ; contenu pedagogique conserve"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/public/assets/images/logo-ln-ia.png",
+      "destination": "edition-automne-s27/public/assets/images/logo-ln-ia.png",
+      "sha256_source": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963",
+      "sha256_destination": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/public/assets/images/logo-ln-ia.png",
+      "destination": "demonstration-pitch-s27-autonome/assets/logo-ln-ia.png",
+      "sha256_source": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963",
+      "sha256_destination": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/assets/inter-regular-CaS1pYGr.woff2",
+      "destination": "edition-automne-s27/src/assets/fonts/inter-regular.woff2",
+      "sha256_source": "daad0b3c70b427402f0dfce82a997ec659e70b3e90b3c048624458547efd38de",
+      "sha256_destination": "daad0b3c70b427402f0dfce82a997ec659e70b3e90b3c048624458547efd38de",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/assets/inter-bold-Bum26yvJ.woff2",
+      "destination": "edition-automne-s27/src/assets/fonts/inter-bold.woff2",
+      "sha256_source": "d5f34ad3f32b6a0b8a8e48c7de9de5404d568f37458e3bde0f3731f4b4556e08",
+      "sha256_destination": "d5f34ad3f32b6a0b8a8e48c7de9de5404d568f37458e3bde0f3731f4b4556e08",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/assets/barlow-condensed-bold-P7caT00I.woff2",
+      "destination": "edition-automne-s27/src/assets/fonts/barlow-condensed-bold.woff2",
+      "sha256_source": "5257f136ca41a38589428fa0aae76d573160643f19e4a0392a7b8c188be3e502",
+      "sha256_destination": "5257f136ca41a38589428fa0aae76d573160643f19e4a0392a7b8c188be3e502",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/assets/OFL-Inter-RF0OG9Le.txt",
+      "destination": "edition-automne-s27/public/assets/licences/OFL-Inter-RF0OG9Le.txt",
+      "sha256_source": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "sha256_destination": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/assets/OFL-Barlow-Condensed-Bz6qbqoO.txt",
+      "destination": "edition-automne-s27/public/assets/licences/OFL-Barlow-Condensed-Bz6qbqoO.txt",
+      "sha256_source": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "sha256_destination": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "traitement": "copie exacte"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/livrables-s27/pitch-progression-automne-v3.md",
+      "destination": "demonstration-pitch-s27-autonome/documents/pitch-progression-automne-v3.md",
+      "sha256_source": "38997074f573b6b51ab6b58a2e0aeb8eeeb1f0673e1bcf9af9f0cffefb0a9132",
+      "sha256_destination": "192ccd754c07cd8e02989e31739d7f905f078e8f0b573a904b0d06b7cabbf0ba",
+      "traitement": "liens locaux adaptes ; chemins absolus retires ; source preservee"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/docs/03-plan-demonstration-automne-v2.md",
+      "destination": "demonstration-pitch-s27-autonome/documents/03-plan-demonstration-automne-v2.md",
+      "sha256_source": "e7fa5cc78cbf1b3f0127d413985f0d35a7d2e69dc2ec7b7a3f28a95a61ca8d27",
+      "sha256_destination": "13b1b284acfba9cd5d33bad483fe5268250410b1e0afa29c6bdb7bea5f5845ab",
+      "traitement": "liens locaux adaptes ; chemins absolus retires ; source preservee"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/docs/04-questions-reponses-automne-v2.md",
+      "destination": "demonstration-pitch-s27-autonome/documents/04-questions-reponses-automne-v2.md",
+      "sha256_source": "5f2c5bcb5ccebf80f202923665351debf1cf52e52e63e04daa04119505aa8584",
+      "sha256_destination": "182419b27457c48c8d5b26e258ee4c82e7b4878ee1c6adaacebc760e7ceac513",
+      "traitement": "liens locaux adaptes ; chemins absolus retires ; source preservee"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/docs/01-matrice-sources-pitch-automne-v2.md",
+      "destination": "demonstration-pitch-s27-autonome/documents/references/matrice-sources-pitch.md",
+      "sha256_source": "a45c6bb5fa488f262bcca23c0dd426b4e72484beddc1983e8851b5a7735fcccd",
+      "sha256_destination": "01760b0e8937ec6e358a35c88876e5c4222d4eb770c20c10d7f7971176252203",
+      "traitement": "liens locaux adaptes ; chemins absolus retires ; source preservee"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/docs/01-controle-sources-pitch-automne-v2.json",
+      "destination": "demonstration-pitch-s27-autonome/documents/references/controle-sources-phase1.json",
+      "sha256_source": "b0e78f3ec8881a488e658b56685e842ecafed8b6e2b675a87948abe35c1bfa06",
+      "sha256_destination": "b0e78f3ec8881a488e658b56685e842ecafed8b6e2b675a87948abe35c1bfa06",
+      "traitement": "liens locaux adaptes ; chemins absolus retires ; source preservee"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/docs/03-rapport-phase3-automne-2026-12-28.md",
+      "destination": "demonstration-pitch-s27-autonome/documents/references/rapport-phase3.md",
+      "sha256_source": "0df269d417e595aa815566676984e8b8011a77e354eef299ac367b217f257a71",
+      "sha256_destination": "a30f19e8e015f12ed09a44fd881a852565ff32d1160bb5468a71f255a63f2e0f",
+      "traitement": "liens locaux adaptes ; chemins absolus retires ; source preservee"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/docs/02-analyse-test2-pitch-2026-12-27.md",
+      "destination": "demonstration-pitch-s27-autonome/documents/references/analyse-test2.md",
+      "sha256_source": "a7e80f7c7c9611d35bff8fc745addd3569ac3c9c2381f52cb6ccae6d9a265562",
+      "sha256_destination": "6168344c6d243bf0449a1fc27c29128b7910c3682971d36f3eb748c679ad8217",
+      "traitement": "liens locaux adaptes ; chemins absolus retires ; source preservee"
+    },
+    {
+      "source": "atelier-seance-27-ln-ia/livrables-s27/fiche-repetition-apres-test2-2026-12-27.md",
+      "destination": "demonstration-pitch-s27-autonome/documents/references/fiche-apres-test2.md",
+      "sha256_source": "fbbae4e055e41da85c589e8acac14dba9628ad487b1c987cce083dbf46b5ae8e",
+      "sha256_destination": "1790327254e7aba3099498684f9fcd91d4683b92fab43e611aa3feb1e7441a24",
+      "traitement": "liens locaux adaptes ; chemins absolus retires ; source preservee"
+    },
+    {
+      "source": "atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/01-portfolio-professionnel-v1.md",
+      "destination": "demonstration-pitch-s27-autonome/documents/references/portfolio-s26.md",
+      "sha256_source": "a56df0382f8203b69e610a2dbf05472618dcf419a12e36b137bc3f79a2f99555",
+      "sha256_destination": "dfacee433aae6678e2061e95c4992bbfd3e8c4f5451d2f426f8e3cf19285aa11",
+      "traitement": "liens locaux adaptes ; chemins absolus retires ; source preservee"
+    },
+    {
+      "source": "atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/02-preuve-26.md",
+      "destination": "demonstration-pitch-s27-autonome/documents/references/preuve26.md",
+      "sha256_source": "8a58a576775f540c6b88c70102342f5cf5e811faf211c192973117d9ab007f40",
+      "sha256_destination": "961fe5c464732417f35f6a4e0f6f0a6f61f2613765b8ba87a46216ed248fc1fa",
+      "traitement": "liens locaux adaptes ; chemins absolus retires ; source preservee"
+    },
+    {
+      "source": "atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/sources-s25/documents/04-progression-avant-apres.md",
+      "destination": "demonstration-pitch-s27-autonome/documents/references/progression-avant-apres.md",
+      "sha256_source": "d32338eec814a4b1709f29502cd9717af1374c9ddab4fee4a2fcb05073873b8a",
+      "sha256_destination": "ed79b270e72d680188e5b34bb5077dbf28b7b439a037174aa9b6a768b1494f9b",
+      "traitement": "liens locaux adaptes ; chemins absolus retires ; source preservee"
+    },
+    {
+      "source": "atelier-seance-26-ln-ia/docs/preparation-S27-message-et-consigne-2026-12-26.md",
+      "destination": "demonstration-pitch-s27-autonome/documents/references/consigne-preparation-s27.md",
+      "sha256_source": "95113be9d4e87fa2f06c33cf55e3c6504d946d71a4a7bc8a7494bc18d3fe187c",
+      "sha256_destination": "1df977297894cd993a032c0c336f6c08aa3116e65c0230fe540e0afc9c76f6a2",
+      "traitement": "liens locaux adaptes ; chemins absolus retires ; source preservee"
+    }
+  ],
+  "references_non_embarquees": [
+    {
+      "document": "documents/pitch-progression-automne-v3.md",
+      "reference": "README.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/matrice-sources-pitch.md",
+      "reference": "00-rapport-diagnostic-automne-v2.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/matrice-sources-pitch.md",
+      "reference": "04-matrice-competences-preuves.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/matrice-sources-pitch.md",
+      "reference": "styles.css",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/matrice-sources-pitch.md",
+      "reference": "README.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/matrice-sources-pitch.md",
+      "reference": "P01.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/matrice-sources-pitch.md",
+      "reference": "P03.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/matrice-sources-pitch.md",
+      "reference": "P02.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/matrice-sources-pitch.md",
+      "reference": "P06.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/matrice-sources-pitch.md",
+      "reference": "P10.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/matrice-sources-pitch.md",
+      "reference": "avant-apres.json",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/matrice-sources-pitch.md",
+      "reference": "AGENTS.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/matrice-sources-pitch.md",
+      "reference": "PROMPT-MAITRE-STANDARD-PITCH-PRESENTATION-PORTFOLIO-SEANCE-27-MODULE-07-CODEX-GITHUB-PAGES-LN-IA-V1.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "AGENTS.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "README.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "PROMPT-MAITRE-STANDARD-PITCH-PRESENTATION-PORTFOLIO-SEANCE-27-MODULE-07-CODEX-GITHUB-PAGES-LN-IA-V1.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "README.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "01-support-formateur-seance-27-v1-a-valider.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "02-fiche-candidat-seance-27-v1-a-valider.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "04-checklist-controle-seance-27-v1-a-valider.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "07-modele-preuve-27-pitch-progression-v1-a-valider.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "00-rapport-diagnostic-automne-v2.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "02-rapport-redaction-pitch-automne-v2.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "02-analyse-lecture-pitch-2026-12-27.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "03-plan-demonstration-automne-v2.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "04-questions-reponses-automne-v2.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "preparer-secours-p07-2026-12-28.py",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "controler-rendu-secours-p07-2026-12-28.mjs",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "controle-phase3-2026-12-28",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "controle-secours.json",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "rendu-cdp.json",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "secours-correction-cdp.png",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "s25-livrables-cdp.png",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/rapport-phase3.md",
+      "reference": "PROMPT-MAITRE-STANDARD-PITCH-PRESENTATION-PORTFOLIO-SEANCE-27-MODULE-07-CODEX-GITHUB-PAGES-LN-IA-V1.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/analyse-test2.md",
+      "reference": "test2-pitch-27-décemnbre-2026.mp4",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/analyse-test2.md",
+      "reference": "comparaison.json",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/analyse-test2.md",
+      "reference": "AGENTS.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/analyse-test2.md",
+      "reference": "02-analyse-lecture-pitch-2026-12-27.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/analyse-test2.md",
+      "reference": "chronometrage.json",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/analyse-test2.md",
+      "reference": "source.json",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/analyse-test2.md",
+      "reference": "preuve-27-essai2-2026-12-27.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/analyse-test2.md",
+      "reference": "README.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/analyse-test2.md",
+      "reference": "AGENTS.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P01.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P03.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P01.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P04.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P06.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P05.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P10.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P01.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P03.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P02.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P04.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P06.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P08.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P05.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P09.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P10.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P01.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P02.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P03.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P04.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P05.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P06.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P08.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P09.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P10.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P09.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P02.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P06.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P10.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P01.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P02.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P05.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P09.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P01.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P02.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P03.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P04.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P05.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P06.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P08.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P09.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P10.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P01.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P02.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P03.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P04.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P05.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P06.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P08.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P09.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "P10.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/portfolio-s26.md",
+      "reference": "synchronisation.json",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/preuve26.md",
+      "reference": "synchronisation.json",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/preuve26.md",
+      "reference": "06-portfolio-preuves-v1.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/preuve26.md",
+      "reference": "06-rapport-qualite.md",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/progression-avant-apres.md",
+      "reference": "avant-apres.json",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/progression-avant-apres.md",
+      "reference": "P09-correctif.diff",
+      "raison": "reference historique non embarquee"
+    },
+    {
+      "document": "documents/references/progression-avant-apres.md",
+      "reference": "P09-recette-historique.md",
+      "raison": "reference historique non embarquee"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-28",
+  "visual_review_pass": true,
+  "pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "reviewer": "Codex - inspection visuelle technique",
+  "checks": [
+    "Logo présent et lisible",
+    "Onze rubriques dans l’ordre",
+    "Aucun chevauchement ni texte coupé",
+    "Marges et pieds de page visibles",
+    "Journal laissé vierge",
+    "Accents français lisibles",
+    "32 liens contrôlés, aucune ressource distante requise"
+  ],
+  "limite": "Cette inspection technique ne vaut pas validation pédagogique du guide par le pilote."
+}

@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<title>Secours P07 · S27 Automne</title><style>
+*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:#f7f5ef;color:#14243c;font:18px/1.6 system-ui,sans-serif}main,header,footer{max-width:1120px;margin:auto;padding:1.8rem}header{border-bottom:3px solid #c59d50}h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.15}h2{font-size:1.8rem}h3{margin-top:0}a{color:#244a82}a:focus-visible,summary:focus-visible,pre:focus-visible{outline:3px solid #77501b;outline-offset:5px}nav{display:flex;gap:.75rem;flex-wrap:wrap}nav a,.action{display:inline-block;padding:.55rem 1rem;border:2px solid #244a82;border-radius:.4rem;font-weight:650}section{margin:2.5rem 0;scroll-margin-top:1rem}.note{padding:1rem;border-left:5px solid #b58b36;background:#fff2d7}.grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.palette{padding:1.25rem;border:1px solid #708090;border-radius:.5rem}.surface{padding:.6rem}table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{border:1px solid #b5c0ce;padding:.65rem;text-align:left}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:white;padding:1rem;border:1px solid #d9dfe7;font-size:1rem}details{margin:1rem 0}summary{cursor:pointer;font-weight:650;padding:.5rem}.skip{position:absolute;left:-10000px}.skip:focus{left:1rem;top:1rem;background:white;padding:1rem}footer{border-top:1px solid #b5c0ce}@media(max-width:650px){.grid{grid-template-columns:1fr}main,header,footer{padding:1rem}}@media print{nav,.action,.skip{display:none}body{font-size:11pt}section{break-inside:avoid}pre{font-size:9pt}}
+</style></head><body><a class="skip" href="#besoin">Aller au parcours</a>
+<header><p>LN-IA · S27 Automne · secours préparé le 28 décembre 2026</p><h1>Montrer une correction réelle : P07</h1>
+<p>Une production : la présentation S25. Un changement : sa palette. Une preuve : deux états et leur diff.</p>
+<nav aria-label="Parcours de secours"><a href="#besoin">1. Besoin et production</a><a href="#correction">2. Avant / après</a><a href="#resultat">3. Résultat et limite</a><a href="#pieces">Pièces exactes</a></nav></header>
+<main><section id="besoin"><h2>Besoin et ouverture</h2><p>Retrouver la palette claire LN-IA dans le support de la séance 25, en conservant une correction vérifiable.</p>
+<p><a class="action" href="./production-s25/index.html#livrables" target="_blank" rel="noopener">Ouvrir la copie locale de S25</a></p>
+<p class="note">La production interactive s’ouvre avec le serveur local décrit dans le README. Cette page de preuves fonctionne aussi directement depuis le disque. Si la production ne s’ouvre pas, annoncer le recours aux pièces documentaires ci-dessous.</p>
+<p>La copie S25 conserve ses dates et ses liens historiques. Elle est montrée comme production source ; son calendrier n’annonce pas celui de S27 ou de S28. Fermer son onglet pour revenir ici.</p></section>
+<section id="correction"><h2>Avant / après : les valeurs conservées</h2>
+<p>Les deux blocs CSS proviennent de la preuve P07. Ces cartes illustrent leurs variables ; elles ne sont pas des captures historiques de l’application.</p>
+<div class="grid"><article class='palette' style='background:#06111f;color:#f5f6f8'><h3>Avant · 0bf2b15</h3><p>Fond #06111f<br>Texte #f5f6f8</p><p class='surface' style='background:#0e2034'>Surface #0e2034</p></article><article class='palette' style='background:#f7f5ef;color:#14243c'><h3>Après · 04fe206</h3><p>Fond #f7f5ef<br>Texte #14243c</p><p class='surface' style='background:#ffffff'>Surface #ffffff</p></article></div><table><caption>Trois valeurs à montrer</caption><thead><tr><th scope="col">Propriété</th><th scope="col">Avant</th><th scope="col">Après</th></tr></thead><tbody><tr><th scope='row'>Fond</th><td><code>#06111f</code></td><td><code>#f7f5ef</code></td></tr><tr><th scope='row'>Surface</th><td><code>#0e2034</code></td><td><code>#ffffff</code></td></tr><tr><th scope='row'>Texte</th><td><code>#f5f6f8</code></td><td><code>#14243c</code></td></tr></tbody></table>
+<h3>Extrait du diff exact</h3><pre tabindex="0">-  color-scheme: dark;
+-  --background: #06111f;
+-  --surface: #0e2034;
+-  --text: #f5f6f8;
++  color-scheme: light;
++  --background: #f7f5ef;
++  --surface: #ffffff;
++  --text: #14243c;</pre></section>
+<section id="resultat"><h2>Résultat observable et limite</h2><p>Le fichier de comparaison conserve la suppression du fond <code>#06111f</code> et son remplacement par <code>#f7f5ef</code>. Les deux états et le diff ont été rapprochés de Git lors de la phase 1 de S27.</p>
+<p class="note"><strong>La preuve établit un changement de code. Elle ne mesure pas les apprentissages des participants.</strong></p>
+<p>L’ouverture actuelle de la copie S25 est un contrôle local distinct. Elle ne recrée pas les deux applications historiques et ne prouve aucune publication actuelle.</p></section>
+<section id="pieces"><h2>Pièces exactes à consulter</h2>
+<details><summary>P07 — provenance et limite</summary><pre tabindex="0"># P07 — Une identité visuelle corrigée dans Git
+
+Challenge 100 Jours LN-IA — Relance Automne 2026.
+Objet réel : production et maintenance du dispositif de formation.
+
+## Provenance
+
+- Module 07, séance S25.
+- Chemin relatif dans le challenge : `ATELIERS-MODULE-07/atelier-seance-25-ln-ia/README.md`.
+- Repère : lignes 115 à 123.
+- SHA-256 du fichier complet : `07f7068a2c43bad433918375c65313f76124eaf7f5ae399f888b5455ab241bbb`.
+- Commit local observé : `04fe2068bb28fa224509f9828aad1552901e32455219d5a1be6663532ca71b96`.
+- Dépôt configuré : https://github.com/elhisse-CLPrepas/atelier-seance-25-ln-ia.
+- Source suivie dans Git local : oui.
+
+## Extrait documentaire
+
+```markdown
+## Harmonisation LN-IA du parcours S25
+
+Le site conserve exactement onze rubriques : Accueil, Livrables, Prérequis, Méthode, Démonstration, Atelier pratique, Prompt maître, Contrôle qualité, Exemple, Préparation de S26 et Ressources. La numérotation, les actions, les résultats attendus et les liens précédent/suivant suivent ce même ordre.
+
+La palette reprend S24 et les ateliers précédents : fond papier ivoire, cartes blanches, texte bleu nuit et accents or. L’accueil et les bandeaux conservent le bleu nuit. Le logo accompagne l’en-tête et le pied de page. L’affiche S25 figure à l’accueil ; les sept affiches distinctes du module sont consultables dans Ressources, agrandissables au clavier et téléchargeables en PNG original. Les huit fichiers fournis comprennent deux exemplaires identiques de l’affiche S26 : un seul est publié. Les noms sources et empreintes SHA-256 figurent dans `public/images/module-07/sources.json`.
+
+Certaines affiches portent les dates d’une édition antérieure. Elles sont conservées comme références graphiques et signalées dans la galerie et dans la fenêtre d’agrandissement. Le calendrier du 18 au 28 décembre 2026 du site fait foi.
+
+`npm run check` vérifie aussi la présence des aperçus et l’intégrité des originaux. Le contrôle navigateur local est consigné dans `rapports/verification-harmonisation.json`.
+```
+
+## Ce que la pièce permet de montrer
+
+Deux commits existants permettent de comparer la palette sombre et le retour à une palette claire LN-IA.
+
+## Limite
+
+Le diff prouve un changement de code. Il ne mesure pas à lui seul une amélioration d’apprentissage.
+
+La lecture de cet extrait ne vaut pas un nouveau test des anciens ateliers. Les textes d’exercice fictifs éventuellement inclus dans leurs supports ne sont pas présentés comme des expériences réelles. La preuve porte sur le dispositif réellement produit.
+</pre></details>
+<details><summary>Palette avant — extrait CSS complet</summary><pre tabindex="0">:root {
+  color-scheme: dark;
+  --background: #06111f;
+  --background-deep: #07101d;
+  --surface: #0e2034;
+  --surface-alt: #12283e;
+  --line: #294158;
+  --text: #f5f6f8;
+  --muted: #bccbda;
+  --accent: #43d9e8;
+  --gold: #d8b35f;
+  --gold-bright: #ffdc98;
+  --radius: 0.8rem;
+  --content: 77rem;
+  --gutter: clamp(1.125rem, 4.4vw, 4rem);
+  --display: &#x27;Atelier Barlow&#x27;, &#x27;Arial Narrow&#x27;, system-ui, sans-serif;
+  --body: &#x27;Atelier Inter&#x27;, system-ui, sans-serif;
+  --header-height: 4.5rem;
+  font-family: var(--body);
+  scroll-padding-top: calc(var(--header-height) + 1.25rem);
+}
+</pre></details>
+<details><summary>Palette après — extrait CSS complet</summary><pre tabindex="0">:root {
+  color-scheme: light;
+  --background: #f7f5ef;
+  --background-deep: #eef1f5;
+  --surface: #ffffff;
+  --surface-alt: #eef1f7;
+  --line: #d9dfe7;
+  --text: #14243c;
+  --muted: #4e5e73;
+  --accent: #244a82;
+  --gold: #efc879;
+  --gold-bright: #77501b;
+  --radius: 0.8rem;
+  --content: 77rem;
+  --gutter: clamp(1.125rem, 4.4vw, 4rem);
+  --display: &#x27;Atelier Barlow&#x27;, &#x27;Arial Narrow&#x27;, system-ui, sans-serif;
+  --body: &#x27;Atelier Inter&#x27;, system-ui, sans-serif;
+  --header-height: 4.5rem;
+  font-family: var(--body);
+  scroll-padding-top: calc(var(--header-height) + 1.25rem);
+}
+</pre></details>
+<details><summary>Diff complet conservé</summary><pre tabindex="0">diff --git a/src/styles.css b/src/styles.css
+index e43ba8e..36689ab 100644
+--- a/src/styles.css
++++ b/src/styles.css
+@@ -23,17 +23,17 @@
+ }
+ 
+ :root {
+-  color-scheme: dark;
+-  --background: #06111f;
+-  --background-deep: #07101d;
+-  --surface: #0e2034;
+-  --surface-alt: #12283e;
+-  --line: #294158;
+-  --text: #f5f6f8;
+-  --muted: #bccbda;
+-  --accent: #43d9e8;
+-  --gold: #d8b35f;
+-  --gold-bright: #ffdc98;
++  color-scheme: light;
++  --background: #f7f5ef;
++  --background-deep: #eef1f5;
++  --surface: #ffffff;
++  --surface-alt: #eef1f7;
++  --line: #d9dfe7;
++  --text: #14243c;
++  --muted: #4e5e73;
++  --accent: #244a82;
++  --gold: #efc879;
++  --gold-bright: #77501b;
+   --radius: 0.8rem;
+   --content: 77rem;
+   --gutter: clamp(1.125rem, 4.4vw, 4rem);
+@@ -53,7 +53,7 @@ body {
+   line-height: 1.65;
+ }
+ 
+-::selection { background: var(--gold); color: var(--background-deep); }
++::selection { background: var(--gold); color: #0b1933; }
+ 
+ h1, h2, h3, h4, p { margin: 0; }
+ 
+@@ -172,9 +172,9 @@ img { display: block; max-width: 100%; }
+ }
+ 
+ .button span { font-size: 1.14em; line-height: 1; }
+-.button.primary { background: var(--gold); color: var(--background-deep); }
++.button.primary { background: var(--gold); color: #0b1933; }
+ .button.primary:hover { background: var(--gold-bright); }
+-.button.secondary { border-color: var(--line); background: #0c1a2b; color: var(--text); }
++.button.secondary { border-color: #b8c4d2; background: var(--surface); color: var(--text); }
+ .button.secondary:hover, .button.secondary[aria-pressed=&quot;true&quot;] { border-color: var(--accent); color: var(--accent); }
+ .projection-button { min-height: 2.4rem; font-size: 0.76rem; }
+ 
+@@ -182,7 +182,7 @@ img { display: block; max-width: 100%; }
+   position: relative;
+   overflow: hidden;
+   padding-block: clamp(3rem, 6vw, 5.35rem);
+-  background: radial-gradient(ellipse at 88% 43%, #173450 0%, #0b1c30 41%, var(--background) 74%);
++  background: linear-gradient(130deg, #0b1933 35%, #172b4b 100%);
+ }
+ 
+ .hero-layout {
+@@ -309,7 +309,7 @@ img { display: block; max-width: 100%; }
+ 
+ .calendar li[aria-current=&quot;step&quot;] {
+   border-color: #a68043;
+-  background: linear-gradient(130deg, #302837, #142437 79%);
++  background: #fff2d7;
+ }
+ 
+ .calendar-date {
+@@ -800,7 +800,7 @@ tbody tr:nth-child(even) { background: var(--surface); }
+ .poster-preview { display: block; position: relative; width: 100%; padding: 0; border: 0; background: var(--background-deep); color: var(--text); border-radius: .6rem; overflow: hidden; }
+ .poster-preview img { width: 100%; height: auto; transition: filter .2s; }
+ .poster-preview:hover img { filter: brightness(1.1); }
+-.poster-preview &gt; span { display: block; padding: .55rem .8rem; background: #102640; color: var(--accent); font-size: .75rem; font-weight: 700; }
++.poster-preview &gt; span { display: block; padding: .55rem .8rem; background: #0b1933; color: #efc879; font-size: .75rem; font-weight: 700; }
+ .session-brief { display: grid; grid-template-columns: repeat(4,1fr); gap: 1px; margin-top: 2rem; overflow: hidden; border: 1px solid var(--line); border-radius: .65rem; background: var(--line); }
+ .session-brief &gt; span { padding: .85rem 1rem; color: var(--muted); background: var(--surface); font-size: .8rem; }
+ .session-brief strong { display: block; color: var(--gold-bright); font-family: var(--display); font-size: 1.65rem; line-height: 1.2; }
+@@ -815,7 +815,7 @@ tbody tr:nth-child(even) { background: var(--surface); }
+ .poster-library { margin-top: 2.5rem; }
+ .library-heading h3 { margin: .4rem 0 .8rem; font-family: var(--display); font-size: 2.2rem; }
+ .library-heading &gt; p:last-child { color: var(--muted); font-size: .9rem; }
+-.poster-notice { margin: 1rem 0 1.5rem; padding: .85rem 1rem; background: #262536; border-left: 3px solid var(--gold); color: var(--muted); font-size: .8rem; }
++.poster-notice { margin: 1rem 0 1.5rem; padding: .85rem 1rem; background: #fff2d7; border-left: 3px solid var(--gold); color: var(--muted); font-size: .8rem; }
+ .poster-notice strong { color: var(--gold-bright); }
+ .poster-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.2rem; align-items: start; }
+ .poster-card { border: 1px solid var(--line); border-radius: .75rem; background: var(--surface); overflow: hidden; }
+@@ -856,3 +856,35 @@ body:has(.poster-dialog[open]) { overflow: hidden; }
+   .session-brief strong, .human-rule, .poster-notice strong { color: #694515; }
+   .session-brief &gt; span, .poster-caption a { color: #111; }
+ }
++
++/* Palette habituelle des ateliers LN-IA : papier clair, bleu nuit et or. */
++@media screen {
++  #site-header, .hero, #site-footer {
++    --background-deep: #0b1933;
++    --surface: #142745;
++    --surface-alt: #1b3355;
++    --line: #405371;
++    --text: #f7fbff;
++    --muted: #d0dbec;
++    --accent: #efc879;
++    --gold-bright: #ffe0a0;
++    color: var(--text);
++  }
++  #site-header { background: #0b1933; border-bottom: 2px solid #efc879; }
++  .hero { border-bottom: 1px solid #c7b48c; }
++  #site-footer { background: #0b1933; }
++  .hero .button.secondary, #site-header .button.secondary {
++    background: transparent; border-color: #75849d; color: #fff;
++  }
++  .hero .button.secondary:hover, #site-header .button.secondary:hover { background: #24395c; color: #ffe0a0; }
++  .calendar-band { background: #fff; }
++  .calendar [aria-current=&quot;step&quot;] .calendar-date strong { color: #77501b; }
++  .section-index a[aria-current=&quot;location&quot;] { background: #fff2d7; border-left-color: #a87837; color: #432c16; }
++  .section-heading h2, .library-heading h3 { color: #0b1933; }
++  .note { background: #fff2d7; border-color: #d9c49c; }
++  .note &gt; h3 { color: #77501b; }
++  .rubric-contract { border-left-color: #a87837; }
++  .poster-preview, .poster-card .poster-preview img { background: #0b1933; }
++  .poster-dialog { background: #f7f5ef; }
++  .dialog-toolbar { background: #f7f5ef; }
++}
+</pre></details>
+<details><summary>Validation du contenu S26 — périmètre</summary><pre tabindex="0"># Décision du pilote — validation du contenu S26
+
+Validation pédagogique du contenu : VALIDÉE. Décision de Prof. Abderrahman El Hisse — pilote LN-IA, reçue le 25 décembre 2026 (Africa/Casablanca).
+
+## Décision et provenance
+
+Validation du contenu de la démonstration réelle et demande de mise à jour du README et des autres fichiers du dossier.
+
+Origine : Instruction explicite du pilote dans la conversation du 25 décembre 2026. Aucune validation n’est déduite de la seule compilation.
+
+## Périmètre
+
+Contenu pédagogique de la démonstration réelle S26 et portfolio du dispositif : récit professionnel en neuf parties, présentation des dix preuves P01–P10 et de leurs limites, méthode IA/humain, conducteur et Preuve 26.
+
+## Limites conservées
+
+- Cette décision ne certifie aucun acquis individuel des participants.
+- Elle ne remplace pas les recettes techniques des versions ultérieures.
+- Les dates, limites et résultats des preuves et recettes historiques sont conservés.
+- Aucune animation, installation sur appareil physique ou utilisation d’un lecteur d’écran n’est déduite de cette décision.
+
+Les cases de la grille de relecture ne sont pas cochées automatiquement. Les éventuels paragraphes saisis ensuite par un participant et les futures révisions ne sont pas validés par anticipation.
+
+## Repères chronologiques
+
+- 21 décembre 2026 : séance S26, validation initiale du README et autorisation de publication ; première mise en ligne documentée.
+- 25 décembre 2026 : validation explicite du contenu par le pilote.
+
+Les anciens rapports et affiches restent des instantanés historiques ; consulter la présente décision pour le statut actuel.
+
+## Suite
+
+Préparer le pitch S27, sélectionner une production, un avant/après et trois messages ; appliquer la méthode à des preuves personnelles.
+</pre></details>
+<p><a href="./manifest-copies.json">Manifeste des copies et empreintes</a> · <a href="#besoin">Revenir au début du parcours</a></p></section></main>
+<footer><p>L’IA assiste. L’humain pilote, contrôle et décide.</p><p>Support local de répétition · durée cible 2 à 3 minutes · répétition humaine à effectuer.</p></footer></body></html>

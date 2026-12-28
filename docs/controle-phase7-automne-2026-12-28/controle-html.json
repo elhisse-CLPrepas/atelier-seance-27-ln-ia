@@ -1,0 +1,263 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "x": 20.65625,
+      "y": 18.890625,
+      "width": 793.6875,
+      "height": 1122.515625,
+      "contentBottom": 996.921875,
+      "footerTop": 1084.34375,
+      "overflow": false
+    },
+    {
+      "page": 2,
+      "x": 20.65625,
+      "y": 1160.296875,
+      "width": 793.6875,
+      "height": 1122.515625,
+      "contentBottom": 2165.1875,
+      "footerTop": 2225.75,
+      "overflow": false
+    },
+    {
+      "page": 3,
+      "x": 20.65625,
+      "y": 2301.703125,
+      "width": 793.6875,
+      "height": 1122.515625,
+      "contentBottom": 3323.75,
+      "footerTop": 3367.15625,
+      "overflow": false
+    },
+    {
+      "page": 4,
+      "x": 20.65625,
+      "y": 3443.109375,
+      "width": 793.6875,
+      "height": 1122.515625,
+      "contentBottom": 4416.578125,
+      "footerTop": 4508.5625,
+      "overflow": false
+    },
+    {
+      "page": 5,
+      "x": 20.65625,
+      "y": 4584.515625,
+      "width": 793.6875,
+      "height": 1122.515625,
+      "contentBottom": 5471.28125,
+      "footerTop": 5649.96875,
+      "overflow": false
+    },
+    {
+      "page": 6,
+      "x": 20.65625,
+      "y": 5725.921875,
+      "width": 793.6875,
+      "height": 1122.515625,
+      "contentBottom": 6648.484375,
+      "footerTop": 6791.90625,
+      "overflow": false
+    },
+    {
+      "page": 7,
+      "x": 20.65625,
+      "y": 6867.328125,
+      "width": 793.6875,
+      "height": 1122.515625,
+      "contentBottom": 7804.859375,
+      "footerTop": 7933.3125,
+      "overflow": false
+    },
+    {
+      "page": 8,
+      "x": 20.65625,
+      "y": 8008.734375,
+      "width": 793.6875,
+      "height": 1122.515625,
+      "contentBottom": 8957.5,
+      "footerTop": 9074.1875,
+      "overflow": false
+    }
+  ],
+  "images": true,
+  "links": [
+    {
+      "href": "#R1",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R1",
+      "anchorOK": true
+    },
+    {
+      "href": "#R2",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R2",
+      "anchorOK": true
+    },
+    {
+      "href": "#R3",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R3",
+      "anchorOK": true
+    },
+    {
+      "href": "#R3",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R3",
+      "anchorOK": true
+    },
+    {
+      "href": "#R4",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R4",
+      "anchorOK": true
+    },
+    {
+      "href": "#R2",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R2",
+      "anchorOK": true
+    },
+    {
+      "href": "#R1",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R1",
+      "anchorOK": true
+    },
+    {
+      "href": "#R3",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R3",
+      "anchorOK": true
+    },
+    {
+      "href": "#R5",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R5",
+      "anchorOK": true
+    },
+    {
+      "href": "#R6",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R6",
+      "anchorOK": true
+    },
+    {
+      "href": "#R1",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R1",
+      "anchorOK": true
+    },
+    {
+      "href": "#R3",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R3",
+      "anchorOK": true
+    },
+    {
+      "href": "#R3",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R3",
+      "anchorOK": true
+    },
+    {
+      "href": "#R5",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R5",
+      "anchorOK": true
+    },
+    {
+      "href": "#R7",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R7",
+      "anchorOK": true
+    },
+    {
+      "href": "#R3",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R3",
+      "anchorOK": true
+    },
+    {
+      "href": "#R3",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R3",
+      "anchorOK": true
+    },
+    {
+      "href": "#R5",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R5",
+      "anchorOK": true
+    },
+    {
+      "href": "#R7",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase7/guide-s27-automne-2026-12-28.html#R7",
+      "anchorOK": true
+    },
+    {
+      "href": "../phase6/public/cas-formateur/documents/references/portfolio-s26.md",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase6/public/cas-formateur/documents/references/portfolio-s26.md",
+      "anchorOK": true,
+      "exists": true
+    },
+    {
+      "href": "../../livrables-s27/phase6-automne/07-portfolio/pitch-progression-v1.md",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/livrables-s27/phase6-automne/07-portfolio/pitch-progression-v1.md",
+      "anchorOK": true,
+      "exists": true
+    },
+    {
+      "href": "../../livrables-s27/phase6-automne/preuve-27-pitch-progression.md",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/livrables-s27/phase6-automne/preuve-27-pitch-progression.md",
+      "anchorOK": true,
+      "exists": true
+    },
+    {
+      "href": "../../livrables-s27/phase6-automne/grille-preselection-seance-27.md",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/livrables-s27/phase6-automne/grille-preselection-seance-27.md",
+      "anchorOK": true,
+      "exists": true
+    },
+    {
+      "href": "../phase6/public/cas-formateur/secours/preuves/P07.md",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase6/public/cas-formateur/secours/preuves/P07.md",
+      "anchorOK": true,
+      "exists": true
+    },
+    {
+      "href": "../phase6/public/cas-formateur/secours/preuves/palette-avant.css",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase6/public/cas-formateur/secours/preuves/palette-avant.css",
+      "anchorOK": true,
+      "exists": true
+    },
+    {
+      "href": "../phase6/public/cas-formateur/secours/preuves/palette-apres.css",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase6/public/cas-formateur/secours/preuves/palette-apres.css",
+      "anchorOK": true,
+      "exists": true
+    },
+    {
+      "href": "../phase6/public/cas-formateur/secours/preuves/correction-palette.diff",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase6/public/cas-formateur/secours/preuves/correction-palette.diff",
+      "anchorOK": true,
+      "exists": true
+    },
+    {
+      "href": "../phase6/public/cas-formateur/secours/index.html",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase6/public/cas-formateur/secours/index.html",
+      "anchorOK": true,
+      "exists": true
+    },
+    {
+      "href": "../phase6/public/cas-formateur/documents/references/preuve26.md",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/edition-automne-s27/phase6/public/cas-formateur/documents/references/preuve26.md",
+      "anchorOK": true,
+      "exists": true
+    },
+    {
+      "href": "../../livrables-s27/pitch-progression-automne-v3.md",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/livrables-s27/pitch-progression-automne-v3.md",
+      "anchorOK": true,
+      "exists": true
+    },
+    {
+      "href": "../../docs/02-analyse-test2-pitch-2026-12-27.md",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/docs/02-analyse-test2-pitch-2026-12-27.md",
+      "anchorOK": true,
+      "exists": true
+    },
+    {
+      "href": "../../LIRE-S27-PHASE6-AUTOMNE.md",
+      "url": "file:///D:/ATELIERS-Challenge-100-AUTOMNE/ATELIERS-MODULE-07/atelier-seance-27-ln-ia/LIRE-S27-PHASE6-AUTOMNE.md",
+      "anchorOK": true,
+      "exists": true
+    }
+  ],
+  "externalRequests": [],
+  "errors": [],
+  "pass": true
+}

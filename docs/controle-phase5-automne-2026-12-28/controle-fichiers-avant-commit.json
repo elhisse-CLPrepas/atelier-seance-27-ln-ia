@@ -1,0 +1,30 @@
+{
+  "originaux": {
+    "nombre": 415,
+    "modifies_ou_absents": []
+  },
+  "copies": {
+    "nombre": 168,
+    "empreintes_invalides": []
+  },
+  "confidentialite": {
+    "alertes_secrets": [],
+    "chemins_absolus": [],
+    "fichiers_exclus_presents": [],
+    "limite": "Recherche automatisee de motifs, sans garantie exhaustive ; droits de diffusion et consentements a confirmer avant Pages."
+  },
+  "http": {
+    "fichiers": 173,
+    "echecs": []
+  },
+  "volume": {
+    "fichiers": 173,
+    "octets": 40140717,
+    "maximum_octets": 2802470
+  },
+  "liens_documents_adaptes": {
+    "nombre": 70,
+    "echecs": []
+  },
+  "pass": true
+}

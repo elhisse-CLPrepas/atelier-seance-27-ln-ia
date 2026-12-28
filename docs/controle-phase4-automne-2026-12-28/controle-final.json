@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-28",
+  "fichiers_documentaires": [
+    {
+      "chemin": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "octets": 27491,
+      "sha256": "40e3872bf84b3efda5789b11fa848fb553360fad096c5100ac81ae0d4ac48067"
+    },
+    {
+      "chemin": "docs/plan-editorial-mini-site-automne-v2.md",
+      "octets": 27491,
+      "sha256": "40e3872bf84b3efda5789b11fa848fb553360fad096c5100ac81ae0d4ac48067"
+    },
+    {
+      "chemin": "docs/04-rapport-phase4-automne-2026-12-28.md",
+      "octets": 12762,
+      "sha256": "4f1849bb33ac26edeb21573cfaa9a6c77ec77e6d634c1083dd85dc23547e4add"
+    },
+    {
+      "chemin": "docs/git-local-s27-2026-12-28/rapport-tentative-push-2026-12-28.md",
+      "octets": 3474,
+      "sha256": "57cc8217a6af42571ed40ffe9350a7c35569ab436b9ddf0f41f65748e701bc4d"
+    }
+  ],
+  "liens_locaux_verifies": 70,
+  "liens_locaux_absents": [],
+  "reference_au_present_controle": true,
+  "alertes_ciblees_sans_valeurs": [],
+  "portee_confidentialite": "Motifs cibles dans les quatre nouveaux documents, sans affichage des valeurs. Pas une certification exhaustive.",
+  "controle_preexistant": "controle-documentaire.json : 408 fichiers locaux et 37 sources inchanges",
+  "commit": "467a51563c73c2f08b8922fd998cd3884341711e",
+  "commit_inchange": true,
+  "branche": "feat/pitch-presentation-seance-27",
+  "format_local": "sha1",
+  "index_sans_changement": true,
+  "fichiers_suivis_sans_changement": true,
+  "deux_copies_du_plan_identiques": true,
+  "phase5_engagee": false,
+  "push_tente": true,
+  "push_reussi": false,
+  "format_origin_observe": "sha256",
+  "references_distantes_observees_apres_tentative": 0,
+  "publication_pages_executee": false
+}

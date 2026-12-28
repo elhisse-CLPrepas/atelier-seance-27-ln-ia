@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-28",
+  "visual_review_pass": true,
+  "pages_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "reviewer": "Codex - inspection visuelle technique",
+  "pdf_sha256": "f580ed418f850e009f2c51a71eab2acfe8f1b134e45455cb9198718f8ffc2ba7",
+  "findings": [
+    "Logo et charte LN-IA présents sur les huit pages",
+    "Texte français lisible, accents et symbole de distinction des statuts corrects",
+    "Tableaux complets, marges visibles et aucune page vide",
+    "Pagination 1 à 8 cohérente avec le sommaire",
+    "Aucun chevauchement avec les en-têtes ou pieds de page",
+    "Six blocs et quatre réponses conservés ; journal vierge"
+  ],
+  "human_guide_validation": false
+}

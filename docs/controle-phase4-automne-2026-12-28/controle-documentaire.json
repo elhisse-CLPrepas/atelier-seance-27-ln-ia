@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-28",
+  "phase": 4,
+  "copie_docs_identique": true,
+  "rubriques": [
+    {
+      "numero": "01",
+      "libelle": "Accueil",
+      "ancre": "accueil"
+    },
+    {
+      "numero": "02",
+      "libelle": "Livrables",
+      "ancre": "livrables"
+    },
+    {
+      "numero": "03",
+      "libelle": "Prérequis",
+      "ancre": "prerequis"
+    },
+    {
+      "numero": "04",
+      "libelle": "Méthode",
+      "ancre": "methode"
+    },
+    {
+      "numero": "05",
+      "libelle": "Démonstration",
+      "ancre": "demonstration"
+    },
+    {
+      "numero": "06",
+      "libelle": "Atelier pratique",
+      "ancre": "atelier"
+    },
+    {
+      "numero": "07",
+      "libelle": "Prompt maître",
+      "ancre": "prompt-maitre"
+    },
+    {
+      "numero": "08",
+      "libelle": "Contrôle qualité",
+      "ancre": "controle"
+    },
+    {
+      "numero": "09",
+      "libelle": "Exemple",
+      "ancre": "exemple"
+    },
+    {
+      "numero": "10",
+      "libelle": "Préparation de S28",
+      "ancre": "preparation-s28"
+    },
+    {
+      "numero": "11",
+      "libelle": "Ressources",
+      "ancre": "ressources"
+    }
+  ],
+  "onze_rubriques_dans_ordre": true,
+  "ancres_uniques": true,
+  "liens_locaux_controles": 48,
+  "liens_locaux_absents": [],
+  "fichiers_preexistants": {
+    "fichiers": 408,
+    "modifies": [],
+    "absents": []
+  },
+  "sources_reference": {
+    "fichiers": 37,
+    "modifies": [],
+    "absents": []
+  },
+  "commit_inchange": true,
+  "commit": "467a51563c73c2f08b8922fd998cd3884341711e",
+  "branche": "feat/pitch-presentation-seance-27",
+  "index_sans_changement": true,
+  "fichiers_suivis_sans_changement": true,
+  "edition_automne_non_creee": true,
+  "build_phase4_execute": false,
+  "nouveau_code_site": false,
+  "liens": [
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../AGENTS.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../../MODULE-07-Challenge-Automne/Atelier-presentation-seance-27/PROMPT-MAITRE-STANDARD-PITCH-PRESENTATION-PORTFOLIO-SEANCE-27-MODULE-07-CODEX-GITHUB-PAGES-LN-IA-V1.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../docs/00-rapport-diagnostic-automne-v2.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../docs/01-matrice-sources-pitch-automne-v2.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../../atelier-seance-26-ln-ia/src/data/rubriques.js",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../../atelier-seance-26-ln-ia/docs/07-norme-visuelle-ln-ia.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../../atelier-seance-26-ln-ia/docs/preparation-S27-message-et-consigne-2026-12-26.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/01-portfolio-professionnel-v1.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../docs/03-plan-demonstration-automne-v2.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../docs/04-questions-reponses-automne-v2.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/README.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/01-portfolio-professionnel-v1.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../livrables-s27/pitch-progression-automne-v3.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../docs/02-analyse-test2-pitch-2026-12-27.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/index.html#livrables",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/index.html#correction",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/P07.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/correction-palette.diff",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/manifest-copies.json",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/02-preuve-26.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/validation-contenu-s26.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../AGENTS.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../LICENSE-ASSETS.md",
+      "existe": true
+    },
+    {
+      "document": "livrables-s27/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../../MODULE-07-Challenge-Automne/Atelier-presentation-seance-27/PROMPT-MAITRE-STANDARD-PITCH-PRESENTATION-PORTFOLIO-SEANCE-27-MODULE-07-CODEX-GITHUB-PAGES-LN-IA-V1.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../AGENTS.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../../MODULE-07-Challenge-Automne/Atelier-presentation-seance-27/PROMPT-MAITRE-STANDARD-PITCH-PRESENTATION-PORTFOLIO-SEANCE-27-MODULE-07-CODEX-GITHUB-PAGES-LN-IA-V1.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../docs/00-rapport-diagnostic-automne-v2.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../docs/01-matrice-sources-pitch-automne-v2.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../../atelier-seance-26-ln-ia/src/data/rubriques.js",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../../atelier-seance-26-ln-ia/docs/07-norme-visuelle-ln-ia.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../../atelier-seance-26-ln-ia/docs/preparation-S27-message-et-consigne-2026-12-26.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/01-portfolio-professionnel-v1.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../docs/03-plan-demonstration-automne-v2.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../docs/04-questions-reponses-automne-v2.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/README.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/01-portfolio-professionnel-v1.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../livrables-s27/pitch-progression-automne-v3.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../docs/02-analyse-test2-pitch-2026-12-27.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/production-s25/index.html#livrables",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/index.html#correction",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/P07.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/correction-palette.diff",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/manifest-copies.json",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../../atelier-seance-26-ln-ia/demonstration-portfolio-s26/public/documents/02-preuve-26.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../demonstration-pitch-s27/secours-p07-2026-12-28/preuves/validation-contenu-s26.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../AGENTS.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../LICENSE-ASSETS.md",
+      "existe": true
+    },
+    {
+      "document": "docs/plan-editorial-mini-site-automne-v2.md",
+      "cible": "../../MODULE-07-Challenge-Automne/Atelier-presentation-seance-27/PROMPT-MAITRE-STANDARD-PITCH-PRESENTATION-PORTFOLIO-SEANCE-27-MODULE-07-CODEX-GITHUB-PAGES-LN-IA-V1.md",
+      "existe": true
+    }
+  ]
+}

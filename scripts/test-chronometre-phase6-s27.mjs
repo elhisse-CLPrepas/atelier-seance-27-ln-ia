@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {createClock,timingLabel,formatTime} from '../edition-automne-s27/phase6/src/timer.js';
+let time=0;const clock=createClock(()=>time);
+assert.equal(clock.time(),0);clock.start();time=2300;assert.equal(clock.time(),2300);
+clock.start();time=3000;assert.equal(clock.time(),3000,'un double depart ne remet pas a zero');
+clock.lap();clock.pause();time=12000;assert.equal(clock.time(),3000,'pause exclue du total');
+clock.start();time=14500;clock.lap();clock.pause();assert.equal(clock.time(),5500);
+assert.deepEqual(clock.laps,[{total:3000,duration:3000},{total:5500,duration:2500}]);
+const copy=clock.laps;copy[0].total=999;assert.equal(clock.laps[0].total,3000);
+assert.match(timingLabel('pitch',270000),/Approche/);assert.match(timingLabel('pitch',300000),/Cible haute/);
+assert.match(timingLabel('demo',150000),/Approche/);assert.match(timingLabel('demo',180000),/Cible haute/);
+assert.match(timingLabel('question',40000),/Cible haute/);assert.equal(formatTime(185000),'03:05');
+clock.reset();assert.equal(clock.time(),0);assert.equal(clock.running,false);assert.deepEqual(clock.laps,[]);
+console.log('Chronometre : depart, double clic, pause/reprise, etapes, seuils et reset verifies. Aucune repetition humaine simulee.');
+process.exit(0);

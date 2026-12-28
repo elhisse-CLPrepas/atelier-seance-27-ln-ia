@@ -1,0 +1,196 @@
+{
+  "pass": true,
+  "guide_links": [
+    {
+      "target": "guide.css",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "assets/logo-ln-ia.png",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "assets/logo-ln-ia.png",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "#R1",
+      "pass": true
+    },
+    {
+      "target": "#R2",
+      "pass": true
+    },
+    {
+      "target": "#R3",
+      "pass": true
+    },
+    {
+      "target": "assets/logo-ln-ia.png",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "#R3",
+      "pass": true
+    },
+    {
+      "target": "#R4",
+      "pass": true
+    },
+    {
+      "target": "assets/logo-ln-ia.png",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "#R2",
+      "pass": true
+    },
+    {
+      "target": "assets/logo-ln-ia.png",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "assets/logo-ln-ia.png",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "#R1",
+      "pass": true
+    },
+    {
+      "target": "#R3",
+      "pass": true
+    },
+    {
+      "target": "#R5",
+      "pass": true
+    },
+    {
+      "target": "#R6",
+      "pass": true
+    },
+    {
+      "target": "assets/logo-ln-ia.png",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "#R1",
+      "pass": true
+    },
+    {
+      "target": "#R3",
+      "pass": true
+    },
+    {
+      "target": "#R3",
+      "pass": true
+    },
+    {
+      "target": "#R5",
+      "pass": true
+    },
+    {
+      "target": "#R7",
+      "pass": true
+    },
+    {
+      "target": "#R3",
+      "pass": true
+    },
+    {
+      "target": "#R3",
+      "pass": true
+    },
+    {
+      "target": "#R5",
+      "pass": true
+    },
+    {
+      "target": "#R7",
+      "pass": true
+    },
+    {
+      "target": "assets/logo-ln-ia.png",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "../cas-formateur/documents/references/portfolio-s26.md",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "../modeles/07-portfolio/pitch-progression-v1.md",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "../modeles/preuve-27-pitch-progression.md",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "../modeles/grille-preselection-seance-27.md",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "../cas-formateur/secours/preuves/P07.md",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "../cas-formateur/secours/preuves/palette-avant.css",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "../cas-formateur/secours/preuves/palette-apres.css",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "../cas-formateur/secours/preuves/correction-palette.diff",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "../cas-formateur/secours/index.html",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "../cas-formateur/documents/references/preuve26.md",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "../cas-formateur/documents/pitch-progression-automne-v3.md",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "../cas-formateur/documents/references/analyse-test2.md",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "target": "../pilotage/DEMARRER-S27.md",
+      "status": 200,
+      "pass": true
+    }
+  ],
+  "pdf_identical": true,
+  "pdf_sha256": "f580ed418f850e009f2c51a71eab2acfe8f1b134e45455cb9198718f8ffc2ba7",
+  "public_files": 201,
+  "sensitive_patterns": [],
+  "scope": "Targeted addition check; validated phase6 application checks reused and phase8 recipe completed."
+}
