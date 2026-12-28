@@ -1,0 +1,8 @@
+.github/README.md
+docs/10-inscription-repetitions-et-reference-main-2026-12-28.md
+docs/inscription-repetitions-main-2026-12-28/controle-concordance.json
+docs/inscription-repetitions-main-2026-12-28/liste-blanche.txt
+edition-automne-s27/phase8/public/pilotage/journal-repetitions-27-decembre-2026.md
+livrables-s27/phase8-automne/journal-repetitions-27-decembre-2026.md
+livrables-s27/phase8-automne/preuve-27-repetitions-27-decembre-2026.md
+publication-s27/REFERENCE-MAIN-S27.md

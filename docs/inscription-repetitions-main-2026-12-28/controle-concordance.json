@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-28",
+  "statut": "CONTROLES_DOCUMENTAIRES_REUSSIS",
+  "confirmation_humaine": "Deux repetitions effectuees le 27 decembre 2026",
+  "date_repetitions": "2026-12-27",
+  "media_secondes_mesurees": [
+    302.3623333333333,
+    189.03
+  ],
+  "pitch_secondes_estimees_asr": [
+    295.8,
+    185.04
+  ],
+  "frontieres_asr_validees_humainement": false,
+  "blocs_par_essai": 6,
+  "reduction_secondes_estimee": 110.76,
+  "reduction_pourcentage_estimee": 37.44,
+  "mots_scripts_v2_v3": [
+    494,
+    399
+  ],
+  "liens_verifies": [
+    {
+      "source": ".github/README.md",
+      "target": "../edition-automne-s27/phase8/README.md",
+      "check": "exists"
+    },
+    {
+      "source": ".github/README.md",
+      "target": "../livrables-s27/phase8-automne/journal-repetitions-27-decembre-2026.md",
+      "check": "exists"
+    },
+    {
+      "source": ".github/README.md",
+      "target": "../livrables-s27/phase8-automne/preuve-27-repetitions-27-decembre-2026.md",
+      "check": "exists"
+    },
+    {
+      "source": ".github/README.md",
+      "target": "../output/pdf/guide-s27-automne-2026-12-28.pdf",
+      "check": "exists"
+    },
+    {
+      "source": ".github/README.md",
+      "target": "../edition-automne-s27/phase8/public/guides/guide-s27-automne-2026-12-28.html",
+      "check": "exists"
+    },
+    {
+      "source": ".github/README.md",
+      "target": "../publication-s27/REFERENCE-MAIN-S27.md",
+      "check": "exists"
+    },
+    {
+      "source": ".github/README.md",
+      "target": "../edition-automne-s27/phase8/public/assets/images/logo-ln-ia.png",
+      "check": "exists"
+    },
+    {
+      "source": "edition-automne-s27/phase8/public/pilotage/journal-repetitions-27-decembre-2026.md",
+      "target": "https://github.com/elhisse-CLPrepas/atelier-seance-27-ln-ia/blob/main/docs/02-analyse-lecture-pitch-2026-12-27.md",
+      "check": "tracked_in_commit"
+    },
+    {
+      "source": "edition-automne-s27/phase8/public/pilotage/journal-repetitions-27-decembre-2026.md",
+      "target": "../cas-formateur/documents/references/analyse-test2.md",
+      "check": "exists"
+    },
+    {
+      "source": "edition-automne-s27/phase8/public/pilotage/journal-repetitions-27-decembre-2026.md",
+      "target": "https://github.com/elhisse-CLPrepas/atelier-seance-27-ln-ia/blob/main/analyse-pitch-2026-12-27/chronometrage.json",
+      "check": "tracked_in_commit"
+    },
+    {
+      "source": "edition-automne-s27/phase8/public/pilotage/journal-repetitions-27-decembre-2026.md",
+      "target": "https://github.com/elhisse-CLPrepas/atelier-seance-27-ln-ia/blob/main/analyse-pitch-test2-2026-12-27/comparaison.json",
+      "check": "tracked_in_commit"
+    },
+    {
+      "source": "edition-automne-s27/phase8/public/pilotage/journal-repetitions-27-decembre-2026.md",
+      "target": "../cas-formateur/documents/pitch-progression-automne-v3.md",
+      "check": "exists"
+    },
+    {
+      "source": "edition-automne-s27/phase8/public/pilotage/journal-repetitions-27-decembre-2026.md",
+      "target": "../cas-formateur/documents/references/fiche-apres-test2.md",
+      "check": "exists"
+    },
+    {
+      "source": "livrables-s27/phase8-automne/journal-repetitions-27-decembre-2026.md",
+      "target": "../../docs/02-analyse-lecture-pitch-2026-12-27.md",
+      "check": "exists"
+    },
+    {
+      "source": "livrables-s27/phase8-automne/journal-repetitions-27-decembre-2026.md",
+      "target": "../../docs/02-analyse-test2-pitch-2026-12-27.md",
+      "check": "exists"
+    },
+    {
+      "source": "livrables-s27/phase8-automne/journal-repetitions-27-decembre-2026.md",
+      "target": "../../analyse-pitch-2026-12-27/chronometrage.json",
+      "check": "exists"
+    },
+    {
+      "source": "livrables-s27/phase8-automne/journal-repetitions-27-decembre-2026.md",
+      "target": "../../analyse-pitch-test2-2026-12-27/comparaison.json",
+      "check": "exists"
+    },
+    {
+      "source": "livrables-s27/phase8-automne/journal-repetitions-27-decembre-2026.md",
+      "target": "../pitch-progression-automne-v3.md",
+      "check": "exists"
+    },
+    {
+      "source": "livrables-s27/phase8-automne/journal-repetitions-27-decembre-2026.md",
+      "target": "../fiche-repetition-apres-test2-2026-12-27.md",
+      "check": "exists"
+    },
+    {
+      "source": "livrables-s27/phase8-automne/preuve-27-repetitions-27-decembre-2026.md",
+      "target": "journal-repetitions-27-decembre-2026.md",
+      "check": "exists"
+    },
+    {
+      "source": "publication-s27/REFERENCE-MAIN-S27.md",
+      "target": "../livrables-s27/phase8-automne/journal-repetitions-27-decembre-2026.md",
+      "check": "exists"
+    },
+    {
+      "source": "publication-s27/REFERENCE-MAIN-S27.md",
+      "target": "../livrables-s27/phase8-automne/preuve-27-repetitions-27-decembre-2026.md",
+      "check": "exists"
+    },
+    {
+      "source": "publication-s27/REFERENCE-MAIN-S27.md",
+      "target": "../.github/README.md",
+      "check": "exists"
+    }
+  ],
+  "copie_publique_et_build_identiques": true,
+  "build": {
+    "commande": "npm run build -- --config edition-automne-s27/phase8/vite.config.js",
+    "exit_code": 0,
+    "vite": "7.3.6"
+  },
+  "rubriques": [
+    "accueil",
+    "livrables",
+    "prerequis",
+    "methode",
+    "demonstration",
+    "atelier",
+    "prompt-maitre",
+    "controle",
+    "exemple",
+    "preparation-s28",
+    "ressources"
+  ],
+  "guide_pdf_sha256_inchange": "f580ed418f850e009f2c51a71eab2acfe8f1b134e45455cb9198718f8ffc2ba7",
+  "modification_preexistante_preservee": "docs/03-rapport-phase3-automne-2026-12-28.md",
+  "phase3_sha256_inchange": "5f8f7513655ecc42834cb5de01081f03d82bdcaa8c0b29d029c1e4621d513de2",
+  "sources_analyses_inchangees": true,
+  "motifs_sensibles_nouveaux_fichiers_detectes": 0,
+  "limite_controle_confidentialite": "Recherche de motifs connus et revue des documents; les anciens fichiers ne sont pas reaudites dans cette etape.",
+  "format_git": "sha1",
+  "commit_parent": "dd4beafd2dee6d41e5721330000cbae271289a33",
+  "index_vide_avant_indexation": true,
+  "fichiers_a_indexer": [
+    ".github/README.md",
+    "docs/10-inscription-repetitions-et-reference-main-2026-12-28.md",
+    "docs/inscription-repetitions-main-2026-12-28/controle-concordance.json",
+    "docs/inscription-repetitions-main-2026-12-28/liste-blanche.txt",
+    "edition-automne-s27/phase8/public/pilotage/journal-repetitions-27-decembre-2026.md",
+    "livrables-s27/phase8-automne/journal-repetitions-27-decembre-2026.md",
+    "livrables-s27/phase8-automne/preuve-27-repetitions-27-decembre-2026.md",
+    "publication-s27/REFERENCE-MAIN-S27.md"
+  ],
+  "sha256_nouveaux_documents": {
+    ".github/README.md": "7519b85a7d71ee2a94838266e345607255cfec961c073b5eaece70a8d58247f7",
+    "docs/10-inscription-repetitions-et-reference-main-2026-12-28.md": "c0e12e64a101bad082acc4c4b40efeab6414a88dab3f26140dab347bb88752c2",
+    "docs/inscription-repetitions-main-2026-12-28/liste-blanche.txt": "2c6cdd81f8fa4aec3d42cc420126a07d84f0f2ba04fabd059dec9cc036980ba9",
+    "edition-automne-s27/phase8/public/pilotage/journal-repetitions-27-decembre-2026.md": "3fd33547b20baf0aedf3cad230a9dc8cdadbdc9215c1e36c5b0fce9a9f05a34e",
+    "livrables-s27/phase8-automne/journal-repetitions-27-decembre-2026.md": "b5fc251605d763495e33dbc1c71324798cbd35b62ea30850eb8e54828b6e7801",
+    "livrables-s27/phase8-automne/preuve-27-repetitions-27-decembre-2026.md": "18353c5ccbc45e4c94f432197e312fca59f2e774365716772997f4359348db9a",
+    "publication-s27/REFERENCE-MAIN-S27.md": "0a22f50d8f3426083a6260977091ed3f30bfa413ae5bdbcf68b5214440b94210"
+  },
+  "main_et_push": "A verifier dans le rapport final apres operations.",
+  "pages_declenche_dans_cette_etape": false
+}
